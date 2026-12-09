@@ -1,0 +1,28 @@
+id: tool-orkas
+slug: orkas
+type: tool
+title: Orkas
+summary: "MIT-licensed desktop AI workspace that coordinates specialist agents for software tasks, project research and document outputs."
+tags: [coding-agent, desktop, open-source, mcp]
+topics: [agent-building]
+publisher: { name: "Orkas", url: "https://github.com/Orkas-AI" }
+sourceUrl: "https://github.com/Orkas-AI/Orkas"
+websiteUrl: "https://orkas.ai/?utm_source=kitlocal&utm_medium=explore"
+docsUrl: "https://orkas.ai/docs/"
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/Orkas-AI/Orkas/blob/main/LICENSE", source: editorial }
+jobs:
+  - "Review a repository change by delegating code inspection and test planning to separate agents, then review the resulting files from one workspace."
+platforms: [macOS, Windows]
+languages: [Multi-language]
+cost:
+  model: freemium
+  evidenceUrl: "https://orkas.ai/pricing/"
+  checkedAt: "2026-12-09"
+  note: "The source is available under MIT and the desktop product offers a free plan. Optional model usage and hosted services can carry costs."
+publishedAt: 2026-12-09
+editorialUpdatedAt: 2026-12-09
+related: [tool-goose, tool-opencode]
+i18n:
+  vi:
+    title: "Orkas"
+    summary: "Không gian làm việc AI trên macOS và Windows, mã nguồn mở theo giấy phép MIT. Có thể phân công các tác vụ kiểm tra mã và lập kế hoạch kiểm thử cho từng tác nhân rồi xem lại kết quả."
