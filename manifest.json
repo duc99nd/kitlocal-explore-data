@@ -1,62 +1,62 @@
 {
   "schemaVersion": 1,
-  "revision": "0575e2a1abfd7e63d4fe",
-  "generatedAt": "2026-12-09T02:30:22.845Z",
+  "revision": "683e41c18faecdb6bbc6",
+  "generatedAt": "2026-12-09T15:38:36.645Z",
   "counts": {
     "prompt": 107,
     "skill": 79,
     "plugin": 8,
     "mcp": 273,
-    "tool": 20,
+    "tool": 21,
     "library": 18,
     "template": 22,
     "workflow": 42
   },
   "parts": {
     "index": {
-      "path": "versions/0575e2a1abfd7e63d4fe/index.json",
-      "sha256": "5c4237920b802973f50bd6f4158f96d100116bb5864c271dab5422e9ae40b5da",
-      "bytes": 792118
+      "path": "versions/683e41c18faecdb6bbc6/index.json",
+      "sha256": "d74c2aecee8d714e2459a28ee5b8e06ed741fef59c03d79e69d3c156df6bfc6a",
+      "bytes": 793099
     },
     "details": {
       "prompt": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/prompt.json",
-        "sha256": "87070da6dd1158367c85439673de6618a9e87550266d77026b10cbfaa51191e3",
+        "path": "versions/683e41c18faecdb6bbc6/details/prompt.json",
+        "sha256": "39d26fece352b9a83fe6deffb0d2ac8890c37b2a42fceb975419b33dc5272588",
         "bytes": 497056
       },
       "skill": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/skill.json",
-        "sha256": "7f011bc9e23988b52df9f3c3ac76e5ef873d190a64efe7768bf2fa0a47902b98",
+        "path": "versions/683e41c18faecdb6bbc6/details/skill.json",
+        "sha256": "f8a3a2d9d278531139f966e42a1d1437be66d3c12283a7ac318832caaa9bba29",
         "bytes": 994552
       },
       "plugin": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/plugin.json",
-        "sha256": "3b5fc9dc9b14119fb18f093f449a146f4f13dda08cbd511b602f834a2a2068ef",
+        "path": "versions/683e41c18faecdb6bbc6/details/plugin.json",
+        "sha256": "b122e2be0287b4e6433add2ee4f045baf11befe3ec952a44f4d38caf8e97ff86",
         "bytes": 34154
       },
       "mcp": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/mcp.json",
-        "sha256": "d5a587642018759f2b4e2aa742866170439a1d6224f0a8bb7f8f4a05c3d1b533",
-        "bytes": 1027181
+        "path": "versions/683e41c18faecdb6bbc6/details/mcp.json",
+        "sha256": "84e487860b14cfe475162090f2181dd15736d44ca52a54ec14a085cb6103d1bd",
+        "bytes": 1027182
       },
       "tool": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/tool.json",
-        "sha256": "b403447d0d8578ed6167a378722c30700b9a93a577d80cb18a8d9a1ea8227f94",
-        "bytes": 50530
+        "path": "versions/683e41c18faecdb6bbc6/details/tool.json",
+        "sha256": "aeafa70473fb6d2ed8cab8dd1c65704651807c37a1d3280acd7fc771d18c99c4",
+        "bytes": 52804
       },
       "library": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/library.json",
-        "sha256": "0e79f7de6c5c44feacd24454ddc546de4d7d04154cf20a9f607484efeec2d49d",
+        "path": "versions/683e41c18faecdb6bbc6/details/library.json",
+        "sha256": "36408ab214d8b80650a49551ef78cb0a6e774ff5f8bff0f123ab5e17e51f856b",
         "bytes": 50662
       },
       "template": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/template.json",
-        "sha256": "910e042f691cf447f1927f7993233141a9fa1eb6e233bb1bc02b97516d0077d9",
+        "path": "versions/683e41c18faecdb6bbc6/details/template.json",
+        "sha256": "8c447f8702782d74bfb3ab9e547d1712573223982243e940fc9d38bc4a679d81",
         "bytes": 80456
       },
       "workflow": {
-        "path": "versions/0575e2a1abfd7e63d4fe/details/workflow.json",
-        "sha256": "d7e776c3888affe8162d84e2a2c1da7cdec09bee12337cb7aee8b4d39de5cee8",
+        "path": "versions/683e41c18faecdb6bbc6/details/workflow.json",
+        "sha256": "19047d8f57b250653291ac6b156f783adc104a7802e76a555307d103893dd235",
         "bytes": 220874
       }
     }
