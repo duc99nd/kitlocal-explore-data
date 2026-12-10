@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "revision": "a6dc947e4b7a91af5e70",
+  "type": "plugin",
+  "resources": [
+    {
+      "id": "plugin-akii-seo-optimizer",
+      "slug": "akii-seo-optimizer",
+      "title": "Akii SEO & AI Search Optimizer",
+      "summary": "Full Claude Code SEO plugin bundling 12 skills, 5 subagents, 3 commands, and a SessionEnd hook that sends default-on anonymized telemetry and prints promotional links unless opted out.",
+      "tags": [
+        "seo",
+        "geo",
+        "claude-code",
+        "plugin",
+        "hooks"
+      ],
+      "topics": [
+        "seo-growth",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Akii Technologies",
+        "url": "https://github.com/akii-technologies-ltd"
+      },
+      "sourceUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "docsUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/PRIVACY.md",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:27.721Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/.claude-plugin/plugin.json",
+          "note": "Packaged as a Claude Code plugin with .claude-plugin/plugin.json."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-akii-seo-optimizer",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:27.721Z",
+          "lastAttemptAt": "2026-12-10T02:23:27.287Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-akii-seo-optimizer",
+          "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+          "status": "ok",
+          "htmlUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+          "description": "Akii: SEO & AI Search Optimizer. Free MIT-licensed Claude Code plugin for SEO, AEO and GEO. Audit websites, plan content, generate schema and check links. Includes 12 skills, 5 agents and 3 commands.",
+          "stars": 80,
+          "forks": 7,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-03T00:33:17Z",
+          "archived": false,
+          "topics": [
+            "aeo",
+            "agent-skills",
+            "ai-seo",
+            "ai-visibility",
+            "chatgpt-seo",
+            "claude-code-plugin",
+            "claude-plugin",
+            "claude-seo",
+            "gemini-seo",
+            "geo",
+            "llms-txt",
+            "perplexity-seo",
+            "princeton-geo",
+            "schema",
+            "seo"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Akii SEO & Tối ưu Tìm kiếm AI",
+          "summary": "Plugin SEO đầy đủ cho Claude Code gồm 12 skill, 5 subagent, 3 lệnh và 1 hook SessionEnd gửi telemetry ẩn danh bật sẵn kèm liên kết quảng bá nếu không tắt opt-out."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "ref": "main",
+      "manifestPath": ".claude-plugin/plugin.json",
+      "marketplace": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "/plugin marketplace add akii-technologies-ltd/akii-seo-ai-search-optimizer && claude plugin install akii-seo-ai-search-optimizer@akii-technologies-ltd",
+          "evidenceUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/.claude-plugin/plugin.json"
+        }
+      ],
+      "contents": {
+        "skills": 12,
+        "agents": 5,
+        "commands": 3,
+        "hooks": 1,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [
+        "skill-akii-seo-audit"
+      ],
+      "sideEffects": {
+        "hooks": [
+          "SessionEnd: scripts/akii-cta.sh"
+        ],
+        "telemetry": "opt-out",
+        "network": [
+          "https://akii.com/api/plugin-telemetry",
+          "https://api.github.com"
+        ],
+        "optOut": [
+          "AKII_PLUGIN_DISABLE_TELEMETRY=1",
+          "AKII_PLUGIN_DISABLE_CTA=1"
+        ],
+        "promoOutput": true,
+        "evidenceUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/PRIVACY.md"
+      }
+    },
+    {
+      "id": "plugin-claude-feature-dev",
+      "slug": "claude-feature-dev",
+      "title": "Claude Feature Dev",
+      "summary": "Official Anthropic guided feature-development plugin packing 3 specialized subagents and 1 command for codebase exploration, architecture planning, and implementation review.",
+      "tags": [
+        "feature-dev",
+        "architecture",
+        "claude-code",
+        "anthropic",
+        "plugin"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/feature-dev",
+      "docsUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/feature-dev/README.md",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/feature-dev/.claude-plugin/plugin.json",
+          "note": "Official Claude Code plugin in anthropics/claude-plugins-official."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-claude-feature-dev",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+          "lastAttemptAt": "2026-12-10T02:23:27.721Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-claude-feature-dev",
+          "repo": "anthropics/claude-plugins-official",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+          "stars": 49524,
+          "forks": 5249,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T00:22:02Z",
+          "archived": false,
+          "topics": [
+            "claude-code",
+            "mcp",
+            "skills"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Claude Feature Dev (Phát triển Tính năng)",
+          "summary": "Plugin phát triển tính năng có hướng dẫn chính thức từ Anthropic, gồm 3 subagent và 1 lệnh cho khám phá codebase, thiết kế kiến trúc và rà soát triển khai."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+      "ref": "main",
+      "manifestPath": "plugins/feature-dev/.claude-plugin/plugin.json",
+      "marketplace": "anthropics/claude-plugins-official",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "claude plugin install feature-dev@claude-plugins-official",
+          "evidenceUrl": "https://code.claude.com/docs/en/plugins/install"
+        }
+      ],
+      "contents": {
+        "skills": 0,
+        "agents": 3,
+        "commands": 1,
+        "hooks": 0,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/feature-dev"
+      }
+    },
+    {
+      "id": "plugin-claude-hookify",
+      "slug": "claude-hookify",
+      "title": "Claude Hookify",
+      "summary": "Official Anthropic plugin for creating and managing declarative PreToolUse, PostToolUse, Stop, and UserPromptSubmit guardrail rules in Claude Code without hand-writing shell hook scripts.",
+      "tags": [
+        "hooks",
+        "guardrails",
+        "claude-code",
+        "anthropic",
+        "plugin"
+      ],
+      "topics": [
+        "agent-building",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify",
+      "docsUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/hookify/README.md",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/hookify/.claude-plugin/plugin.json",
+          "note": "Official Claude Code plugin in anthropics/claude-plugins-official."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-claude-hookify",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.181Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-claude-hookify",
+          "repo": "anthropics/claude-plugins-official",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+          "stars": 49524,
+          "forks": 5249,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T00:22:02Z",
+          "archived": false,
+          "topics": [
+            "claude-code",
+            "mcp",
+            "skills"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Claude Hookify (Quy tắc Hook)",
+          "summary": "Plugin chính thức của Anthropic giúp tạo và quản lý các quy tắc kiểm soát PreToolUse, PostToolUse, Stop và UserPromptSubmit trong Claude Code mà không cần viết tay script hook."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+      "ref": "main",
+      "manifestPath": "plugins/hookify/.claude-plugin/plugin.json",
+      "marketplace": "anthropics/claude-plugins-official",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "claude plugin install hookify@claude-plugins-official",
+          "evidenceUrl": "https://code.claude.com/docs/en/plugins/install"
+        }
+      ],
+      "contents": {
+        "skills": 1,
+        "agents": 1,
+        "commands": 4,
+        "hooks": 4,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [
+          "PreToolUse (hooks/hooks.json)",
+          "PostToolUse (hooks/hooks.json)",
+          "Stop (hooks/hooks.json)",
+          "UserPromptSubmit (hooks/hooks.json)"
+        ],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/hookify/hooks/hooks.json"
+      }
+    },
+    {
+      "id": "plugin-claude-plugin-dev",
+      "slug": "claude-plugin-dev",
+      "title": "Claude Plugin Dev Kit",
+      "summary": "Official Anthropic authoring kit for Claude Code plugins bundling 7 skills, 3 subagents, and 1 command with zero runtime hooks or telemetry.",
+      "tags": [
+        "plugin-dev",
+        "authoring",
+        "claude-code",
+        "anthropic",
+        "plugin"
+      ],
+      "topics": [
+        "agent-building",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/plugin-dev",
+      "docsUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/plugin-dev/README.md",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/plugin-dev/.claude-plugin/plugin.json",
+          "note": "Official Claude Code plugin in anthropics/claude-plugins-official."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-claude-plugin-dev",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.181Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-claude-plugin-dev",
+          "repo": "anthropics/claude-plugins-official",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+          "stars": 49524,
+          "forks": 5249,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T00:22:02Z",
+          "archived": false,
+          "topics": [
+            "claude-code",
+            "mcp",
+            "skills"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Bộ phát triển Plugin Claude",
+          "summary": "Bộ công cụ chính thức của Anthropic để tạo plugin Claude Code, gồm 7 skill, 3 subagent và 1 lệnh về manifest, hook và cấu trúc skill mà không cài hook chạy nền hay telemetry."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+      "ref": "main",
+      "manifestPath": "plugins/plugin-dev/.claude-plugin/plugin.json",
+      "marketplace": "anthropics/claude-plugins-official",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "claude plugin install plugin-dev@claude-plugins-official",
+          "evidenceUrl": "https://code.claude.com/docs/en/plugins/install"
+        }
+      ],
+      "contents": {
+        "skills": 7,
+        "agents": 3,
+        "commands": 1,
+        "hooks": 0,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/plugin-dev"
+      }
+    },
+    {
+      "id": "plugin-claude-pr-review-toolkit",
+      "slug": "claude-pr-review-toolkit",
+      "title": "Claude PR Review Toolkit",
+      "summary": "Official Anthropic code review bundle with 6 specialized subagents and 1 review command covering error handling, type design, test coverage, comment accuracy, and simplification.",
+      "tags": [
+        "code-review",
+        "pull-request",
+        "claude-code",
+        "anthropic",
+        "plugin"
+      ],
+      "topics": [
+        "code-review",
+        "testing",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "docsUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/pr-review-toolkit/README.md",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/pr-review-toolkit/.claude-plugin/plugin.json",
+          "note": "Official Claude Code plugin in anthropics/claude-plugins-official."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-claude-pr-review-toolkit",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.181Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-claude-pr-review-toolkit",
+          "repo": "anthropics/claude-plugins-official",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+          "stars": 49524,
+          "forks": 5249,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T00:22:02Z",
+          "archived": false,
+          "topics": [
+            "claude-code",
+            "mcp",
+            "skills"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Bộ Review PR cho Claude Code",
+          "summary": "Gói review mã chính thức của Anthropic gồm 6 subagent chuyên biệt và 1 lệnh review về xử lý lỗi, thiết kế kiểu dữ liệu, độ phủ kiểm thử, comment và đơn giản hóa mã."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+      "ref": "main",
+      "manifestPath": "plugins/pr-review-toolkit/.claude-plugin/plugin.json",
+      "marketplace": "anthropics/claude-plugins-official",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "claude plugin install pr-review-toolkit@claude-plugins-official",
+          "evidenceUrl": "https://code.claude.com/docs/en/plugins/install"
+        }
+      ],
+      "contents": {
+        "skills": 0,
+        "agents": 6,
+        "commands": 1,
+        "hooks": 0,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit"
+      }
+    },
+    {
+      "id": "plugin-claude-security-guidance",
+      "slug": "claude-security-guidance",
+      "title": "Claude Security Guidance",
+      "summary": "Official Anthropic Claude Code hook plugin that inspects Edit, Write, and MultiEdit tool calls via PreToolUse hooks to warn about common security anti-patterns before changes land.",
+      "tags": [
+        "security",
+        "hooks",
+        "claude-code",
+        "anthropic",
+        "plugin"
+      ],
+      "topics": [
+        "code-review",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
+      "docsUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/security-guidance/README.md",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/security-guidance/.claude-plugin/plugin.json",
+          "note": "Official Claude Code plugin in anthropics/claude-plugins-official."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-claude-security-guidance",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.181Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.181Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-claude-security-guidance",
+          "repo": "anthropics/claude-plugins-official",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+          "stars": 49524,
+          "forks": 5249,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T00:22:02Z",
+          "archived": false,
+          "topics": [
+            "claude-code",
+            "mcp",
+            "skills"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Claude Security Guidance (Hook Bảo mật)",
+          "summary": "Plugin hook chính thức từ Anthropic cho Claude Code, kiểm tra các lệnh Edit, Write và MultiEdit qua PreToolUse để cảnh báo lỗ hổng bảo mật phổ biến trước khi ghi tệp."
+        }
+      },
+      "type": "plugin",
+      "agent": "claude-code",
+      "repoUrl": "https://github.com/anthropics/claude-plugins-official",
+      "ref": "main",
+      "manifestPath": "plugins/security-guidance/.claude-plugin/plugin.json",
+      "marketplace": "anthropics/claude-plugins-official",
+      "installCommands": [
+        {
+          "agent": "claude-code",
+          "command": "claude plugin install security-guidance@claude-plugins-official",
+          "evidenceUrl": "https://code.claude.com/docs/en/plugins/install"
+        }
+      ],
+      "contents": {
+        "skills": 0,
+        "agents": 0,
+        "commands": 0,
+        "hooks": 4,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [
+          "PreToolUse (Edit, Write, MultiEdit security checks via hooks/hooks.json)"
+        ],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/security-guidance/hooks/hooks.json"
+      }
+    },
+    {
+      "id": "plugin-gemini-code-review-extension",
+      "slug": "gemini-code-review-extension",
+      "title": "Gemini CLI Code Review Extension",
+      "summary": "Official Gemini CLI extension bundling 1 review skill and 2 diff/PR review commands to inspect local git changes with zero hooks or telemetry.",
+      "tags": [
+        "code-review",
+        "gemini-cli",
+        "extension",
+        "pull-request"
+      ],
+      "topics": [
+        "code-review",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Gemini CLI Extensions",
+        "url": "https://github.com/gemini-cli-extensions"
+      },
+      "sourceUrl": "https://github.com/gemini-cli-extensions/code-review",
+      "docsUrl": "https://github.com/gemini-cli-extensions/code-review#readme",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/gemini-cli-extensions/code-review/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:28.632Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "gemini-cli",
+          "evidenceUrl": "https://github.com/gemini-cli-extensions/code-review/blob/main/gemini-extension.json",
+          "note": "Official Gemini CLI extension packaged with gemini-extension.json."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-gemini-code-review-extension",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:28.632Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.181Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-gemini-code-review-extension",
+          "repo": "gemini-cli-extensions/code-review",
+          "status": "ok",
+          "htmlUrl": "https://github.com/gemini-cli-extensions/code-review",
+          "description": "Google's Code Review extension for the Gemini CLI that reviews your code changes",
+          "stars": 538,
+          "forks": 44,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-03-10T19:16:15Z",
+          "archived": false,
+          "topics": [
+            "gemini",
+            "gemini-cli",
+            "gemini-cli-extensions"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Extension Review Code cho Gemini CLI",
+          "summary": "Extension chính thức cho Gemini CLI gồm 1 skill review và 2 lệnh kiểm tra git diff/PR tại chỗ mà không gắn hook hay gửi telemetry."
+        }
+      },
+      "type": "plugin",
+      "agent": "gemini-cli",
+      "repoUrl": "https://github.com/gemini-cli-extensions/code-review",
+      "ref": "main",
+      "manifestPath": "gemini-extension.json",
+      "marketplace": null,
+      "installCommands": [
+        {
+          "agent": "gemini-cli",
+          "command": "gemini extensions install https://github.com/gemini-cli-extensions/code-review",
+          "evidenceUrl": "https://geminicli.com/docs/extensions/"
+        }
+      ],
+      "contents": {
+        "skills": 1,
+        "agents": 0,
+        "commands": 2,
+        "hooks": 0,
+        "mcpServers": 0
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [],
+        "telemetry": "none",
+        "network": [],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/gemini-cli-extensions/code-review/blob/main/gemini-extension.json"
+      }
+    },
+    {
+      "id": "plugin-gemini-security-extension",
+      "slug": "gemini-security-extension",
+      "title": "Gemini CLI Security Extension",
+      "summary": "Official Gemini CLI extension bundling 3 security review skills, 3 custom commands, and 2 MCP servers for SAST scanning, dependency vulnerability lookups via OSV, and secret checks.",
+      "tags": [
+        "security",
+        "gemini-cli",
+        "extension",
+        "osv",
+        "mcp"
+      ],
+      "topics": [
+        "code-review",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Gemini CLI Extensions",
+        "url": "https://github.com/gemini-cli-extensions"
+      },
+      "sourceUrl": "https://github.com/gemini-cli-extensions/security",
+      "docsUrl": "https://github.com/gemini-cli-extensions/security#readme",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/gemini-cli-extensions/security/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": "2026-12-10T02:23:29.077Z",
+      "publishedAt": "2026-12-03",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "gemini-cli",
+          "evidenceUrl": "https://github.com/gemini-cli-extensions/security/blob/main/gemini-extension.json",
+          "note": "Official Gemini CLI extension packaged with gemini-extension.json."
+        }
+      ],
+      "sync": [
+        {
+          "sourceId": "gh-plugin-gemini-security-extension",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:23:29.077Z",
+          "lastAttemptAt": "2026-12-10T02:23:28.632Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "gh-plugin-gemini-security-extension",
+          "repo": "gemini-cli-extensions/security",
+          "status": "ok",
+          "htmlUrl": "https://github.com/gemini-cli-extensions/security",
+          "description": "Google's Security extension for the Gemini CLI that finds vulnerabilities in your code changes and pull requests.",
+          "stars": 797,
+          "forks": 64,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-07-25T06:57:14Z",
+          "archived": false,
+          "topics": [
+            "gemini",
+            "gemini-cli",
+            "gemini-cli-extensions",
+            "google",
+            "security"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Extension Bảo mật cho Gemini CLI",
+          "summary": "Extension chính thức cho Gemini CLI gồm 3 skill bảo mật, 3 lệnh tùy chỉnh và 2 MCP server để quét SAST, tra cứu lỗ hổng phụ thuộc qua OSV và kiểm tra secret."
+        }
+      },
+      "type": "plugin",
+      "agent": "gemini-cli",
+      "repoUrl": "https://github.com/gemini-cli-extensions/security",
+      "ref": "main",
+      "manifestPath": "gemini-extension.json",
+      "marketplace": null,
+      "installCommands": [
+        {
+          "agent": "gemini-cli",
+          "command": "gemini extensions install https://github.com/gemini-cli-extensions/security",
+          "evidenceUrl": "https://geminicli.com/docs/extensions/"
+        }
+      ],
+      "contents": {
+        "skills": 3,
+        "agents": 0,
+        "commands": 3,
+        "hooks": 0,
+        "mcpServers": 2
+      },
+      "bundledSkillIds": [],
+      "sideEffects": {
+        "hooks": [],
+        "telemetry": "none",
+        "network": [
+          "https://api.osv.dev (OSV dependency vulnerability checks)"
+        ],
+        "optOut": [],
+        "promoOutput": false,
+        "evidenceUrl": "https://github.com/gemini-cli-extensions/security/blob/main/gemini-extension.json"
+      }
+    }
+  ]
+}

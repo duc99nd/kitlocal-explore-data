@@ -1,0 +1,1759 @@
+{
+  "schemaVersion": 1,
+  "revision": "a6dc947e4b7a91af5e70",
+  "type": "tool",
+  "resources": [
+    {
+      "id": "tool-aider",
+      "slug": "aider",
+      "title": "Aider",
+      "summary": "AI pair programming in your terminal: chat with an LLM to edit code in a local git repository.",
+      "tags": [
+        "pair-programming",
+        "terminal",
+        "git",
+        "open-source"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Aider",
+        "url": "https://github.com/Aider-AI"
+      },
+      "sourceUrl": "https://github.com/Aider-AI/aider",
+      "docsUrl": "https://aider.chat",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-05-22T14:02:20Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:37.525Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-aider",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:37.525Z",
+          "lastAttemptAt": "2026-12-10T02:22:37.118Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-aider",
+          "repo": "Aider-AI/aider",
+          "status": "ok",
+          "htmlUrl": "https://github.com/Aider-AI/aider",
+          "description": "aider is AI pair programming in your terminal",
+          "stars": 50411,
+          "forks": 5170,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-05-22T14:02:20Z",
+          "archived": false,
+          "topics": [
+            "anthropic",
+            "chatgpt",
+            "claude-3",
+            "cli",
+            "command-line",
+            "gemini",
+            "gpt-3",
+            "gpt-35-turbo",
+            "gpt-4",
+            "gpt-4o",
+            "llama",
+            "openai",
+            "sonnet"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Aider",
+          "summary": "Lập trình cặp với AI ngay trong terminal: trò chuyện với LLM để chỉnh sửa code trong một git repository cục bộ."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "AI pair programming with git-aware edits"
+      ],
+      "platforms": [
+        "CLI",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://aider.chat",
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://aider.chat/docs/llms.html",
+        "checkedAt": "2026-12-04",
+        "note": "Apache-2.0 open-source CLI; free software with bring-your-own LLM API keys or local models (Ollama)."
+      }
+    },
+    {
+      "id": "tool-amp",
+      "slug": "amp",
+      "title": "Amp",
+      "summary": "Agentic coding tool for CLI and editors originally incubated at Sourcegraph, supporting isolated agent workspaces, thread sharing, and BYOK or hosted usage.",
+      "tags": [
+        "coding-agent",
+        "cli",
+        "ide",
+        "team",
+        "mcp"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Amp Frontier",
+        "url": "https://ampcode.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://ampcode.com/manual",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-claude-code",
+        "tool-codex-cli"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Amp",
+          "summary": "Công cụ lập trình dạng agent cho CLI và trình soạn thảo, hỗ trợ môi trường chạy cô lập, chia sẻ luồng làm việc nhóm và dùng khóa API riêng hoặc gói lưu trữ."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Autonomous coding sessions in CLI and editors with shareable threads and sandboxed workspaces"
+      ],
+      "platforms": [
+        "CLI",
+        "VS Code",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://ampcode.com",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://ampcode.com/pricing",
+        "checkedAt": "2026-11-20",
+        "note": "Free Hobby tier supports self-hosted runners and external model keys; paid tiers add managed cloud workspace minutes and enterprise controls."
+      }
+    },
+    {
+      "id": "tool-claude-code",
+      "slug": "claude-code",
+      "title": "Claude Code",
+      "summary": "Anthropic's agentic coding tool that works in your terminal and codebase.",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "cli"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/claude-code",
+      "docsUrl": "https://code.claude.com/docs",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-10T00:54:33Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:36.135Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [
+        "mcp-github",
+        "skill-skill-creator",
+        "tpl-claude-md-starter"
+      ],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-claude-code",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:36.135Z",
+          "lastAttemptAt": "2026-12-10T02:22:35.675Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-claude-code",
+          "repo": "anthropics/claude-code",
+          "status": "ok",
+          "htmlUrl": "https://github.com/anthropics/claude-code",
+          "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+          "stars": 158701,
+          "forks": 25252,
+          "license": null,
+          "pushedAt": "2026-12-10T00:54:33Z",
+          "archived": false,
+          "topics": [],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Claude Code",
+          "summary": "Công cụ lập trình dạng agent của Anthropic, làm việc trong terminal và codebase của bạn."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Agentic coding in a terminal session"
+      ],
+      "platforms": [
+        "CLI",
+        "macOS",
+        "Linux",
+        "Windows",
+        "VS Code",
+        "JetBrains"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://code.claude.com/docs",
+      "cost": {
+        "model": "paid",
+        "evidenceUrl": "https://claude.com/pricing",
+        "checkedAt": "2026-12-04",
+        "note": "Included with paid Claude Pro, Max, Team, and Enterprise subscriptions (not on the Free tier) or billed pay-per-token via a Claude Console API key."
+      }
+    },
+    {
+      "id": "tool-cline",
+      "slug": "cline",
+      "title": "Cline",
+      "summary": "An open-source autonomous coding agent for your IDE that can edit files, run commands and use MCP servers with your approval.",
+      "tags": [
+        "coding-agent",
+        "ide",
+        "vscode",
+        "open-source"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Cline",
+        "url": "https://github.com/cline"
+      },
+      "sourceUrl": "https://github.com/cline/cline",
+      "docsUrl": "https://cline.bot",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-09T21:24:43Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:37.118Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-cline",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:37.118Z",
+          "lastAttemptAt": "2026-12-10T02:22:36.644Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-cline",
+          "repo": "cline/cline",
+          "status": "ok",
+          "htmlUrl": "https://github.com/cline/cline",
+          "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+          "stars": 72156,
+          "forks": 8077,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-09T21:24:43Z",
+          "archived": false,
+          "topics": [],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Cline",
+          "summary": "Coding agent tự chủ mã nguồn mở cho IDE, có thể sửa file, chạy lệnh và dùng MCP server khi bạn cho phép."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Agentic coding inside the editor"
+      ],
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://cline.bot",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://cline.bot",
+        "checkedAt": "2026-12-04",
+        "note": "Apache-2.0 open-source IDE/CLI agent free with your own LLM API keys or local models; optional paid ClinePass subscription and Enterprise plans available."
+      }
+    },
+    {
+      "id": "tool-codex-cli",
+      "slug": "codex-cli",
+      "title": "Codex CLI",
+      "summary": "OpenAI's open-source coding agent that runs in your terminal.",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "cli",
+        "open-source"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "OpenAI",
+        "url": "https://github.com/openai"
+      },
+      "sourceUrl": "https://github.com/openai/codex",
+      "docsUrl": "https://github.com/openai/codex",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-10T02:03:29Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:36.644Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [
+        "tpl-agents-md-nextjs"
+      ],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-codex",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:36.644Z",
+          "lastAttemptAt": "2026-12-10T02:22:36.135Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-codex",
+          "repo": "openai/codex",
+          "status": "ok",
+          "htmlUrl": "https://github.com/openai/codex",
+          "description": "Lightweight coding agent that runs in your terminal",
+          "stars": 137788,
+          "forks": 21814,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T02:03:29Z",
+          "archived": false,
+          "topics": [],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Codex CLI",
+          "summary": "Coding agent mã nguồn mở của OpenAI, chạy trong terminal của bạn."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Agentic coding in a terminal session"
+      ],
+      "platforms": [
+        "CLI",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://github.com/openai/codex",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://chatgpt.com/pricing",
+        "checkedAt": "2026-12-04",
+        "note": "Open-source CLI included across ChatGPT plans (limited Free access, Plus, Pro, Business/Enterprise) or billed pay-as-you-go with an OpenAI API key."
+      }
+    },
+    {
+      "id": "tool-continue",
+      "slug": "continue",
+      "title": "Continue",
+      "summary": "An open-source AI code assistant for your IDE: chat, edit and automate with the models you choose.",
+      "tags": [
+        "coding-assistant",
+        "ide",
+        "open-source"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Continue",
+        "url": "https://github.com/continuedev"
+      },
+      "sourceUrl": "https://github.com/continuedev/continue",
+      "docsUrl": "https://github.com/continuedev/continue",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-09T10:05:43Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:43.972Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-continue",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:43.972Z",
+          "lastAttemptAt": "2026-12-10T02:22:43.564Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-continue",
+          "repo": "continuedev/continue",
+          "status": "ok",
+          "htmlUrl": "https://github.com/continuedev/continue",
+          "description": "open-source coding agent",
+          "stars": 36642,
+          "forks": 5622,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-09T10:05:43Z",
+          "archived": false,
+          "topics": [
+            "agent",
+            "ai",
+            "cli",
+            "developer-tools",
+            "open-source"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Continue",
+          "summary": "Trợ lý code AI mã nguồn mở cho IDE: trò chuyện, chỉnh sửa và tự động hóa với mô hình do bạn chọn."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "AI assistance inside the editor"
+      ],
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": null,
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://github.com/continuedev/continue",
+        "checkedAt": "2026-12-04",
+        "note": "Apache-2.0 open-source IDE assistant; free to run with bring-your-own API keys or local models."
+      }
+    },
+    {
+      "id": "tool-crush",
+      "slug": "crush",
+      "title": "Crush",
+      "summary": "Charm's terminal-based AI coding agent with a polished interface and support for multiple models.",
+      "tags": [
+        "coding-agent",
+        "terminal"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Charm",
+        "url": "https://github.com/charmbracelet"
+      },
+      "sourceUrl": "https://github.com/charmbracelet/crush",
+      "docsUrl": "https://github.com/charmbracelet/crush",
+      "license": {
+        "spdxId": null,
+        "name": "Other",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-10T00:50:04Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:44.445Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-crush",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:44.445Z",
+          "lastAttemptAt": "2026-12-10T02:22:43.972Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-crush",
+          "repo": "charmbracelet/crush",
+          "status": "ok",
+          "htmlUrl": "https://github.com/charmbracelet/crush",
+          "description": "Glamourous agentic coding for all 💘",
+          "stars": 29321,
+          "forks": 2436,
+          "license": {
+            "spdxId": null,
+            "name": "Other"
+          },
+          "pushedAt": "2026-12-10T00:50:04Z",
+          "archived": false,
+          "topics": [
+            "agentic-ai",
+            "ai",
+            "llms",
+            "ravishing"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Crush",
+          "summary": "Coding agent AI trong terminal của Charm, có giao diện chỉn chu và hỗ trợ nhiều mô hình."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Agentic coding in the terminal"
+      ],
+      "platforms": [
+        "CLI",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": null,
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://github.com/charmbracelet/crush",
+        "checkedAt": "2026-12-04",
+        "note": "Source-available (FSL-1.1-MIT) CLI free to run locally with your own model API keys or routers, with optional hosted cloud options."
+      }
+    },
+    {
+      "id": "tool-devin-desktop",
+      "slug": "devin-desktop",
+      "title": "Devin Desktop",
+      "summary": "Cognition's AI-native desktop IDE and Agent Command Center (formerly Windsurf) powered by Devin Local, cloud agents, ACP, and MCP integration.",
+      "tags": [
+        "coding-agent",
+        "ide",
+        "editor",
+        "vscode",
+        "mcp",
+        "acp",
+        "windsurf"
+      ],
+      "topics": [
+        "agent-building",
+        "web-frontend"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Cognition",
+        "url": "https://cognition.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://docs.devin.ai/desktop/getting-started",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-grok-build",
+        "mcp-github"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Devin Desktop",
+          "summary": "IDE desktop tích hợp AI và Agent Command Center của Cognition (trước là Windsurf), chạy Devin Local, cloud agent, hỗ trợ ACP và MCP."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Multi-agent local and cloud software development in a VS Code-compatible desktop IDE (formerly Windsurf)"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://devin.ai/desktop",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://devin.ai/pricing",
+        "checkedAt": "2026-12-03",
+        "note": "Free tier with unlimited tab completions, inline edits, and light agent quota; paid Pro, Max, Teams, and Enterprise tiers expand frontier model and Devin Cloud quotas."
+      }
+    },
+    {
+      "id": "tool-gemini-cli",
+      "slug": "gemini-cli",
+      "title": "Gemini CLI",
+      "summary": "Google's open-source AI agent for the terminal: work on code and automate tasks with Gemini models.",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "open-source"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Google",
+        "url": "https://github.com/google-gemini"
+      },
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli",
+      "docsUrl": "https://github.com/google-gemini/gemini-cli",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-10T01:25:41Z",
+      "editorialUpdatedAt": "2026-12-04",
+      "lastSuccessfulSyncAt": "2026-12-10T02:22:43.564Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-tool-gemini-cli",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-10T02:22:43.564Z",
+          "lastAttemptAt": "2026-12-10T02:22:43.055Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-tool-gemini-cli",
+          "repo": "google-gemini/gemini-cli",
+          "status": "ok",
+          "htmlUrl": "https://github.com/google-gemini/gemini-cli",
+          "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "stars": 109841,
+          "forks": 15127,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-10T01:25:41Z",
+          "archived": false,
+          "topics": [
+            "ai",
+            "ai-agents",
+            "cli",
+            "gemini",
+            "gemini-api",
+            "mcp-client",
+            "mcp-server"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Gemini CLI",
+          "summary": "Agent AI mã nguồn mở của Google cho terminal: làm việc với code và tự động hóa tác vụ bằng các mô hình Gemini."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Agentic coding in the terminal"
+      ],
+      "platforms": [
+        "CLI",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": null,
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://github.com/google-gemini/gemini-cli",
+        "checkedAt": "2026-12-04",
+        "note": "Apache-2.0 open-source CLI supporting Google AI Studio free-tier quotas (rate-limited) as well as paid Gemini API, Vertex AI, and Gemini Code Assist licenses."
+      }
+    },
+    {
+      "id": "tool-github-copilot",
+      "slug": "github-copilot",
+      "title": "GitHub Copilot",
+      "summary": "AI coding assistant and agent mode integrated across VS Code, JetBrains IDEs, Neovim, Xcode, CLI, and GitHub pull requests with MCP support.",
+      "tags": [
+        "coding-assistant",
+        "coding-agent",
+        "vscode",
+        "jetbrains",
+        "github",
+        "mcp"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "GitHub",
+        "url": "https://github.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://docs.github.com/en/copilot",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "mcp-github",
+        "tool-grok-build",
+        "skill-gh-fix-ci"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "GitHub Copilot",
+          "summary": "Trợ lý và agent lập trình AI tích hợp trong VS Code, JetBrains, Neovim, Xcode, CLI và GitHub pull request, hỗ trợ MCP."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Inline code suggestions, chat, and agentic edits across major IDEs and GitHub workflows"
+      ],
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "Neovim",
+        "Xcode",
+        "CLI",
+        "Web"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://github.com/features/copilot",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://github.com/features/copilot/plans",
+        "checkedAt": "2026-11-20",
+        "note": "Free tier with monthly allowance; paid Pro, Pro+, Business, and Enterprise plans expand model credits and organization controls."
+      }
+    },
+    {
+      "id": "tool-goose",
+      "slug": "goose",
+      "title": "Goose",
+      "summary": "Open-source local AI agent for the CLI and desktop that automates coding, testing, and workflow tasks using MCP extensions and 85+ LLM providers.",
+      "tags": [
+        "coding-agent",
+        "cli",
+        "desktop",
+        "open-source",
+        "mcp",
+        "local-llm"
+      ],
+      "topics": [
+        "agent-building",
+        "devops"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Agentic AI Foundation (Goose)",
+        "url": "https://github.com/aaif-goose"
+      },
+      "sourceUrl": "https://github.com/aaif-goose/goose",
+      "docsUrl": "https://goose-docs.ai/docs/quickstart/",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": "https://github.com/aaif-goose/goose/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-opencode",
+        "tool-aider",
+        "mcp-filesystem"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Goose",
+          "summary": "Agent AI cục bộ mã nguồn mở cho CLI và desktop, tự động hóa lập trình, kiểm thử và tác vụ kỹ thuật qua tiện ích mở rộng MCP và nhiều nhà cung cấp LLM."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Extensible local coding and automation agent powered by MCP servers and user-chosen models"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://goose-docs.ai/",
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://github.com/aaif-goose/goose",
+        "checkedAt": "2026-11-20",
+        "note": "Apache-2.0 open-source agent; free to run locally with Ollama or your own LLM provider keys."
+      }
+    },
+    {
+      "id": "tool-grok-build",
+      "slug": "grok-build",
+      "title": "Grok Build",
+      "summary": "SpaceXSI / xAI agentic coding environment (formerly Cursor by Anysphere) featuring the Agents Window desktop app, TUI, cloud agents, and MCP support.",
+      "tags": [
+        "coding-agent",
+        "ide",
+        "editor",
+        "terminal",
+        "mcp",
+        "cursor"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "SpaceXSI / xAI (Anysphere)",
+        "url": "https://docs.grok.com/build"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://docs.grok.com/build",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "mcp-github",
+        "mcp-context7",
+        "tool-devin-desktop"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Grok Build",
+          "summary": "Môi trường lập trình agent của SpaceXSI / xAI (trước là Cursor của Anysphere) với ứng dụng Agents Window, TUI, cloud agent và hỗ trợ MCP."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Concurrent multi-agent codebase editing, review, and cloud agent execution via desktop app and TUI (formerly Cursor)"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://grok.com/product/build",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://grok.com/pricing",
+        "checkedAt": "2026-12-03",
+        "note": "Free tier with limited agent requests; paid X Subscription tiers (Plus, Premium, Super, Ultra) and API key billing expand usage pools, cloud agents, and third-party model access."
+      }
+    },
+    {
+      "id": "tool-jetbrains-air",
+      "slug": "jetbrains-air",
+      "title": "JetBrains Air",
+      "summary": "JetBrains' agentic software development system (successor to JetBrains AI) orchestrating Junie and ACP-compatible agents across IDEs, cloud worktrees, and mobile.",
+      "tags": [
+        "coding-agent",
+        "jetbrains",
+        "ide",
+        "java",
+        "kotlin",
+        "python",
+        "acp",
+        "jetbrains-ai"
+      ],
+      "topics": [
+        "java-spring",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "JetBrains",
+        "url": "https://www.jetbrains.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://www.jetbrains.com/help/air/overview.html",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-github-copilot",
+        "prompt-review-spring-boot-api"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "JetBrains Air",
+          "summary": "Hệ thống phát triển phần mềm dạng agent của JetBrains (kế nhiệm JetBrains AI), điều phối Junie và các agent chuẩn ACP trong IDE, cloud và di động."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Multi-agent code generation, diff review, and cloud orchestration across JetBrains IDEs with Junie and ACP agents"
+      ],
+      "platforms": [
+        "JetBrains IDEs",
+        "macOS",
+        "Windows",
+        "Linux",
+        "Cloud"
+      ],
+      "languages": [
+        "Java",
+        "Kotlin",
+        "TypeScript",
+        "Python",
+        "Go",
+        "C#",
+        "Multi-language"
+      ],
+      "websiteUrl": "https://www.jetbrains.com/air/",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://www.jetbrains.com/help/air/plans-and-pricing.html",
+        "checkedAt": "2026-12-03",
+        "note": "Free Basic tier and BYO model/ACP support; paid Business and Enterprise plans plus AI credits add team governance, analytics, and hosted compute."
+      }
+    },
+    {
+      "id": "tool-kilo-code",
+      "slug": "kilo-code",
+      "title": "Kilo Code",
+      "summary": "Open-source AI coding agent for VS Code, JetBrains, and CLI with multi-model routing, inline autocomplete, diff review panels, and local LLM support.",
+      "tags": [
+        "coding-agent",
+        "vscode",
+        "jetbrains",
+        "cli",
+        "open-source",
+        "byok"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Kilo Org",
+        "url": "https://github.com/Kilo-Org"
+      },
+      "sourceUrl": "https://github.com/Kilo-Org/kilocode",
+      "docsUrl": "https://kilo.ai/docs",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License (client)",
+        "url": "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-cline",
+        "tool-continue",
+        "tool-opencode"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Kilo Code",
+          "summary": "Coding agent mã nguồn mở cho VS Code, JetBrains và CLI, hỗ trợ chọn nhiều mô hình, hoàn thành mã trực tiếp, khung diff và mô hình cục bộ."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Open-source IDE and CLI coding agent supporting hundreds of cloud models, BYOK, and local runtimes"
+      ],
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://kilo.ai",
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://kilo.ai",
+        "checkedAt": "2026-11-20",
+        "note": "MIT-licensed extensions and CLI are free with BYOK or local models; optional managed model gateway passes provider token rates through."
+      }
+    },
+    {
+      "id": "tool-kiro",
+      "slug": "kiro",
+      "title": "Kiro",
+      "summary": "AWS spec-driven agentic IDE and CLI (successor to Amazon Q Developer IDE extensions) with structured specs, steering files, event hooks, ACP, and MCP support.",
+      "tags": [
+        "aws",
+        "coding-agent",
+        "ide",
+        "cli",
+        "mcp",
+        "acp",
+        "amazon-q"
+      ],
+      "topics": [
+        "devops",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Amazon Web Services",
+        "url": "https://aws.amazon.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://kiro.dev/docs/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "mcp-aws",
+        "mcp-amazon-eks",
+        "tool-github-copilot"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Kiro",
+          "summary": "IDE và CLI lập trình agent theo đặc tả (spec-driven) của AWS (kế nhiệm tiện ích IDE Amazon Q Developer), hỗ trợ steering file, hook, ACP và MCP."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Spec-driven autonomous software development in a standalone VS Code-based IDE and CLI from AWS"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language",
+        "Java",
+        "Python",
+        "TypeScript"
+      ],
+      "websiteUrl": "https://kiro.dev/",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://kiro.dev/pricing/",
+        "checkedAt": "2026-12-03",
+        "note": "Free tier with monthly credit allowance; paid Pro, Pro+, Pro Max, and Power plans expand monthly agentic credits (supersedes legacy Amazon Q Developer IDE Pro plans)."
+      }
+    },
+    {
+      "id": "tool-opencode",
+      "slug": "opencode",
+      "title": "OpenCode",
+      "summary": "Open-source, model-agnostic AI coding agent for the terminal, desktop, and IDE with support for 75+ LLM providers, local models, and MCP servers.",
+      "tags": [
+        "coding-agent",
+        "terminal",
+        "cli",
+        "open-source",
+        "byok",
+        "mcp"
+      ],
+      "topics": [
+        "agent-building",
+        "devops"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anomaly",
+        "url": "https://github.com/anomalyco"
+      },
+      "sourceUrl": "https://github.com/anomalyco/opencode",
+      "docsUrl": "https://opencode.ai/docs",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-claude-code",
+        "tool-aider",
+        "tool-codex-cli"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "OpenCode",
+          "summary": "Coding agent mã nguồn mở không phụ thuộc mô hình cho terminal, desktop và IDE, hỗ trợ hơn 75 nhà cung cấp LLM, mô hình cục bộ và MCP."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Model-agnostic terminal and desktop coding agent with bring-your-own-key or local inference"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "CLI"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://opencode.ai",
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://opencode.ai",
+        "checkedAt": "2026-11-20",
+        "note": "MIT-licensed client is free with your own API keys or local models; optional paid hosted model gateways are available."
+      }
+    },
+    {
+      "id": "tool-openhands",
+      "slug": "openhands",
+      "title": "OpenHands",
+      "summary": "Open-source autonomous software engineering agent and SDK (formerly OpenDevin) capable of editing repositories, running tests in sandboxes, and opening pull requests.",
+      "tags": [
+        "coding-agent",
+        "autonomous",
+        "open-source",
+        "sandbox",
+        "sdk",
+        "mcp"
+      ],
+      "topics": [
+        "agent-building",
+        "devops",
+        "testing"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "OpenHands",
+        "url": "https://github.com/OpenHands"
+      },
+      "sourceUrl": "https://github.com/OpenHands/OpenHands",
+      "docsUrl": "https://docs.openhands.dev",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License (core platform & SDK)",
+        "url": "https://github.com/OpenHands/OpenHands/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-opencode",
+        "tool-goose",
+        "mcp-docker"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "OpenHands",
+          "summary": "Nền tảng và SDK agent kỹ thuật phần mềm tự chủ mã nguồn mở (trước là OpenDevin), có thể sửa mã, chạy kiểm thử trong sandbox và tạo pull request."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Sandboxed autonomous software engineering tasks, issue resolution, and headless agent pipelines"
+      ],
+      "platforms": [
+        "Web",
+        "CLI",
+        "Docker",
+        "Linux",
+        "macOS"
+      ],
+      "languages": [
+        "Multi-language",
+        "Python",
+        "TypeScript"
+      ],
+      "websiteUrl": "https://www.openhands.dev",
+      "cost": {
+        "model": "open-source",
+        "evidenceUrl": "https://www.openhands.dev/pricing",
+        "checkedAt": "2026-11-20",
+        "note": "MIT open-source core runs free locally with your own LLM keys; paid Teams and Enterprise tiers add multi-user governance and SSO."
+      }
+    },
+    {
+      "id": "tool-orkas",
+      "slug": "orkas",
+      "title": "Orkas",
+      "summary": "MIT-licensed desktop AI workspace that coordinates specialist agents for software tasks, project research and document outputs.",
+      "tags": [
+        "coding-agent",
+        "desktop",
+        "open-source",
+        "mcp"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Orkas",
+        "url": "https://github.com/Orkas-AI"
+      },
+      "sourceUrl": "https://github.com/Orkas-AI/Orkas",
+      "docsUrl": "https://orkas.ai/docs/",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/Orkas-AI/Orkas/blob/main/LICENSE",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-09",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-09",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-goose",
+        "tool-opencode"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Orkas",
+          "summary": "Không gian làm việc AI trên macOS và Windows, mã nguồn mở theo giấy phép MIT. Có thể phân công các tác vụ kiểm tra mã và lập kế hoạch kiểm thử cho từng tác nhân rồi xem lại kết quả."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Review a repository change by delegating code inspection and test planning to separate agents, then review the resulting files from one workspace."
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://orkas.ai/?utm_source=kitlocal&utm_medium=explore",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://orkas.ai/pricing/",
+        "checkedAt": "2026-12-09",
+        "note": "The source is available under MIT and the desktop product offers a free plan. Optional model usage and hosted services can carry costs."
+      }
+    },
+    {
+      "id": "tool-tabnine",
+      "slug": "tabnine",
+      "title": "Tabnine",
+      "summary": "Enterprise AI code intelligence platform acquired by Tricentis in July 2026, integrating its Enterprise Context Engine into Tricentis's agentic quality engineering platform.",
+      "tags": [
+        "coding-assistant",
+        "privacy",
+        "enterprise",
+        "self-hosted",
+        "vscode",
+        "jetbrains"
+      ],
+      "topics": [
+        "code-review",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Tricentis (Tabnine)",
+        "url": "https://www.tricentis.com"
+      },
+      "sourceUrl": null,
+      "docsUrl": "https://docs.tabnine.com/main",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-github-copilot",
+        "tool-continue"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Tabnine",
+          "summary": "Nền tảng trí tuệ mã nguồn AI cho doanh nghiệp được Tricentis mua lại tháng 7/2026, tích hợp Enterprise Context Engine vào nền tảng kiểm thử agentic của Tricentis."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Enterprise-controlled code completion and chat with air-gapped or VPC self-hosting options"
+      ],
+      "platforms": [
+        "VS Code",
+        "JetBrains",
+        "Visual Studio",
+        "Eclipse",
+        "Neovim"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://www.tricentis.com/products",
+      "cost": {
+        "model": "paid",
+        "evidenceUrl": "https://www.tricentis.com/contact-us",
+        "checkedAt": "2026-12-03",
+        "note": "Acquired by Tricentis in July 2026; standalone individual onboarding is discontinued and enterprise access is sales-led via Tricentis."
+      }
+    },
+    {
+      "id": "tool-warp",
+      "slug": "warp",
+      "title": "Warp",
+      "summary": "Modern GPU-accelerated terminal with an integrated agent mode for natural-language command generation, multi-step debugging, and codebase edits.",
+      "tags": [
+        "terminal",
+        "cli",
+        "coding-agent",
+        "devops",
+        "rust"
+      ],
+      "topics": [
+        "devops",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Warp",
+        "url": "https://www.warp.dev"
+      },
+      "sourceUrl": "https://github.com/warpdotdev/warp",
+      "docsUrl": "https://docs.warp.dev",
+      "license": {
+        "spdxId": "AGPL-3.0-or-later",
+        "name": "AGPL-3.0 (client) / MIT (UI crates)",
+        "url": "https://github.com/warpdotdev/warp",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-claude-code",
+        "tool-codex-cli",
+        "mcp-git"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Warp",
+          "summary": "Terminal tăng tốc GPU tích hợp chế độ agent hỗ trợ sinh lệnh shell từ ngôn ngữ tự nhiên, gỡ lỗi nhiều bước và chỉnh sửa mã nguồn."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Terminal workflow acceleration, shell command generation, and agentic debugging in a modern shell"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Shell",
+        "Multi-language"
+      ],
+      "websiteUrl": "https://www.warp.dev",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://www.warp.dev/pricing",
+        "checkedAt": "2026-11-20",
+        "note": "Free tier includes the terminal and BYOK agent CLI; paid tiers bundle hosted AI credits and team administration."
+      }
+    },
+    {
+      "id": "tool-zed-ai",
+      "slug": "zed-ai",
+      "title": "Zed",
+      "summary": "High-performance open-source code editor written in Rust with built-in AI assistant panels, edit prediction, MCP integration, and BYOK or local model support.",
+      "tags": [
+        "editor",
+        "rust",
+        "open-source",
+        "coding-agent",
+        "mcp",
+        "local-llm"
+      ],
+      "topics": [
+        "agent-building",
+        "web-frontend"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Zed Industries",
+        "url": "https://zed.dev"
+      },
+      "sourceUrl": "https://github.com/zed-industries/zed",
+      "docsUrl": "https://zed.dev/docs/ai/overview",
+      "license": {
+        "spdxId": "GPL-3.0-or-later",
+        "name": "GPL-3.0-or-later (editor) / Apache-2.0 (GPUI)",
+        "url": "https://github.com/zed-industries/zed/blob/main/LICENSE-GPL",
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-20",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-20",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-grok-build",
+        "tool-opencode"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Zed",
+          "summary": "Trình soạn thảo mã nguồn mở viết bằng Rust hiệu năng cao, tích hợp sẵn trợ lý AI, dự đoán chỉnh sửa, MCP và chạy mô hình cục bộ hoặc BYOK."
+        }
+      },
+      "type": "tool",
+      "jobs": [
+        "Low-latency code editing with integrated AI workflows, MCP servers, and local or bring-your-own-key models"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "languages": [
+        "Multi-language"
+      ],
+      "websiteUrl": "https://zed.dev",
+      "cost": {
+        "model": "freemium",
+        "evidenceUrl": "https://zed.dev/pricing",
+        "checkedAt": "2026-11-20",
+        "note": "Open-source editor is free with local models or user API keys; optional paid plans provide Zed-hosted model credits."
+      }
+    }
+  ]
+}
