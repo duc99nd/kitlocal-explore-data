@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T02:25:53.482Z",
+  "generatedAt": "2026-12-11T02:27:01.729Z",
   "skills": [
     {
       "id": "anthropics/skills/skills/academy-guide",
@@ -9,9 +9,9 @@
       "repo": "anthropics/skills",
       "path": "skills/academy-guide/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -32,9 +32,9 @@
       "repo": "anthropics/skills",
       "path": "skills/algorithmic-art/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -55,9 +55,9 @@
       "repo": "anthropics/skills",
       "path": "skills/brand-guidelines/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -78,9 +78,9 @@
       "repo": "anthropics/skills",
       "path": "skills/canvas-design/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -101,9 +101,9 @@
       "repo": "anthropics/skills",
       "path": "skills/claude-api/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -124,9 +124,9 @@
       "repo": "anthropics/skills",
       "path": "skills/discernment-nudge/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop"
       ],
@@ -147,9 +147,9 @@
       "repo": "anthropics/skills",
       "path": "skills/doc-coauthoring/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -170,9 +170,9 @@
       "repo": "anthropics/skills",
       "path": "skills/docx/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -193,9 +193,9 @@
       "repo": "anthropics/skills",
       "path": "skills/frontend-design/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop"
       ],
@@ -216,9 +216,9 @@
       "repo": "anthropics/skills",
       "path": "skills/internal-comms/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -239,9 +239,9 @@
       "repo": "anthropics/skills",
       "path": "skills/mcp-builder/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -262,9 +262,9 @@
       "repo": "anthropics/skills",
       "path": "skills/pdf/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -285,9 +285,9 @@
       "repo": "anthropics/skills",
       "path": "skills/pptx/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "diagrams-slides"
       ],
@@ -308,9 +308,9 @@
       "repo": "anthropics/skills",
       "path": "skills/skill-creator/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -331,9 +331,9 @@
       "repo": "anthropics/skills",
       "path": "skills/slack-gif-creator/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -354,9 +354,9 @@
       "repo": "anthropics/skills",
       "path": "skills/theme-factory/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -377,9 +377,9 @@
       "repo": "anthropics/skills",
       "path": "skills/web-artifacts-builder/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "design-systems"
@@ -401,9 +401,9 @@
       "repo": "anthropics/skills",
       "path": "skills/webapp-testing/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -424,9 +424,9 @@
       "repo": "anthropics/skills",
       "path": "skills/xlsx/SKILL.md",
       "ref": "main",
-      "stars": 206407,
+      "stars": 206799,
       "updatedAt": "2026-12-04T17:29:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -447,9 +447,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/composition-patterns/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend"
       ],
@@ -470,9 +470,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/deploy-to-vercel/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -493,9 +493,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/react-best-practices/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend"
       ],
@@ -516,9 +516,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/react-native-skills/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -539,9 +539,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/react-view-transitions/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "motion-video"
@@ -563,9 +563,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/vercel-cli-with-tokens/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -586,9 +586,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/vercel-optimize/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -609,9 +609,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/web-design-guidelines/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -632,9 +632,9 @@
       "repo": "vercel-labs/agent-skills",
       "path": "skills/writing-guidelines/SKILL.md",
       "ref": "main",
-      "stars": 35743,
+      "stars": 35783,
       "updatedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -655,9 +655,9 @@
       "repo": "obra/superpowers",
       "path": "skills/brainstorming/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -678,9 +678,9 @@
       "repo": "obra/superpowers",
       "path": "skills/diagnosing-superpowers/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -701,9 +701,9 @@
       "repo": "obra/superpowers",
       "path": "skills/dispatching-parallel-agents/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -724,9 +724,9 @@
       "repo": "obra/superpowers",
       "path": "skills/executing-plans/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent",
         "coding"
@@ -748,9 +748,9 @@
       "repo": "obra/superpowers",
       "path": "skills/finishing-a-development-branch/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -771,9 +771,9 @@
       "repo": "obra/superpowers",
       "path": "skills/receiving-code-review/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -794,9 +794,9 @@
       "repo": "obra/superpowers",
       "path": "skills/requesting-code-review/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -817,9 +817,9 @@
       "repo": "obra/superpowers",
       "path": "skills/subagent-driven-development/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -840,9 +840,9 @@
       "repo": "obra/superpowers",
       "path": "skills/systematic-debugging/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -863,9 +863,9 @@
       "repo": "obra/superpowers",
       "path": "skills/test-driven-development/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -886,9 +886,9 @@
       "repo": "obra/superpowers",
       "path": "skills/using-git-worktrees/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -909,9 +909,9 @@
       "repo": "obra/superpowers",
       "path": "skills/using-superpowers/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -932,9 +932,9 @@
       "repo": "obra/superpowers",
       "path": "skills/verification-before-completion/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -955,9 +955,9 @@
       "repo": "obra/superpowers",
       "path": "skills/writing-plans/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -978,9 +978,9 @@
       "repo": "obra/superpowers",
       "path": "skills/writing-skills/SKILL.md",
       "ref": "main",
-      "stars": 335530,
-      "updatedAt": "2026-12-09T21:53:55Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 336033,
+      "updatedAt": "2026-12-11T00:51:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -1001,9 +1001,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/aspnet-core/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend"
       ],
@@ -1024,9 +1024,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/chatgpt-apps/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -1047,9 +1047,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/cli-creator/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend"
       ],
@@ -1070,9 +1070,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/cloudflare-deploy/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops",
         "cloud-infra"
@@ -1094,9 +1094,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/define-goal/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -1117,9 +1117,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/gh-address-comments/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -1140,9 +1140,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/gh-fix-ci/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -1163,9 +1163,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/hatch-pet/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -1186,9 +1186,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/jupyter-notebook/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -1209,9 +1209,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/linear/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -1232,9 +1232,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/migrate-to-codex/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -1255,9 +1255,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/netlify-deploy/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -1278,9 +1278,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/notion-knowledge-capture/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -1301,9 +1301,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/notion-meeting-intelligence/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -1324,9 +1324,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/notion-research-documentation/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes",
         "ml-research"
@@ -1348,9 +1348,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/notion-spec-to-implementation/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -1371,9 +1371,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/openai-docs/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -1394,9 +1394,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/pdf/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -1417,9 +1417,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/playwright-interactive/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -1440,9 +1440,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/playwright/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -1463,9 +1463,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/render-deploy/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -1486,9 +1486,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/screenshot/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -1509,9 +1509,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/security-best-practices/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux",
         "security",
@@ -1534,9 +1534,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/security-ownership-map/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "security"
       ],
@@ -1557,9 +1557,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/security-threat-model/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "security"
       ],
@@ -1580,9 +1580,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/sentry/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -1603,9 +1603,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/speech/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -1626,9 +1626,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/transcribe/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -1649,9 +1649,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/vercel-deploy/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -1672,9 +1672,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/winui-app/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -1695,9 +1695,9 @@
       "repo": "openai/skills",
       "path": "skills/.curated/yeet/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -1718,9 +1718,9 @@
       "repo": "openai/skills",
       "path": "skills/.system/imagegen/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -1741,9 +1741,9 @@
       "repo": "openai/skills",
       "path": "skills/.system/openai-docs/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -1764,9 +1764,9 @@
       "repo": "openai/skills",
       "path": "skills/.system/plugin-creator/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -1787,9 +1787,9 @@
       "repo": "openai/skills",
       "path": "skills/.system/skill-creator/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -1810,9 +1810,9 @@
       "repo": "openai/skills",
       "path": "skills/.system/skill-installer/SKILL.md",
       "ref": "main",
-      "stars": 29413,
+      "stars": 29436,
       "updatedAt": "2026-10-28T17:31:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mcp-plugins"
       ],
@@ -1833,9 +1833,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cli/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -1856,9 +1856,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-aws-context-discovery/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -1879,9 +1879,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-python-env-setup/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -1902,9 +1902,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-sagemaker-deployment-planner/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -1925,9 +1925,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -1948,9 +1948,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -1971,9 +1971,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-cloud-serving-image-selection/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra",
         "images-art"
@@ -1995,9 +1995,9 @@
       "repo": "huggingface/skills",
       "path": "skills/hf-mem/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2018,9 +2018,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-datasets/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -2041,9 +2041,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-gradio/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -2064,9 +2064,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-papers/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2087,9 +2087,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-spaces/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -2110,9 +2110,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-trackio/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2133,9 +2133,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-vision-trainer/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2156,9 +2156,9 @@
       "repo": "huggingface/skills",
       "path": "skills/huggingface-zerogpu/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -2179,9 +2179,9 @@
       "repo": "huggingface/skills",
       "path": "skills/train-sentence-transformers/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2202,9 +2202,9 @@
       "repo": "huggingface/skills",
       "path": "skills/transformers-js/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -2225,9 +2225,9 @@
       "repo": "huggingface/skills",
       "path": "skills/trl-training/SKILL.md",
       "ref": "main",
-      "stars": 11494,
-      "updatedAt": "2026-12-09T12:34:47Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 11495,
+      "updatedAt": "2026-12-10T14:10:21Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -2248,9 +2248,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/ab-testing/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -2271,9 +2271,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/ad-creative/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2294,9 +2294,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/ads/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2317,9 +2317,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/ai-seo/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "seo-geo"
       ],
@@ -2330,7 +2330,7 @@
       "hasClaudePluginJson": true,
       "hasGeminiManifest": false,
       "hasCopilotPluginManifest": false,
-      "hasScripts": false,
+      "hasScripts": true,
       "author": null
     },
     {
@@ -2340,9 +2340,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/analytics/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -2359,15 +2359,16 @@
     {
       "id": "coreyhaines31/marketingskills/skills/aso",
       "name": "aso",
-      "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors.",
+      "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-creative. For web pages that drive installs, see cro.",
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/aso/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
-        "competitor-intel"
+        "competitor-intel",
+        "marketing"
       ],
       "license": "MIT",
       "licenseSource": "repo",
@@ -2386,9 +2387,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/attribution/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -2409,9 +2410,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/churn-prevention/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -2432,9 +2433,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/co-marketing/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2455,9 +2456,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/cold-email/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -2478,9 +2479,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/community-marketing/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -2501,9 +2502,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/competitor-profiling/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "competitor-intel"
       ],
@@ -2524,9 +2525,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/competitors/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "competitor-intel"
       ],
@@ -2547,9 +2548,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/content-strategy/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -2570,9 +2571,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/conversion-tracking/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -2593,9 +2594,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/copy-editing/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -2616,9 +2617,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/copywriting/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -2639,9 +2640,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/cro/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -2652,7 +2653,7 @@
       "hasClaudePluginJson": true,
       "hasGeminiManifest": false,
       "hasCopilotPluginManifest": false,
-      "hasScripts": false,
+      "hasScripts": true,
       "author": null
     },
     {
@@ -2662,9 +2663,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/customer-research/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "competitor-intel",
         "ml-research"
@@ -2686,9 +2687,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/directory-submissions/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "competitor-intel"
       ],
@@ -2709,9 +2710,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/emails/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -2732,9 +2733,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/events/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2755,9 +2756,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/free-tools/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2778,9 +2779,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/image/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -2801,9 +2802,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/influencer-marketing/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -2824,9 +2825,9 @@
       "repo": "coreyhaines31/marketingskills",
       "path": "skills/launch/SKILL.md",
       "ref": "main",
-      "stars": 65447,
-      "updatedAt": "2026-12-09T23:43:30Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 65662,
+      "updatedAt": "2026-12-11T02:11:43Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "marketing"
       ],
@@ -2847,9 +2848,9 @@
       "repo": "latent-spaces/brag",
       "path": "skills/brag-slim/SKILL.md",
       "ref": "main",
-      "stars": 23876,
+      "stars": 23940,
       "updatedAt": "2026-11-15T17:07:46Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -2870,9 +2871,9 @@
       "repo": "latent-spaces/brag",
       "path": "skills/brag/SKILL.md",
       "ref": "main",
-      "stars": 23876,
+      "stars": 23940,
       "updatedAt": "2026-11-15T17:07:46Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -2893,9 +2894,9 @@
       "repo": "alchaincyf/huashu-motion",
       "path": "skills/huashu-motion/SKILL.md",
       "ref": "main",
-      "stars": 3573,
-      "updatedAt": "2026-12-08T03:59:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3592,
+      "updatedAt": "2026-12-10T12:34:19Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -2916,9 +2917,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-best-practices/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video",
         "ui-ux"
@@ -2940,9 +2941,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-captions/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -2963,9 +2964,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-create/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -2986,9 +2987,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-docs/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3009,9 +3010,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-elements/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3032,9 +3033,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-interactivity/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3055,9 +3056,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-license/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3078,9 +3079,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-maps/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3101,9 +3102,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-markup/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3124,9 +3125,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-multimedia/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3147,9 +3148,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-render/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3170,9 +3171,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-saas/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3193,9 +3194,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-studio/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3216,9 +3217,9 @@
       "repo": "remotion-dev/skills",
       "path": "skills/remotion-upgrade/SKILL.md",
       "ref": "main",
-      "stars": 9073,
+      "stars": 9127,
       "updatedAt": "2026-12-07T10:56:44Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3235,13 +3236,13 @@
     {
       "id": "smixs/visual-skills/image",
       "name": "image",
-      "description": "Image prompting skill for Nano Banana (NBP/NB2) and GPT Image 2.5 (Flare/Sunburst). Writes ready-to-use prompts with model/quality/size recommendations. Use when: \"нарисуй\", \"сгенерируй картинку\", \"image prompt\", \"промпт для картинки\", blog covers, slides, posters, product shots, UI mockups, storyboards, character sheets, edit/colorize, style transfer, vision analysis, image-to-prompt, nb, NBP, NB2, gpt-image-2.5, multi-panel grids, ecommerce product photography, fashion editorial, food/beverage ads, cinematic portraits. Do NOT use for: video (use video skill), 3D models, audio, non-image tasks.",
+      "description": "Image prompting skill for the Nano Banana family (NB3 / NB2.1 / NB2 / NB2 Lite / NBP) and GPT Image family (2.6 & 2.5 Flare/Sunburst). Writes ready-to-use prompts with model, quality, complexity, thinking, format, and size recommendations. Use when: \"нарисуй\", \"сгенерируй картинку\", \"image prompt\", \"промпт для картинки\", blog covers, slides, posters, product shots, UI mockups, storyboards, character sheets, edit/colorize, style transfer, vision analysis, image-to-prompt, nb, NB3, NB2.1, NB2, NBP, nano banana, gpt-image-2.6, gpt-image-2.5, multi-panel grids, transparent PNG cutouts, layer decomposition, parallax layers, editable SVG, animated GIFs, markup/mask editing, 8K upscaling, dense visual perception (segmentation masks, depth maps, 3D surface normals), ecommerce product photography, fashion editorial, food/beverage ads, cinematic portraits. Do NOT use for: video (use video skill), 3D models, audio, non-image tasks.",
       "repo": "smixs/visual-skills",
       "path": "image/SKILL.md",
       "ref": "main",
-      "stars": 865,
-      "updatedAt": "2026-12-06T11:12:37Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 875,
+      "updatedAt": "2026-12-10T04:30:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -3262,9 +3263,9 @@
       "repo": "smixs/visual-skills",
       "path": "video/SKILL.md",
       "ref": "main",
-      "stars": 865,
-      "updatedAt": "2026-12-06T11:12:37Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 875,
+      "updatedAt": "2026-12-10T04:30:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -3285,9 +3286,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/climb/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3308,9 +3309,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/faq/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -3331,9 +3332,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/hackathon/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3354,9 +3355,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/maturity/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3377,9 +3378,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/office-hours/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3400,9 +3401,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/patterns/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review",
         "productivity-ops"
@@ -3424,9 +3425,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/champion-kit/skills/routines/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3447,9 +3448,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -3470,9 +3471,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/breakdown-diagnosis/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3493,9 +3494,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/breakdown-to-next-report/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3516,9 +3517,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/custom-connector/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend",
         "productivity-ops"
@@ -3540,9 +3541,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/customer-inquiry-intake/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cro-sales"
       ],
@@ -3563,9 +3564,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/daily-production-report/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3586,9 +3587,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/data-consolidate/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -3609,9 +3610,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/design-space-explore/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research",
         "productivity-ops"
@@ -3633,9 +3634,9 @@
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/claude-for-manufacturing/skills/inspection-to-capa/SKILL.md",
       "ref": "main",
-      "stars": 49524,
-      "updatedAt": "2026-12-10T00:22:02Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 49601,
+      "updatedAt": "2026-12-11T00:05:24Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -3656,9 +3657,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/agents-sdk/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -3679,9 +3680,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/artifacts/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3702,9 +3703,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/basin/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -3725,9 +3726,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cf-cli/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -3748,9 +3749,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-app-bootstrap/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3771,9 +3772,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-email-service/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3794,9 +3795,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-one-migrations/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra",
         "security"
@@ -3818,9 +3819,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare-one/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "security",
         "cloud-infra"
@@ -3842,9 +3843,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/cloudflare/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3865,9 +3866,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/durable-objects/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3888,9 +3889,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/flagship/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3911,9 +3912,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/frameworks-on-cloudflare/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3934,9 +3935,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/gateway-workers/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -3957,9 +3958,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/k2/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -3980,9 +3981,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/nextjs-on-cloudflare/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra",
         "frontend"
@@ -4004,9 +4005,9 @@
       "repo": "cloudflare/skills",
       "path": "skills/programmable-flow-protection/SKILL.md",
       "ref": "main",
-      "stars": 3642,
-      "updatedAt": "2026-12-09T13:29:00Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3651,
+      "updatedAt": "2026-12-10T02:57:28Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4027,9 +4028,9 @@
       "repo": "supabase/agent-skills",
       "path": "skills/supabase-postgres-best-practices/SKILL.md",
       "ref": "main",
-      "stars": 3219,
+      "stars": 3228,
       "updatedAt": "2026-12-02T10:57:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -4050,9 +4051,9 @@
       "repo": "supabase/agent-skills",
       "path": "skills/supabase/SKILL.md",
       "ref": "main",
-      "stars": 3219,
+      "stars": 3228,
       "updatedAt": "2026-12-02T10:57:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -4073,9 +4074,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4096,9 +4097,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4119,9 +4120,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/metronome/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops",
         "backend"
@@ -4143,9 +4144,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend"
       ],
@@ -4166,9 +4167,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend"
       ],
@@ -4189,9 +4190,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4212,9 +4213,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4235,9 +4236,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4258,9 +4259,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend",
         "code-review"
@@ -4282,9 +4283,9 @@
       "repo": "stripe/ai",
       "path": "providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md",
       "ref": "main",
-      "stars": 2125,
-      "updatedAt": "2026-12-09T21:14:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 2131,
+      "updatedAt": "2026-12-10T18:41:57Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4305,9 +4306,9 @@
       "repo": "shadcn-ui/ui",
       "path": "skills/migrate-radix-to-base/SKILL.md",
       "ref": "main",
-      "stars": 130372,
-      "updatedAt": "2026-12-08T08:25:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 130444,
+      "updatedAt": "2026-12-10T16:15:37Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -4328,9 +4329,9 @@
       "repo": "shadcn-ui/ui",
       "path": "skills/shadcn/SKILL.md",
       "ref": "main",
-      "stars": 130372,
-      "updatedAt": "2026-12-08T08:25:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 130444,
+      "updatedAt": "2026-12-10T16:15:37Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -4351,9 +4352,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/aks-cost-optimization/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops",
         "cloud-infra"
@@ -4375,9 +4376,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/aks-gpu-inference/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4398,9 +4399,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/aks-known-issues/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4421,9 +4422,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/aks-network-capture/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4444,9 +4445,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/aks-troubleshooting/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4467,9 +4468,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/aks-skills/skills/azure-search-nav/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4490,9 +4491,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-advisor/skills/azure-advisor-actionability/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4513,9 +4514,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-advisor/skills/azure-advisor-cost-optimization/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra",
         "finance-finops"
@@ -4537,9 +4538,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-advisor/skills/azure-advisor/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "cloud-infra"
       ],
@@ -4560,9 +4561,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4583,9 +4584,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-cost/skills/cost-estimation/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4606,9 +4607,9 @@
       "repo": "microsoft/skills",
       "path": ".github/plugins/azure-cost/skills/cost-governance/SKILL.md",
       "ref": "main",
-      "stars": 3327,
-      "updatedAt": "2026-12-09T11:04:31Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 3330,
+      "updatedAt": "2026-12-10T11:04:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "finance-finops"
       ],
@@ -4629,9 +4630,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend"
       ],
@@ -4652,9 +4653,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-build/skills/remotion/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -4675,9 +4676,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-build/skills/shadcn-ui/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -4698,9 +4699,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-utilities/skills/design-md/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -4721,9 +4722,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -4744,9 +4745,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-utilities/skills/site-md/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -4767,9 +4768,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -4790,9 +4791,9 @@
       "repo": "google-labs-code/stitch-skills",
       "path": "plugins/stitch-utilities/skills/taste-design/SKILL.md",
       "ref": "main",
-      "stars": 17577,
-      "updatedAt": "2026-12-07T19:46:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 17738,
+      "updatedAt": "2026-12-10T13:13:03Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop",
         "design-systems"
@@ -4814,9 +4815,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/agent-tui/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing",
         "multi-agent"
@@ -4838,9 +4839,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/async-pr-review/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -4861,9 +4862,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/behavioral-evals/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -4884,9 +4885,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/ci/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -4907,9 +4908,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/code-reviewer/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -4930,9 +4931,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/docs-changelog/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -4953,9 +4954,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/docs-writer/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -4976,9 +4977,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/github-issue-creator/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -4999,9 +5000,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/pr-address-comments/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -5022,9 +5023,9 @@
       "repo": "google-gemini/gemini-cli",
       "path": ".gemini/skills/pr-creator/SKILL.md",
       "ref": "main",
-      "stars": 109841,
-      "updatedAt": "2026-12-10T01:25:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 109881,
+      "updatedAt": "2026-12-11T01:33:36Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -5045,9 +5046,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo-experiments/skills/expo-mascot/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5068,9 +5069,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo-experiments/skills/expo-migrate-module/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5091,9 +5092,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-app-stores/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5114,9 +5115,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-hosting/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops",
         "cloud-infra"
@@ -5138,9 +5139,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-observe/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics"
       ],
@@ -5157,13 +5158,13 @@
     {
       "id": "expo/skills/plugins/expo/skills/eas-simulator",
       "name": "eas-simulator",
-      "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'Expo Simulators', 'EAS Simulator', or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices.",
+      "description": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). Read before using eas simulator commands. Use to run a build, drive an app, take screenshots, share a preview, or inspect an existing session for app logs, crash reports, HTTP requests, or HAR files. Use for cloud or headless environments that lack the requested simulator. On macOS, use for remote or shareable sessions, an iOS version that is unavailable locally, or a requested remote agent workflow. Local simulators, physical devices, web previews, and EAS Build or Update use other workflows.",
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-simulator/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5184,9 +5185,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-update-insights/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "data-analytics",
         "mobile"
@@ -5208,9 +5209,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-update/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5231,9 +5232,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/eas-workflows/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -5254,9 +5255,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/expo-animation/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5277,9 +5278,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/expo-app-clip/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5300,9 +5301,9 @@
       "repo": "expo/skills",
       "path": "plugins/expo/skills/expo-brownfield/SKILL.md",
       "ref": "main",
-      "stars": 4369,
-      "updatedAt": "2026-12-09T23:46:32Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 4389,
+      "updatedAt": "2026-12-10T21:02:35Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -5323,9 +5324,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/accessibility/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -5346,9 +5347,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/best-practices/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -5369,9 +5370,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/core-web-vitals/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -5392,9 +5393,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/performance/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -5415,9 +5416,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/seo/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "seo-geo"
       ],
@@ -5438,9 +5439,9 @@
       "repo": "addyosmani/web-quality-skills",
       "path": "skills/web-quality-audit/SKILL.md",
       "ref": "main",
-      "stars": 3191,
+      "stars": 3198,
       "updatedAt": "2026-08-24T21:07:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -5461,9 +5462,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/accessibility-engineering/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -5484,9 +5485,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/api-and-interface-design/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "backend"
       ],
@@ -5507,9 +5508,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/browser-testing-with-devtools/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -5530,9 +5531,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/ci-cd-and-automation/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "devops"
       ],
@@ -5553,9 +5554,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/code-review-and-quality/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -5576,9 +5577,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/code-simplification/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -5599,9 +5600,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/constraint-driven-development/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -5622,9 +5623,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/context-engineering/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -5645,9 +5646,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/debugging-and-error-recovery/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -5668,9 +5669,9 @@
       "repo": "addyosmani/agent-skills",
       "path": "skills/deprecation-and-migration/SKILL.md",
       "ref": "main",
-      "stars": 123819,
+      "stars": 124026,
       "updatedAt": "2026-12-03T05:46:19Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -5691,9 +5692,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-admin-reports/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5714,9 +5715,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-calendar-agenda/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5737,9 +5738,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-calendar-insert/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5760,9 +5761,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-calendar/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5783,9 +5784,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-chat-send/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5806,9 +5807,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-chat/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "productivity-ops"
       ],
@@ -5829,9 +5830,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-classroom/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -5852,9 +5853,9 @@
       "repo": "googleworkspace/cli",
       "path": "skills/gws-docs-write/SKILL.md",
       "ref": "main",
-      "stars": 32702,
-      "updatedAt": "2026-12-05T15:05:50Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 32726,
+      "updatedAt": "2026-12-11T01:12:50Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -5875,9 +5876,9 @@
       "repo": "pbakaus/impeccable",
       "path": ".agents/skills/impeccable/SKILL.md",
       "ref": "main",
-      "stars": 124617,
-      "updatedAt": "2026-12-10T01:28:36Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 125053,
+      "updatedAt": "2026-12-11T01:59:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop",
         "design-systems"
@@ -5899,9 +5900,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/defuddle/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -5922,9 +5923,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/json-canvas/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "diagrams-slides"
       ],
@@ -5945,9 +5946,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/knap/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -5968,9 +5969,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes",
         "data-analytics"
@@ -5992,9 +5993,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -6015,9 +6016,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -6038,9 +6039,9 @@
       "repo": "obsidianmd/obsidian-skills",
       "path": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
       "ref": "main",
-      "stars": 57688,
+      "stars": 57950,
       "updatedAt": "2026-11-26T17:50:16Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "documents"
       ],
@@ -6061,9 +6062,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/animate-expo/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile",
         "motion-video"
@@ -6085,9 +6086,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/animate/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6108,9 +6109,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/animation-performance/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video",
         "ui-ux"
@@ -6132,9 +6133,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/animation-vocabulary/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6155,9 +6156,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/apple-design/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop"
       ],
@@ -6178,9 +6179,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/ask-emil/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -6201,9 +6202,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/ask-sonner/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend"
       ],
@@ -6224,9 +6225,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/break-ui/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "testing"
       ],
@@ -6247,9 +6248,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/choreograph/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6270,9 +6271,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/emil-design-eng/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop"
       ],
@@ -6293,9 +6294,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/find-animation-opportunities/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6316,9 +6317,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/fix-layout-shift/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video",
         "frontend"
@@ -6340,9 +6341,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/gestures/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6363,9 +6364,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/improve-animations/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -6386,9 +6387,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/interrupt-ui/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video",
         "frontend"
@@ -6410,9 +6411,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/learn-taste/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop",
         "design-systems"
@@ -6434,9 +6435,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/mobile-native/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -6457,9 +6458,9 @@
       "repo": "emilkowalski/skills",
       "path": "skills/pick-ui-library/SKILL.md",
       "ref": "main",
-      "stars": 64165,
-      "updatedAt": "2026-12-09T22:41:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 64517,
+      "updatedAt": "2026-12-10T17:31:56Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend"
       ],
@@ -6476,13 +6477,13 @@
     {
       "id": "cathrynlavery/diagram-design/skills/diagram-design",
       "name": "diagram-design",
-      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.",
+      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding.",
       "repo": "cathrynlavery/diagram-design",
       "path": "skills/diagram-design/SKILL.md",
       "ref": "main",
-      "stars": 81116,
-      "updatedAt": "2026-12-10T01:42:03Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 81358,
+      "updatedAt": "2026-12-10T22:19:00Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "diagrams-slides"
       ],
@@ -6503,9 +6504,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/ask-matt/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "multi-agent"
       ],
@@ -6526,9 +6527,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/code-review/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -6549,9 +6550,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/codebase-design/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6572,9 +6573,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/diagnosing-bugs/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6595,9 +6596,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/domain-modeling/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6618,9 +6619,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/grill-with-docs/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "knowledge-notes"
       ],
@@ -6641,9 +6642,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/implement-spec/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6664,9 +6665,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/implement/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6687,9 +6688,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6710,9 +6711,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/pr/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "code-review"
       ],
@@ -6733,9 +6734,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/prototype/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "coding"
       ],
@@ -6756,9 +6757,9 @@
       "repo": "mattpocock/skills",
       "path": "skills/engineering/research/SKILL.md",
       "ref": "main",
-      "stars": 343699,
-      "updatedAt": "2026-12-09T11:24:15Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 344485,
+      "updatedAt": "2026-12-10T09:16:14Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ml-research"
       ],
@@ -6939,9 +6940,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-article-illustrator/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -6962,9 +6963,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-comic/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -6985,9 +6986,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-compress-image/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -7008,9 +7009,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-cover-image/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -7031,9 +7032,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-danger-gemini-web/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ai-engineering"
       ],
@@ -7054,9 +7055,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-danger-x-to-markdown/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -7077,9 +7078,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-diagram/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "diagrams-slides"
       ],
@@ -7100,9 +7101,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-electron-extract/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "mobile"
       ],
@@ -7123,9 +7124,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-format-markdown/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting"
       ],
@@ -7146,9 +7147,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-image-gen/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "images-art"
       ],
@@ -7169,9 +7170,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-infographic/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "diagrams-slides"
       ],
@@ -7192,9 +7193,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-markdown-to-html/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "copywriting",
         "diagrams-slides"
@@ -7216,9 +7217,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-podcast-summary/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -7239,9 +7240,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-post-to-wechat/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -7262,9 +7263,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-post-to-weibo/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -7285,9 +7286,9 @@
       "repo": "JimLiu/baoyu-skills",
       "path": "skills/baoyu-post-to-x/SKILL.md",
       "ref": "main",
-      "stars": 28331,
+      "stars": 28350,
       "updatedAt": "2026-11-20T05:47:41Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "social-publishing"
       ],
@@ -7308,9 +7309,9 @@
       "repo": "cloudflare/security-audit-skill",
       "path": "skills/security-audit/SKILL.md",
       "ref": "main",
-      "stars": 83704,
+      "stars": 84250,
       "updatedAt": "2026-12-09T20:51:48Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "security"
       ],
@@ -7331,9 +7332,9 @@
       "repo": "blader/humanizer",
       "path": "SKILL.md",
       "ref": "main",
-      "stars": 78855,
+      "stars": 79245,
       "updatedAt": "2026-11-19T18:53:14Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "anti-slop"
       ],
@@ -7354,9 +7355,9 @@
       "repo": "ibelick/skills",
       "path": "skills/baseline-ui/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7378,9 +7379,9 @@
       "repo": "ibelick/skills",
       "path": "skills/component-canvas/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7402,9 +7403,9 @@
       "repo": "ibelick/skills",
       "path": "skills/create-canvas/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7426,9 +7427,9 @@
       "repo": "ibelick/skills",
       "path": "skills/create-design-md/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "design-systems"
       ],
@@ -7449,9 +7450,9 @@
       "repo": "ibelick/skills",
       "path": "skills/device-frames/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -7472,9 +7473,9 @@
       "repo": "ibelick/skills",
       "path": "skills/extract-taste/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7496,9 +7497,9 @@
       "repo": "ibelick/skills",
       "path": "skills/filming-software/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "motion-video"
       ],
@@ -7519,9 +7520,9 @@
       "repo": "ibelick/skills",
       "path": "skills/fixing-accessibility/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -7542,9 +7543,9 @@
       "repo": "ibelick/skills",
       "path": "skills/fixing-metadata/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7566,9 +7567,9 @@
       "repo": "ibelick/skills",
       "path": "skills/fixing-motion-performance/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -7589,9 +7590,9 @@
       "repo": "ibelick/skills",
       "path": "skills/improve-ui/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7613,9 +7614,9 @@
       "repo": "ibelick/skills",
       "path": "skills/photographing-software/SKILL.md",
       "ref": "main",
-      "stars": 2905,
+      "stars": 2984,
       "updatedAt": "2026-12-04T08:41:04Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7637,9 +7638,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/afk/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7661,9 +7662,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-accessibility/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -7684,9 +7685,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-colors/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7708,9 +7709,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-interface/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "ui-ux"
       ],
@@ -7731,9 +7732,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-layout/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7755,9 +7756,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-motion/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7779,9 +7780,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-typography/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7803,9 +7804,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-ui/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7827,9 +7828,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/better-writing/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7851,9 +7852,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/break/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7875,9 +7876,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/build-design/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -7899,9 +7900,9 @@
       "repo": "jakubkrehel/skills",
       "path": "skills/explain-interface/SKILL.md",
       "ref": "main",
-      "stars": 13895,
-      "updatedAt": "2026-12-10T00:52:22Z",
-      "observedAt": "2026-12-10T02:25:53.482Z",
+      "stars": 13963,
+      "updatedAt": "2026-12-11T02:07:51Z",
+      "observedAt": "2026-12-11T02:27:01.729Z",
       "topics": [
         "frontend",
         "images-art"
@@ -8757,6 +8758,166 @@
       "repo": "jakubkrehel/skills",
       "observedAt": "2026-12-10T02:25:53.482Z",
       "stars": 13895
+    },
+    {
+      "repo": "anthropics/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 206799
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 35783
+    },
+    {
+      "repo": "obra/superpowers",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 336033
+    },
+    {
+      "repo": "openai/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 29436
+    },
+    {
+      "repo": "huggingface/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 11495
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 65662
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 23940
+    },
+    {
+      "repo": "alchaincyf/huashu-motion",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 3592
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 9127
+    },
+    {
+      "repo": "smixs/visual-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 875
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 49601
+    },
+    {
+      "repo": "cloudflare/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 3651
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 3228
+    },
+    {
+      "repo": "stripe/ai",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 2131
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 130444
+    },
+    {
+      "repo": "microsoft/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 3330
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 17738
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 109881
+    },
+    {
+      "repo": "expo/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 4389
+    },
+    {
+      "repo": "addyosmani/web-quality-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 3198
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 124026
+    },
+    {
+      "repo": "googleworkspace/cli",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 32726
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 125053
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 57950
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 64517
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 81358
+    },
+    {
+      "repo": "mattpocock/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 344485
+    },
+    {
+      "repo": "JimLiu/baoyu-skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 28350
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 84250
+    },
+    {
+      "repo": "blader/humanizer",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 79245
+    },
+    {
+      "repo": "ibelick/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 2984
+    },
+    {
+      "repo": "jakubkrehel/skills",
+      "observedAt": "2026-12-11T02:27:01.729Z",
+      "stars": 13963
     }
   ]
 }

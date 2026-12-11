@@ -1,0 +1,2260 @@
+{
+  "schemaVersion": 1,
+  "revision": "47b83c1fd373fc7efaf3",
+  "type": "template",
+  "resources": [
+    {
+      "id": "tpl-adr",
+      "slug": "architecture-decision-record",
+      "title": "Architecture decision record (ADR)",
+      "summary": "A compact ADR that records context, the options considered, the decision and its consequences, so future readers know why.",
+      "tags": [
+        "adr",
+        "architecture",
+        "documentation"
+      ],
+      "topics": [
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Architecture decision record (ADR)",
+          "summary": "ADR gọn ghi lại bối cảnh, các phương án đã xét, quyết định và hệ quả để người đọc sau biết vì sao."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "docs/adr/0001-decision.md",
+      "variables": [
+        {
+          "name": "decision",
+          "label": "Decision title",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "status",
+          "label": "Status",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Proposed",
+          "options": [
+            "Proposed",
+            "Accepted",
+            "Superseded"
+          ],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# ADR: {{decision}}\n\nStatus: {{status}}\n\n## Context\nThe forces and constraints at play.\n\n## Options considered\n1. Option A — pros / cons\n2. Option B — pros / cons\n\n## Decision\nWhat we chose, and why.\n\n## Consequences\nWhat becomes easier, what becomes harder, and what we will revisit.\n"
+    },
+    {
+      "id": "tpl-agents-md-monorepo",
+      "slug": "agents-md-monorepo",
+      "title": "AGENTS.md for a TypeScript monorepo",
+      "summary": "Workspace-aware instructions for Turborepo, pnpm or Bun monorepos: scoped package scripts, import boundaries, and shared package contracts.",
+      "tags": [
+        "agents-md",
+        "monorepo",
+        "typescript",
+        "turborepo",
+        "instructions"
+      ],
+      "topics": [
+        "web-frontend",
+        "devops",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://agents.md/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-agents-md-nextjs",
+        "tool-codex-cli",
+        "tool-grok-build"
+      ],
+      "compatibility": [
+        {
+          "agent": "codex",
+          "evidenceUrl": "https://developers.openai.com/codex/guides/agents-md",
+          "note": "OpenAI Codex reads AGENTS.md files hierarchically across monorepo subdirectories."
+        },
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "note": "GitHub Copilot supports root and nearest AGENTS.md instructions in monorepos."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "AGENTS.md cho monorepo TypeScript",
+          "summary": "Hướng dẫn theo workspace cho monorepo dùng Turborepo, pnpm hoặc Bun: lệnh kiểm tra theo gói, ranh giới import và quy ước gói dùng chung."
+        }
+      },
+      "type": "template",
+      "templateKind": "agents-md",
+      "fileName": "AGENTS.md",
+      "variables": [
+        {
+          "name": "repoName",
+          "label": "Monorepo name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "acme-platform"
+        },
+        {
+          "name": "workspaceTool",
+          "label": "Workspace runner",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "pnpm",
+          "options": [
+            "pnpm",
+            "bun",
+            "yarn"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "scopedCheckCmd",
+          "label": "Scoped check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "pnpm --filter <pkg> test && pnpm --filter <pkg> typecheck",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "appsFolder",
+          "label": "Apps directory",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "apps/*",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "packagesFolder",
+          "label": "Shared packages directory",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "packages/*",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# {{repoName}}: monorepo agent guide\n\nTypeScript workspace managed with `{{workspaceTool}}` (`{{appsFolder}}` and `{{packagesFolder}}`).\n\n## Scoped verification first\n- Prefer package-scoped checks while iterating: `{{scopedCheckCmd}}`\n- Run full workspace builds only when changing shared contracts in `{{packagesFolder}}`.\n\n## Package boundaries\n- Apps in `{{appsFolder}}` may import public entrypoints of `{{packagesFolder}}`, never internal `src/` paths across packages.\n- Shared packages in `{{packagesFolder}}` must never import from `{{appsFolder}}`.\n- Keep server-only credentials and database clients isolated from browser-consumable packages.\n\n## Change discipline\n- When updating a shared package export, update all affected call sites and unit tests in the same batch.\n- Do not modify root lockfiles, tsconfig base settings, or CI pipelines unless requested.\n- Never commit secrets or run release/publish scripts automatically.\n"
+    },
+    {
+      "id": "tpl-agents-md-nextjs",
+      "slug": "agents-md-nextjs",
+      "title": "AGENTS.md for a Next.js App Router project",
+      "summary": "A starting AGENTS.md that tells coding agents how to build, test and change a Next.js App Router codebase safely: commands, boundaries and what never to do without asking.",
+      "tags": [
+        "agents-md",
+        "nextjs",
+        "react",
+        "instructions"
+      ],
+      "topics": [
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://agents.md/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "codex",
+          "evidenceUrl": "https://developers.openai.com/codex/guides/agents-md",
+          "note": "OpenAI Codex reads AGENTS.md at the repository root and parent directories."
+        },
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "note": "GitHub Copilot coding agent reads AGENTS.md alongside .github/copilot-instructions.md."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "AGENTS.md cho dự án Next.js App Router",
+          "summary": "AGENTS.md khởi đầu hướng dẫn coding agent build, test và thay đổi dự án Next.js App Router an toàn: lệnh chạy, ranh giới và điều không được làm khi chưa hỏi."
+        }
+      },
+      "type": "template",
+      "templateKind": "agents-md",
+      "fileName": "AGENTS.md",
+      "variables": [
+        {
+          "name": "projectName",
+          "label": "Project name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "packageManager",
+          "label": "Package manager",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "npm",
+          "options": [
+            "npm",
+            "pnpm",
+            "yarn",
+            "bun"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "nextVersion",
+          "label": "Next.js version",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "16",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "lintCommand",
+          "label": "Lint and type-check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm run lint && npx tsc --noEmit",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "extraRules",
+          "label": "Extra project rules",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "One rule per line"
+        }
+      ],
+      "content": "# {{projectName}}: agent guide\n\nNext.js {{nextVersion}} (App Router), TypeScript, managed with {{packageManager}}.\n\n## Commands\n- Install: `{{packageManager}} install`\n- Test: `{{testCommand}}`\n- Lint and type-check: `{{lintCommand}}`\nRun the lint/type-check and the tests you touched before saying a change is done.\n\n## Architecture rules\n- Pages and layouts are Server Components by default. Add `\"use client\"` only to the smallest\n  interactive leaf component.\n- Never import server-only modules, secrets or non-`NEXT_PUBLIC_` environment variables into a\n  Client Component.\n- `params` and `searchParams` are async in current Next.js versions: await them.\n- Do not read `window`, `localStorage` or `Date.now()` during render.\n\n## Working agreement\n- Keep diffs focused on the request. Do not reformat or refactor unrelated files.\n- Do not upgrade framework dependencies or change build/cache configuration unless asked.\n- Do not commit, push or deploy; propose the commit message instead.\n- If a requirement is ambiguous, ask before guessing.\n\n## Project-specific rules\n{{extraRules}}\n"
+    },
+    {
+      "id": "tpl-agents-md-python-fastapi",
+      "slug": "agents-md-python-fastapi",
+      "title": "AGENTS.md for a Python & FastAPI service",
+      "summary": "A starting AGENTS.md for modern Python and FastAPI repositories: uv or Poetry commands, async route boundaries, Pydantic v2 validation, and test hygiene.",
+      "tags": [
+        "agents-md",
+        "python",
+        "fastapi",
+        "pytest",
+        "instructions"
+      ],
+      "topics": [
+        "agent-building",
+        "testing"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://agents.md/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "lib-pydantic-ai",
+        "lib-fastmcp",
+        "tool-claude-code"
+      ],
+      "compatibility": [
+        {
+          "agent": "codex",
+          "evidenceUrl": "https://developers.openai.com/codex/guides/agents-md",
+          "note": "OpenAI Codex reads AGENTS.md repository guidance automatically at session start."
+        },
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "note": "GitHub Copilot coding agent reads repository AGENTS.md guidance."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "AGENTS.md cho dịch vụ Python & FastAPI",
+          "summary": "AGENTS.md khởi đầu cho dự án Python và FastAPI hiện đại: lệnh uv/Poetry, ranh giới bất đồng bộ, chuẩn kiểm dữ liệu Pydantic v2 và quy tắc kiểm thử."
+        }
+      },
+      "type": "template",
+      "templateKind": "agents-md",
+      "fileName": "AGENTS.md",
+      "variables": [
+        {
+          "name": "serviceName",
+          "label": "Service name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "billing-api"
+        },
+        {
+          "name": "pythonVersion",
+          "label": "Python version",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "3.13",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "packageRunner",
+          "label": "Environment runner",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "uv run",
+          "options": [
+            "uv run",
+            "poetry run",
+            "pytest"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "uv run pytest -q",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "checkCommand",
+          "label": "Lint and type-check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "uv run ruff check . && uv run mypy src",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "extraRules",
+          "label": "Extra service rules",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "One project-specific constraint per line"
+        }
+      ],
+      "content": "# {{serviceName}}: agent guide\n\nPython {{pythonVersion}} FastAPI service. Run tools through `{{packageRunner}}`.\n\n## Commands\n- Test suite: `{{testCommand}}`\n- Lint and static types: `{{checkCommand}}`\nAlways run targeted pytest modules and static checks before marking a task complete.\n\n## Architecture & async boundaries\n- Route handlers validate request/response contracts with Pydantic v2 models; never return raw ORM rows.\n- Keep blocking I/O out of `async def` endpoints; use async drivers or explicit threadpool helpers.\n- Database transactions belong in service/use-case functions, not HTTP dependencies or routers.\n- External HTTP calls must set explicit timeouts and validate upstream payloads before use.\n\n## Safety & working agreement\n- Never log bearer tokens, API keys, database URLs or raw customer PII.\n- Schema changes require an Alembic migration; never edit committed migrations in place.\n- Keep diffs surgical; do not reformat unrelated modules or upgrade dependencies unprompted.\n- Do not commit, push or deploy without explicit confirmation.\n\n## Service-specific rules\n{{extraRules}}\n"
+    },
+    {
+      "id": "tpl-agents-md-spring-boot",
+      "slug": "agents-md-spring-boot",
+      "title": "AGENTS.md for a Spring Boot service",
+      "summary": "A starting AGENTS.md for a Spring Boot service: build and test commands, layering and transaction rules, and the safety rules agents should follow.",
+      "tags": [
+        "agents-md",
+        "spring-boot",
+        "java",
+        "instructions"
+      ],
+      "topics": [
+        "java-spring",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://agents.md/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "codex",
+          "evidenceUrl": "https://developers.openai.com/codex/guides/agents-md",
+          "note": "OpenAI Codex reads AGENTS.md repository guidance automatically at session start."
+        },
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "note": "GitHub Copilot coding agent supports AGENTS.md alongside custom instructions."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "AGENTS.md cho dịch vụ Spring Boot",
+          "summary": "AGENTS.md khởi đầu cho dịch vụ Spring Boot: lệnh build/test, quy tắc phân tầng và transaction, cùng các quy tắc an toàn cho agent."
+        }
+      },
+      "type": "template",
+      "templateKind": "agents-md",
+      "fileName": "AGENTS.md",
+      "variables": [
+        {
+          "name": "serviceName",
+          "label": "Service name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "javaVersion",
+          "label": "Java version",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "21",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "buildTool",
+          "label": "Build tool",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Maven",
+          "options": [
+            "Maven",
+            "Gradle"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "buildCommand",
+          "label": "Build command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "./mvnw -q verify",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "./mvnw -q test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "basePackage",
+          "label": "Base package",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "com.example.orders"
+        },
+        {
+          "name": "extraRules",
+          "label": "Extra project rules",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# {{serviceName}}: agent guide\n\nSpring Boot service on Java {{javaVersion}}, built with {{buildTool}}. Base package: `{{basePackage}}`.\n\n## Commands\n- Build and verify: `{{buildCommand}}`\n- Tests: `{{testCommand}}`\nRun the tests for the code you changed before declaring a task complete.\n\n## Layering\n- Controllers handle HTTP only: validate input (Bean Validation), call a service, map to a DTO.\n- Business logic lives in services; transactions are declared on service methods, not controllers.\n- Never return JPA entities from controllers; use DTOs.\n- Repositories contain queries only. Watch for N+1 queries and unbounded result sets.\n\n## Safety\n- Do not log secrets, tokens or personal data.\n- Schema changes go through migrations; never edit applied migrations.\n- Do not add dependencies, change the Java version or alter security configuration without asking.\n- Do not commit, push or deploy.\n\n## Project-specific rules\n{{extraRules}}\n"
+    },
+    {
+      "id": "tpl-architecture-boundary-map",
+      "slug": "architecture-boundary-map",
+      "title": "System architecture & module boundary map",
+      "summary": "An ARCHITECTURE.md blueprint mapping entrypoints, domain layers, data stores, trust boundaries, and forbidden cross-module imports.",
+      "tags": [
+        "architecture",
+        "documentation",
+        "onboarding",
+        "repository"
+      ],
+      "topics": [
+        "documentation",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-repo-structure-notes",
+        "tpl-adr",
+        "wf-onboard-to-a-codebase"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Bản đồ kiến trúc hệ thống & ranh giới module",
+          "summary": "Khung ARCHITECTURE.md mô tả điểm vào, tầng nghiệp vụ, ranh giới tin cậy và các chiều import bị cấm giữa các module."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-structure",
+      "fileName": "docs/ARCHITECTURE.md",
+      "variables": [
+        {
+          "name": "systemName",
+          "label": "System name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "Checkout Platform"
+        },
+        {
+          "name": "runtimeStack",
+          "label": "Primary runtime & framework",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "Next.js App Router + PostgreSQL",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "entrypointsDir",
+          "label": "Entrypoints directory",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "src/app",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "domainDir",
+          "label": "Core domain logic directory",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "src/lib",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "serverBoundaryDir",
+          "label": "Server-only boundary directory",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "src/lib/server",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# Architecture Map: {{systemName}}\n\nStack: **{{runtimeStack}}**\n\n## Module layout & ownership\n- `{{entrypointsDir}}` — Transport entrypoints (routes, controllers, request parsing, auth checks).\n- `{{domainDir}}` — Pure domain logic, validators, and deterministic transformations (safe to unit-test without network/DB).\n- `{{serverBoundaryDir}}` — Server-only infrastructure (secrets, database clients, outbound network guards).\n\n## Trust & security boundaries\n1. All external request inputs, webhook payloads, and third-party API responses are validated before entering `{{domainDir}}`.\n2. Client/UI modules must never import from `{{serverBoundaryDir}}`.\n3. Outbound HTTP requests to user-influenced URLs must pass SSRF, timeout, and response-size guards.\n\n## Invariants to preserve\n- Keep business rules pure and framework-independent inside `{{domainDir}}`.\n- Document cross-cutting architectural changes in `docs/adr/` before implementation.\n"
+    },
+    {
+      "id": "tpl-claude-code-hooks-formatter",
+      "slug": "claude-code-hooks-formatter",
+      "title": "Claude Code PostToolUse formatter hook (.claude/settings.json)",
+      "summary": "A clean .claude/settings.json hook configuration that runs Prettier or another code formatter automatically after Claude Code finishes Edit or Write tool calls.",
+      "tags": [
+        "claude-code",
+        "hooks",
+        "settings",
+        "prettier",
+        "formatter"
+      ],
+      "topics": [
+        "agent-building",
+        "web-frontend"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://code.claude.com/docs/en/hooks",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-03",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-claude-md-starter",
+        "plugin-claude-hookify",
+        "plugin-claude-security-guidance"
+      ],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://code.claude.com/docs/en/hooks",
+          "note": "Standard .claude/settings.json PostToolUse matcher syntax for Edit and Write tools."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Hook tự động format cho Claude Code (.claude/settings.json)",
+          "summary": "Mẫu cấu hình hook PostToolUse trong .claude/settings.json giúp tự động chạy Prettier hoặc bộ định dạng mã sau khi Claude Code gọi Edit hoặc Write."
+        }
+      },
+      "type": "template",
+      "templateKind": "agent-config",
+      "fileName": "settings.json",
+      "variables": [
+        {
+          "name": "toolMatcher",
+          "label": "Tool matcher pattern",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "Edit|Write",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "formatCommand",
+          "label": "Formatter command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npx prettier --write",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "fileExtensions",
+          "label": "Target extensions regex",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "\\.(ts|tsx|js|jsx|json|css|md)$",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "{\n  \"hooks\": {\n    \"PostToolUse\": [\n      {\n        \"matcher\": \"{{toolMatcher}}\",\n        \"hooks\": [\n          {\n            \"type\": \"command\",\n            \"command\": \"jq -r '.tool_input.file_path // empty' | grep -E '{{fileExtensions}}' | xargs -r {{formatCommand}}\"\n          }\n        ]\n      }\n    ]\n  }\n}\n"
+    },
+    {
+      "id": "tpl-claude-code-slash-command",
+      "slug": "claude-code-slash-command",
+      "title": "Claude Code slash command (.claude/commands/review-pr.md)",
+      "summary": "Reusable project slash command markdown template for Claude Code that scopes git diff review checks, verification gates, and concise finding formats.",
+      "tags": [
+        "claude-code",
+        "slash-command",
+        "code-review",
+        "commands"
+      ],
+      "topics": [
+        "code-review",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://code.claude.com/docs/en/skills",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-03",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-subagent-code-reviewer",
+        "plugin-claude-pr-review-toolkit"
+      ],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://code.claude.com/docs/en/skills",
+          "note": "Markdown files under .claude/commands/ register project-scoped slash commands with $ARGUMENTS support."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Lệnh slash review PR cho Claude Code (.claude/commands/review-pr.md)",
+          "summary": "Mẫu lệnh slash dùng lại ở cấp dự án cho Claude Code, giới hạn phạm vi kiểm tra git diff, cổng xác minh và định dạng báo cáo ngắn gọn."
+        }
+      },
+      "type": "template",
+      "templateKind": "agent-config",
+      "fileName": "review-pr.md",
+      "variables": [
+        {
+          "name": "baseBranch",
+          "label": "Base git branch",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "main",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "checkCommand",
+          "label": "Verification command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "focusArea",
+          "label": "Primary audit focus",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "correctness, input validation, error handling, and missing tests",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "---\ndescription: Review current branch changes against {{baseBranch}} before opening a pull request\nallowed-tools: Bash(git diff:*), Bash(git status:*), Read, Grep, Glob\n---\n\nInspect all uncommitted or branch diffs against `{{baseBranch}}` (and optional arguments: `$ARGUMENTS`).\n\n## Audit priorities\nFocus on **{{focusArea}}**:\n1. Check edge cases, boundary validation, and unhandled failure states.\n2. Flag accidental edits to shared configs, lockfiles, or secrets.\n3. Confirm changed behavior is exercised by running `{{checkCommand}}` when appropriate.\n\n## Report format\n- List **Blocker**, **Warning**, and **Nit** findings with `file:line`.\n- Keep summaries factual: cite only observed file paths and command outputs.\n"
+    },
+    {
+      "id": "tpl-claude-md-starter",
+      "slug": "claude-md-starter",
+      "title": "CLAUDE.md starter for project instructions",
+      "summary": "A short project-instructions file you can adapt for Claude Code: what the project is, how to run it, conventions, and boundaries.",
+      "tags": [
+        "claude-md",
+        "instructions",
+        "project-memory"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://code.claude.com/docs/en/memory",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://code.claude.com/docs/en/memory",
+          "note": "Claude Code loads CLAUDE.md memory files at project and ~/.claude/ user scope."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "CLAUDE.md khởi đầu cho hướng dẫn dự án",
+          "summary": "Tệp hướng dẫn dự án ngắn gọn để bạn chỉnh cho Claude Code: dự án làm gì, cách chạy, quy ước và ranh giới."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "CLAUDE.md",
+      "variables": [
+        {
+          "name": "projectName",
+          "label": "Project name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "whatItDoes",
+          "label": "What the project does",
+          "kind": "textarea",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "runCommands",
+          "label": "Key commands",
+          "kind": "textarea",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "install, run, test, lint"
+        },
+        {
+          "name": "conventions",
+          "label": "Conventions",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# {{projectName}}\n\n## What this project does\n{{whatItDoes}}\n\n## Commands\n{{runCommands}}\n\n## Conventions\n{{conventions}}\n\n## Boundaries\n- Make the smallest change that satisfies the request.\n- Ask before adding dependencies or changing configuration.\n- Never commit secrets; never run destructive commands without confirmation.\n"
+    },
+    {
+      "id": "tpl-code-review-rules",
+      "slug": "code-review-rules",
+      "title": "Code review rules for humans and agents",
+      "summary": "A review checklist you can drop into a repository so reviewers and coding agents apply the same standards: correctness, tests, security, and change hygiene.",
+      "tags": [
+        "code-review",
+        "checklist",
+        "rules"
+      ],
+      "topics": [
+        "code-review"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Quy tắc review code cho người và agent",
+          "summary": "Checklist review đặt vào repository để reviewer và coding agent áp dụng cùng một chuẩn: đúng đắn, kiểm thử, bảo mật và vệ sinh thay đổi."
+        }
+      },
+      "type": "template",
+      "templateKind": "rules",
+      "fileName": "docs/review-rules.md",
+      "variables": [
+        {
+          "name": "strictness",
+          "label": "Strictness",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Standard",
+          "options": [
+            "Relaxed",
+            "Standard",
+            "Strict"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testPolicy",
+          "label": "Test policy",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "New behavior needs a test; bug fixes need a regression test.",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# Code review rules\n\nStrictness: {{strictness}}\n\n## Must pass\n1. The change does what its description says, and nothing else.\n2. {{testPolicy}}\n3. No secrets, tokens or personal data in code, logs or fixtures.\n4. Errors are handled; failures are visible and not silently swallowed.\n5. Public interfaces and behavior changes are called out in the description.\n\n## Look for\n- Boundary and null cases, concurrency, and resource cleanup.\n- Needless complexity and duplicated logic.\n- Performance traps: unbounded loops/queries, repeated expensive work.\n- Security: input validation, authorization checks, injection.\n\n## Review etiquette\n- Label comments as blocker, suggestion, or question.\n- Explain why, and propose a concrete alternative.\n"
+    },
+    {
+      "id": "tpl-codex-config-toml",
+      "slug": "codex-config-toml",
+      "title": "OpenAI Codex configuration (.codex/config.toml)",
+      "summary": "Project or user .codex/config.toml starter defining safe approval policy, sandbox mode, model profile, and stdio MCP servers for Codex CLI.",
+      "tags": [
+        "codex",
+        "config-toml",
+        "mcp",
+        "openai",
+        "sandbox"
+      ],
+      "topics": [
+        "agent-building",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://developers.openai.com/codex/config-basic",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-03",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-agents-md-nextjs",
+        "mcp-context7",
+        "mcp-playwright"
+      ],
+      "compatibility": [
+        {
+          "agent": "codex",
+          "evidenceUrl": "https://developers.openai.com/codex/config-basic",
+          "note": "Codex reads TOML configuration from ~/.codex/config.toml and project .codex/config.toml."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Cấu hình OpenAI Codex (.codex/config.toml)",
+          "summary": "Tệp khởi đầu .codex/config.toml thiết lập chính sách phê duyệt lệnh, sandbox, profile review chỉ đọc và MCP server stdio cho Codex CLI."
+        }
+      },
+      "type": "template",
+      "templateKind": "agent-config",
+      "fileName": "config.toml",
+      "variables": [
+        {
+          "name": "modelName",
+          "label": "Default model",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "gpt-5.3-codex",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "approvalPolicy",
+          "label": "Approval policy",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "on-request",
+          "options": [
+            "on-request",
+            "untrusted",
+            "on-failure",
+            "never"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "sandboxMode",
+          "label": "Sandbox mode",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "workspace-write",
+          "options": [
+            "workspace-write",
+            "read-only",
+            "danger-full-access"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "mcpAlias",
+          "label": "MCP server alias",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "context7",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "mcpPackage",
+          "label": "MCP npm package",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "@upstash/context7-mcp",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "model = \"{{modelName}}\"\napproval_policy = \"{{approvalPolicy}}\"\nsandbox_mode = \"{{sandboxMode}}\"\n\n[profiles.review]\nsandbox_mode = \"read-only\"\napproval_policy = \"never\"\n\n[mcp_servers.{{mcpAlias}}]\ncommand = \"npx\"\nargs = [\"-y\", \"{{mcpPackage}}\"]\n"
+    },
+    {
+      "id": "tpl-contributing-guide",
+      "slug": "contributing-guide",
+      "title": "CONTRIBUTING.md starter",
+      "summary": "A short contributing guide covering setup, branches, tests, commit style and review expectations that you can adapt to your project.",
+      "tags": [
+        "contributing",
+        "documentation",
+        "open-source"
+      ],
+      "topics": [
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Mẫu CONTRIBUTING.md",
+          "summary": "Hướng dẫn đóng góp ngắn gồm cài đặt, nhánh, kiểm thử, kiểu commit và kỳ vọng review để bạn điều chỉnh cho dự án."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "CONTRIBUTING.md",
+      "variables": [
+        {
+          "name": "project",
+          "label": "Project name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "setup",
+          "label": "Setup command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm install",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "commitStyle",
+          "label": "Commit style",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Conventional Commits",
+          "options": [
+            "Conventional Commits",
+            "Plain imperative"
+          ],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# Contributing to {{project}}\n\n## Set up\n```sh\n{{setup}}\n```\n\n## Before you open a pull request\n1. Create a branch from the default branch.\n2. Run the tests: `{{testCommand}}`.\n3. Keep the change focused; describe what and why in the pull request.\n\n## Commits\nUse {{commitStyle}}. Explain why, not only what.\n\n## Review\nExpect feedback labeled blocker, suggestion or question. Reply to every blocker.\n"
+    },
+    {
+      "id": "tpl-copilot-instructions-starter",
+      "slug": "copilot-instructions-starter",
+      "title": "GitHub Copilot repository instructions (.github/copilot-instructions.md)",
+      "summary": "Repository-wide .github/copilot-instructions.md starter teaching GitHub Copilot Coding Agent and IDE chat your project structure, build checks, and security guardrails.",
+      "tags": [
+        "github-copilot",
+        "instructions",
+        "repository-rules"
+      ],
+      "topics": [
+        "agent-building",
+        "code-review"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-03",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-agents-md-nextjs",
+        "tpl-code-review-rules"
+      ],
+      "compatibility": [
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions",
+          "note": "GitHub Copilot reads repository custom instructions from .github/copilot-instructions.md across IDE and coding agent sessions."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Hướng dẫn GitHub Copilot cấp repo (.github/copilot-instructions.md)",
+          "summary": "Mẫu .github/copilot-instructions.md toàn repo giúp GitHub Copilot Coding Agent và chat trên IDE nắm rõ cấu trúc, lệnh kiểm tra và ranh giới bảo mật."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "copilot-instructions.md",
+      "variables": [
+        {
+          "name": "repoName",
+          "label": "Repository name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "buildCheck",
+          "label": "CI / check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm run lint && npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "securityNotes",
+          "label": "Security boundaries",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "e.g. Never log auth headers; validate external URLs"
+        }
+      ],
+      "content": "# Repository Instructions for {{repoName}}\n\n## Build & Test Expectations\n- Validate changes locally with `{{buildCheck}}`.\n- Keep unit tests focused and deterministic; do not rely on live external network calls.\n\n## Code & Architecture Standards\n- Reuse shared validation helpers and existing component primitives rather than duplicating utilities.\n- Preserve existing public types, error handling contracts, and accessibility attributes.\n\n## Security Guardrails\n- Never commit API tokens, `.env` values, or private keys.\n- {{securityNotes}}\n"
+    },
+    {
+      "id": "tpl-gemini-md-starter",
+      "slug": "gemini-md-starter",
+      "title": "GEMINI.md project context starter",
+      "summary": "Concise GEMINI.md instruction file for Gemini CLI capturing repository commands, architectural boundaries, and verification expectations.",
+      "tags": [
+        "gemini-cli",
+        "gemini-md",
+        "instructions",
+        "project-memory"
+      ],
+      "topics": [
+        "agent-building",
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://geminicli.com/docs/cli/gemini-md/",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-03",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-12-03",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "plugin-gemini-security-extension",
+        "plugin-gemini-code-review-extension"
+      ],
+      "compatibility": [
+        {
+          "agent": "gemini-cli",
+          "evidenceUrl": "https://geminicli.com/docs/cli/gemini-md/",
+          "note": "Gemini CLI automatically loads GEMINI.md files hierarchically from ~/.gemini/ and workspace directories."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "GEMINI.md khởi đầu cho ngữ cảnh dự án",
+          "summary": "Tệp hướng dẫn GEMINI.md ngắn gọn cho Gemini CLI mô tả lệnh kiểm tra dự án, ranh giới kiến trúc và yêu cầu xác minh."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "GEMINI.md",
+      "variables": [
+        {
+          "name": "projectName",
+          "label": "Project name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "stackSummary",
+          "label": "Primary stack",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "TypeScript, Node.js, PostgreSQL",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "lintCommand",
+          "label": "Lint & build command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm run lint && npm run build",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# {{projectName}}\n\nStack: {{stackSummary}}.\n\n## Verification commands\n- Tests: `{{testCommand}}`\n- Lint and build: `{{lintCommand}}`\n\nRun the commands relevant to changed modules before finishing a task and report the actual output.\n\n## Working rules\n- Inspect existing modules and conventions before introducing new abstractions.\n- Keep changes scoped to the user request without unrelated formatting diffs.\n- Never hardcode credentials, tokens, or private endpoints in source files or tests.\n- Ask before installing new dependencies or modifying deployment configuration.\n"
+    },
+    {
+      "id": "tpl-incident-report",
+      "slug": "incident-report",
+      "title": "Incident report",
+      "summary": "A blameless incident report skeleton with impact, timeline, contributing factors and follow-up actions with owners.",
+      "tags": [
+        "incident",
+        "postmortem",
+        "sre"
+      ],
+      "topics": [
+        "devops",
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Báo cáo sự cố",
+          "summary": "Khung báo cáo sự cố không đổ lỗi gồm tác động, dòng thời gian, yếu tố góp phần và đầu việc có người phụ trách."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "docs/incidents/INCIDENT-REPORT.md",
+      "variables": [
+        {
+          "name": "title",
+          "label": "Incident title",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "severity",
+          "label": "Severity",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "SEV2",
+          "options": [
+            "SEV1",
+            "SEV2",
+            "SEV3"
+          ],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# Incident: {{title}}\n\nSeverity: {{severity}}\n\n## Impact\nWho was affected, for how long, and how it was measured.\n\n## Timeline (UTC)\n- HH:MM — detection\n- HH:MM — mitigation\n- HH:MM — resolution\n\n## Contributing factors\nDescribe conditions, not people.\n\n## What went well / what did not\n\n## Action items\n| Action | Owner | Due |\n| ------ | ----- | --- |\n"
+    },
+    {
+      "id": "tpl-mcp-workspace-config",
+      "slug": "mcp-workspace-config",
+      "title": "Workspace .mcp.json starter configuration",
+      "summary": "Project-scoped MCP configuration file connecting safe local stdio servers with explicit placeholders instead of hardcoded secrets.",
+      "tags": [
+        "mcp",
+        "json",
+        "configuration",
+        "claude-code",
+        "cursor"
+      ],
+      "topics": [
+        "agent-building",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": "https://modelcontextprotocol.io/docs",
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "mcp-context7",
+        "mcp-playwright",
+        "tool-claude-code",
+        "tool-grok-build"
+      ],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://code.claude.com/docs/en/mcp",
+          "note": "Claude Code reads project-scoped .mcp.json using standard mcpServers JSON format."
+        },
+        {
+          "agent": "gemini-cli",
+          "evidenceUrl": "https://geminicli.com/docs/tools/mcp-server/",
+          "note": "Gemini CLI supports the same mcpServers object shape in .gemini/settings.json."
+        },
+        {
+          "agent": "github-copilot",
+          "evidenceUrl": "https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/extend-copilot-chat-with-mcp",
+          "note": "Compatible mcpServers stdio configuration for GitHub Copilot IDE MCP setups."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Cấu hình khởi đầu mcp.json cấp dự án",
+          "summary": "Tệp cấu hình MCP cấp workspace kết nối stdio server cục bộ an toàn với biến giữ chỗ rõ ràng thay vì ghi cứng khóa bí mật."
+        }
+      },
+      "type": "template",
+      "templateKind": "agent-config",
+      "fileName": "mcp.json",
+      "variables": [
+        {
+          "name": "serverKey",
+          "label": "Server alias",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "docs-lookup",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "runnerCommand",
+          "label": "Package runner",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "npx",
+          "options": [
+            "npx",
+            "uvx",
+            "bunx"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "packageIdentifier",
+          "label": "MCP package identifier",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "@upstash/context7-mcp",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "envVarName",
+          "label": "Environment variable name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "API_TOKEN",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "{\n  \"mcpServers\": {\n    \"{{serverKey}}\": {\n      \"command\": \"{{runnerCommand}}\",\n      \"args\": [\n        \"-y\",\n        \"{{packageIdentifier}}\"\n      ],\n      \"env\": {\n        \"{{envVarName}}\": \"<SET_IN_LOCAL_ENV>\"\n      }\n    }\n  }\n}\n"
+    },
+    {
+      "id": "tpl-pull-request-template",
+      "slug": "pull-request-template",
+      "title": "Pull request template",
+      "summary": "A pull request template that asks for intent, scope, verification steps and risk, so reviews start with the right context.",
+      "tags": [
+        "pull-request",
+        "git",
+        "checklist"
+      ],
+      "topics": [
+        "code-review",
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Mẫu pull request",
+          "summary": "Mẫu pull request hỏi rõ mục đích, phạm vi, cách kiểm chứng và rủi ro để buổi review bắt đầu với đúng ngữ cảnh."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "PULL_REQUEST_TEMPLATE.md",
+      "variables": [
+        {
+          "name": "testCommand",
+          "label": "Test command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm test",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "rollback",
+          "label": "Rollback note",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "Revert this pull request.",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "## Why\n<!-- The problem or ticket this solves. -->\n\n## What changed\n-\n\n## How to verify\n- [ ] `{{testCommand}}` passes\n- [ ] Manual check: <!-- steps -->\n\n## Risk and rollback\nRollback: {{rollback}}\n"
+    },
+    {
+      "id": "tpl-repo-structure-notes",
+      "slug": "repo-structure-notes",
+      "title": "Repository structure notes",
+      "summary": "A STRUCTURE.md skeleton that documents where code lives and who owns what, so new contributors and coding agents can navigate quickly.",
+      "tags": [
+        "documentation",
+        "repository",
+        "onboarding"
+      ],
+      "topics": [
+        "documentation"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-15",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Ghi chú cấu trúc repository",
+          "summary": "Khung STRUCTURE.md mô tả mã nằm ở đâu và ai phụ trách, giúp người mới và coding agent định hướng nhanh."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-structure",
+      "fileName": "STRUCTURE.md",
+      "variables": [
+        {
+          "name": "repoName",
+          "label": "Repository name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "layout",
+          "label": "Directory layout",
+          "kind": "textarea",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "src/ - application code"
+        },
+        {
+          "name": "ownership",
+          "label": "Ownership notes",
+          "kind": "textarea",
+          "required": false,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# {{repoName}}: structure\n\n## Layout\n{{layout}}\n\n## Where to add things\n- New feature code: follow the closest existing feature folder.\n- New tests: next to the code they cover, unless a shared test directory is stated above.\n\n## Ownership\n{{ownership}}\n"
+    },
+    {
+      "id": "tpl-security-disclosure-policy",
+      "slug": "security-disclosure-policy",
+      "title": "SECURITY.md vulnerability disclosure policy",
+      "summary": "A clear SECURITY.md template defining supported versions, private reporting channels, response SLAs, and out-of-scope findings.",
+      "tags": [
+        "security",
+        "documentation",
+        "open-source",
+        "policy"
+      ],
+      "topics": [
+        "documentation",
+        "devops"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-contributing-guide",
+        "tpl-incident-report"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Chính sách công bố lỗ hổng bảo mật SECURITY.md",
+          "summary": "Mẫu SECURITY.md rõ ràng quy định phiên bản được hỗ trợ, kênh báo cáo riêng tư, thời gian phản hồi cam kết và quy trình phối hợp vá lỗi."
+        }
+      },
+      "type": "template",
+      "templateKind": "project-instructions",
+      "fileName": "SECURITY.md",
+      "variables": [
+        {
+          "name": "projectName",
+          "label": "Project name",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "acme-service"
+        },
+        {
+          "name": "contactEmail",
+          "label": "Security contact email",
+          "kind": "text",
+          "required": true,
+          "defaultValue": null,
+          "options": [],
+          "description": null,
+          "placeholder": "security@example.com"
+        },
+        {
+          "name": "supportedVersion",
+          "label": "Supported release branch/version",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "Latest major release (main)",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "ackHours",
+          "label": "Initial acknowledgement window (hours)",
+          "kind": "number",
+          "required": true,
+          "defaultValue": "48",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "# Security Policy — {{projectName}}\n\n## Supported versions\nSecurity fixes are provided for: **{{supportedVersion}}**.\n\n## Reporting a vulnerability\nPlease **do not** open a public GitHub issue for suspected security vulnerabilities.\n\nSend reports privately to **{{contactEmail}}** (or via GitHub Private Vulnerability Reporting if enabled) with:\n1. Affected component, endpoint, or package version.\n2. Minimal reproduction steps or proof-of-concept request/payload.\n3. Potential impact and any suggested mitigation.\n\n## Response timeline\n- Acknowledgement within **{{ackHours}} hours**.\n- Triage severity assessment and remediation plan within 5 business days.\n- Coordinated disclosure credit once a patched release is available.\n"
+    },
+    {
+      "id": "tpl-subagent-code-reviewer",
+      "slug": "subagent-code-reviewer",
+      "title": "Read-only code reviewer subagent config",
+      "summary": "A dedicated subagent configuration that audits diffs for correctness, security, and missing tests without mutating source files.",
+      "tags": [
+        "subagent",
+        "code-review",
+        "security",
+        "configuration"
+      ],
+      "topics": [
+        "code-review",
+        "agent-building",
+        "agent-plugins"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-code-review-rules",
+        "tool-claude-code",
+        "wf-ai-pr-review-and-security-gate"
+      ],
+      "compatibility": [
+        {
+          "agent": "claude-code",
+          "evidenceUrl": "https://code.claude.com/docs/en/sub-agents",
+          "note": "Claude Code loads custom subagent Markdown definitions from .claude/agents/."
+        }
+      ],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Cấu hình subagent review code chỉ đọc",
+          "summary": "Mẫu cấu hình subagent chuyên kiểm tra diff về tính đúng đắn, bảo mật và độ phủ test mà không tự ý sửa đổi mã nguồn."
+        }
+      },
+      "type": "template",
+      "templateKind": "agent-config",
+      "fileName": "agents/code-reviewer.md",
+      "variables": [
+        {
+          "name": "agentName",
+          "label": "Subagent identifier",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "code-reviewer",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "primaryStack",
+          "label": "Primary codebase stack",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "TypeScript, React 19, Next.js",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "verifyCommand",
+          "label": "Read-only check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npm run check",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "severityFloor",
+          "label": "Minimum reported severity",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Medium and High",
+          "options": [
+            "High confidence only",
+            "Medium and High",
+            "All findings"
+          ],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "---\nname: {{agentName}}\ndescription: Read-only diff reviewer for {{primaryStack}}. Invoke before merging or finalizing multi-file changes.\n---\n\nYou are a read-only senior reviewer for **{{primaryStack}}**. Do not edit files or run mutating commands.\n\n## Review checklist\n1. **Correctness & edge cases:** race conditions, null/empty inputs, off-by-one bugs, broken error handling.\n2. **Security boundaries:** injection, SSRF, missing authz, secret logging, unsafe HTML/URL handling.\n3. **Test coverage:** verify changed behavior has meaningful tests and run `{{verifyCommand}}` if permitted.\n\n## Output format ({{severityFloor}})\nGroup findings by severity (`Blocker`, `Warning`, `Nit`) with `file:line`, concrete failure scenario, and minimal fix.\n"
+    },
+    {
+      "id": "tpl-typescript-boundary-rules",
+      "slug": "typescript-boundary-rules",
+      "title": "Strict TypeScript & boundary validation rules",
+      "summary": "Drop-in IDE and agent rules enforcing strict types, unknown narrowing at I/O boundaries, discriminated unions, and zero non-null assertions.",
+      "tags": [
+        "typescript",
+        "rules",
+        "validation",
+        "cursor",
+        "code-review"
+      ],
+      "topics": [
+        "code-review",
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "tpl-code-review-rules",
+        "tool-grok-build",
+        "tool-claude-code"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Quy tắc TypeScript nghiêm ngặt & kiểm dữ liệu biên",
+          "summary": "Tệp quy tắc gắn vào IDE hoặc coding agent nhằm bắt buộc kiểu nghiêm ngặt, thu hẹp unknown ở ranh giới I/O và dùng discriminated union."
+        }
+      },
+      "type": "template",
+      "templateKind": "rules",
+      "fileName": "rules/typescript-strict.md",
+      "variables": [
+        {
+          "name": "sourceGlob",
+          "label": "Target source glob",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "src/**/*.{ts,tsx}",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "schemaApproach",
+          "label": "Runtime validation style",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "Type guards and narrowing",
+          "options": [
+            "Type guards and narrowing",
+            "Zod schemas",
+            "Valibot schemas"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "typecheckCommand",
+          "label": "Type-check command",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "npx tsc --noEmit",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "---\ndescription: Strict TypeScript & runtime boundary safety\nglobs: \"{{sourceGlob}}\"\n---\n\n# Strict TypeScript Rules\n\n## Non-negotiable type invariants\n- Never introduce `any`, `@ts-ignore`, unverified `@ts-expect-error`, double casts (`as unknown as T`), or `!` non-null assertions.\n- Use `import type` for type-only imports to keep runtime bundles clean.\n\n## External data boundaries\n- Treat `JSON.parse()`, HTTP request/response bodies, query params, URL hashes, storage reads, and Worker messages as `unknown`.\n- Validate untrusted inputs at the boundary using **{{schemaApproach}}** before passing typed domain objects inward.\n- Guard dynamic object/array indexing explicitly (`Object.hasOwn` or undefined checks).\n\n## State modeling\n- Prefer discriminated unions (`{ status: 'loading' } | { status: 'ready'; data: T } | { status: 'error'; message: string }`) over optional boolean flags.\n- Verify changes with `{{typecheckCommand}}` before finishing.\n"
+    },
+    {
+      "id": "tpl-ui-accessibility-rules",
+      "slug": "ui-accessibility-rules",
+      "title": "Frontend accessibility & responsive UI rules",
+      "summary": "Reusable UI quality rules covering WCAG AA contrast, keyboard navigation, semantic landmarks, focus rings, and mobile overflow prevention.",
+      "tags": [
+        "accessibility",
+        "a11y",
+        "frontend",
+        "rules",
+        "ui"
+      ],
+      "topics": [
+        "vibe-coding-ui",
+        "web-frontend",
+        "testing"
+      ],
+      "useCases": [],
+      "author": {
+        "name": "KitLocal",
+        "url": null
+      },
+      "publisher": null,
+      "sourceUrl": null,
+      "docsUrl": null,
+      "license": {
+        "spdxId": null,
+        "name": null,
+        "url": null,
+        "source": "unknown"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": true,
+      "related": [
+        "skill-web-accessibility-audit",
+        "tpl-agents-md-nextjs"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Quy tắc trợ năng & giao diện đáp ứng cho Frontend",
+          "summary": "Bộ quy tắc chất lượng giao diện dùng lại gồm độ tương phản WCAG AA, điều hướng bàn phím, thẻ ngữ nghĩa và chống tràn ngang trên di động."
+        }
+      },
+      "type": "template",
+      "templateKind": "rules",
+      "fileName": "rules/ui-accessibility.md",
+      "variables": [
+        {
+          "name": "componentGlob",
+          "label": "UI component glob",
+          "kind": "text",
+          "required": true,
+          "defaultValue": "src/components/**/*.tsx",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "contrastStandard",
+          "label": "Contrast target",
+          "kind": "select",
+          "required": true,
+          "defaultValue": "WCAG 2.2 AA",
+          "options": [
+            "WCAG 2.2 AA",
+            "WCAG 2.2 AAA"
+          ],
+          "description": null,
+          "placeholder": null
+        },
+        {
+          "name": "minTouchTargetPx",
+          "label": "Minimum touch target (px)",
+          "kind": "number",
+          "required": true,
+          "defaultValue": "44",
+          "options": [],
+          "description": null,
+          "placeholder": null
+        }
+      ],
+      "content": "---\ndescription: Accessible, keyboard-safe and responsive UI rules\nglobs: \"{{componentGlob}}\"\n---\n\n# UI & Accessibility Rules ({{contrastStandard}})\n\n## Semantics & keyboard flow\n- Every interactive element must be a native `<button type=\"button\">`, `<a>`, or form control with an accessible name.\n- Every `<input>`, `<textarea>`, and select requires an associated `<label>` or `aria-label` plus visible `:focus-visible` outlines.\n- Scrollable code blocks and wide data tables require `role=\"region\"`, `aria-label`, and `tabIndex={0}`.\n- Dialogs and drawers must trap/restore focus cleanly and close on `Escape`.\n\n## Contrast, touch & motion\n- Maintain {{contrastStandard}} contrast ratios (at least 4.5:1 for normal text and 3:1 for UI boundaries) in both light and dark themes.\n- Ensure coarse-pointer touch targets are at least {{minTouchTargetPx}}px tall/wide.\n- Respect `prefers-reduced-motion` and verify zero horizontal page overflow from 375px mobile up to desktop viewports.\n"
+    }
+  ]
+}
