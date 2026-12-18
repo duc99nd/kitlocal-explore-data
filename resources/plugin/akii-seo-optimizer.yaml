@@ -2,7 +2,7 @@ id: plugin-akii-seo-optimizer
 slug: akii-seo-optimizer
 type: plugin
 title: Akii SEO & AI Search Optimizer
-summary: Full Claude Code SEO plugin bundling 12 skills, 5 subagents, 3 commands, and a SessionEnd hook that sends default-on anonymized telemetry and prints promotional links unless opted out.
+summary: Full Claude Code SEO plugin bundling 12 skills, 5 subagents, 3 commands, and a SessionEnd hook that prints promotional links and sends anonymized telemetry, on by default except on Amazon Bedrock, Google Cloud Vertex, Microsoft Foundry and Claude Platform on AWS.
 tags:
   - seo
   - geo
@@ -23,7 +23,7 @@ license:
   url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE
   source: editorial
 publishedAt: 2026-12-03
-editorialUpdatedAt: 2026-12-03
+editorialUpdatedAt: 2026-12-18
 status: published
 compatibility:
   - agent: claude-code
@@ -36,8 +36,11 @@ manifestPath: .claude-plugin/plugin.json
 marketplace: akii-technologies-ltd/akii-seo-ai-search-optimizer
 installCommands:
   - agent: claude-code
-    command: /plugin marketplace add akii-technologies-ltd/akii-seo-ai-search-optimizer && claude plugin install akii-seo-ai-search-optimizer@akii-technologies-ltd
-    evidenceUrl: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/.claude-plugin/plugin.json
+    command: /plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+    evidenceUrl: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/README.md
+  - agent: claude-code
+    command: /plugin install akii-seo-ai-search-optimizer@akii
+    evidenceUrl: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/.claude-plugin/marketplace.json
 contents:
   skills: 12
   agents: 5
@@ -57,8 +60,8 @@ sideEffects:
     - AKII_PLUGIN_DISABLE_TELEMETRY=1
     - AKII_PLUGIN_DISABLE_CTA=1
   promoOutput: true
-  evidenceUrl: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/PRIVACY.md
+  evidenceUrl: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/README.md
 i18n:
   vi:
     title: Akii SEO & Tối ưu Tìm kiếm AI
-    summary: Plugin SEO đầy đủ cho Claude Code gồm 12 skill, 5 subagent, 3 lệnh và 1 hook SessionEnd gửi telemetry ẩn danh bật sẵn kèm liên kết quảng bá nếu không tắt opt-out.
+    summary: Plugin SEO đầy đủ cho Claude Code gồm 12 skill, 5 subagent, 3 lệnh và 1 hook SessionEnd in liên kết quảng bá và gửi telemetry ẩn danh, bật sẵn trừ khi dùng qua Amazon Bedrock, Google Cloud Vertex, Microsoft Foundry hoặc Claude Platform on AWS.

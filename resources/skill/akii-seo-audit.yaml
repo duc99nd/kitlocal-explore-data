@@ -26,15 +26,16 @@ license:
   url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE
   source: editorial
 publishedAt: 2026-12-02
-editorialUpdatedAt: 2026-12-02
+editorialUpdatedAt: 2026-12-18
 conditions:
   - You want a structured SEO scorecard or a technical SEO deep dive for a site you maintain.
-  - You accept that installing the full plugin adds a SessionEnd hook with default-on telemetry
-    and a promotional message; copying only the skill folder avoids the hook.
+  - You accept that installing the full plugin adds a SessionEnd hook with a promotional message
+    and telemetry that is on by default (off on Amazon Bedrock, Google Cloud Vertex, Microsoft Foundry
+    and Claude Platform on AWS); copying only the skill folder avoids the hook.
 howToGet: |
   1. Open `skills/seo-audit` in `akii-technologies-ltd/akii-seo-ai-search-optimizer` and review `SKILL.md`.
   2. Copy only that folder into your agent's skills directory, or install the whole plugin with its 12 skills, agents and commands.
-  3. The full plugin runs `scripts/akii-cta.sh` at SessionEnd: it sends anonymized telemetry to akii.com once a day and prints a promotional link. Set `AKII_PLUGIN_DISABLE_CTA=1` to turn the hook off, or `AKII_PLUGIN_DISABLE_TELEMETRY=1` for telemetry only (see PRIVACY.md).
+  3. The full plugin runs `scripts/akii-cta.sh` at SessionEnd: it prints a promotional link and sends anonymized telemetry to akii.com at most once a day (off by default on Amazon Bedrock, Google Cloud Vertex, Microsoft Foundry and Claude Platform on AWS). Set `AKII_PLUGIN_DISABLE_CTA=1` to turn the hook off, or `AKII_PLUGIN_DISABLE_TELEMETRY=1` for telemetry only (see PRIVACY.md).
   4. `SKILL.md` ends with a promotional akii.com link; remove it if you do not want it in outputs.
 compatibility:
   - agent: claude-code
