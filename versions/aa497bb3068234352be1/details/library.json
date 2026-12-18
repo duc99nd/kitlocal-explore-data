@@ -1,0 +1,1849 @@
+{
+  "schemaVersion": 1,
+  "revision": "aa497bb3068234352be1",
+  "type": "library",
+  "resources": [
+    {
+      "id": "lib-ai-sdk",
+      "slug": "ai-sdk",
+      "title": "AI SDK",
+      "summary": "A TypeScript toolkit for building AI-powered applications and agents with a unified API across model providers.",
+      "tags": [
+        "typescript",
+        "llm",
+        "react",
+        "nextjs"
+      ],
+      "topics": [
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Vercel",
+        "url": "https://github.com/vercel"
+      },
+      "sourceUrl": "https://github.com/vercel/ai",
+      "docsUrl": "https://ai-sdk.dev/docs",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": null,
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T01:24:52Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:32.886Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-ai-sdk",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:31.855Z",
+          "lastAttemptAt": "2026-12-18T02:21:31.288Z",
+          "lastError": null
+        },
+        {
+          "sourceId": "npm-ai-sdk",
+          "adapter": "npm",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:32.886Z",
+          "lastAttemptAt": "2026-12-18T02:21:32.413Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-ai-sdk",
+          "repo": "vercel/ai",
+          "status": "ok",
+          "htmlUrl": "https://github.com/vercel/ai",
+          "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+          "stars": 28623,
+          "forks": 5961,
+          "license": {
+            "spdxId": null,
+            "name": "Other"
+          },
+          "pushedAt": "2026-12-18T01:24:52Z",
+          "archived": false,
+          "topics": [
+            "anthropic",
+            "artificial-intelligence",
+            "gemini",
+            "generative-ai",
+            "generative-ui",
+            "javascript",
+            "language-model",
+            "llm",
+            "nextjs",
+            "openai",
+            "react",
+            "svelte",
+            "typescript",
+            "vercel",
+            "vue"
+          ],
+          "defaultBranch": "main"
+        },
+        {
+          "adapter": "npm",
+          "sourceId": "npm-ai-sdk",
+          "name": "ai",
+          "status": "ok",
+          "version": "7.1.14",
+          "license": "Apache-2.0",
+          "homepage": "https://ai-sdk.dev/docs",
+          "description": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and video for any model via Vercel AI Gateway or direct provider packages."
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Vercel AI SDK: bộ thư viện TypeScript xây ứng dụng AI",
+          "summary": "Bộ công cụ TypeScript để xây dựng ứng dụng và agent AI với một API thống nhất cho nhiều nhà cung cấp mô hình."
+        },
+        "es": {
+          "title": "AI SDK: librería TypeScript para aplicaciones y agentes IA",
+          "summary": "Kit de herramientas en TypeScript para desarrollar aplicaciones y agentes de IA con una API unificada entre proveedores de modelos."
+        },
+        "ru": {
+          "title": "AI SDK: TypeScript-библиотека для ИИ-приложений и агентов",
+          "summary": "Инструментарий на TypeScript для создания ИИ-приложений и агентов через единый API поверх разных провайдеров моделей."
+        },
+        "fr": {
+          "title": "AI SDK : boîte à outils TypeScript pour applications IA",
+          "summary": "Bibliothèque TypeScript permettant de créer des applications et agents IA via une API unifiée compatible avec plusieurs fournisseurs de modèles."
+        },
+        "ja": {
+          "title": "AI SDK：マルチプロバイダー対応 TypeScript AI ライブラリ",
+          "summary": "複数のモデルプロバイダーを統一 API で扱い、AI アプリやエージェントを構築できる TypeScript 向けツールキットです。"
+        },
+        "de": {
+          "title": "AI SDK: TypeScript-Toolkit für KI-Apps und Agenten",
+          "summary": "TypeScript-Bibliothek zum Entwickeln von KI-Anwendungen und Agenten über eine einheitliche API für verschiedene Modellanbieter."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Add LLM features to web apps"
+      ],
+      "platforms": [],
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "websiteUrl": "https://ai-sdk.dev/docs",
+      "packages": [
+        {
+          "registry": "npm",
+          "name": "ai"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-anthropic-sdk-ts",
+      "slug": "anthropic-sdk-typescript",
+      "title": "Anthropic TypeScript SDK",
+      "summary": "Official TypeScript SDK for Claude models supporting Messages streaming, tool use, extended thinking, prompt caching, and batch processing.",
+      "tags": [
+        "typescript",
+        "javascript",
+        "anthropic",
+        "claude",
+        "sdk"
+      ],
+      "topics": [
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Anthropic",
+        "url": "https://github.com/anthropics"
+      },
+      "sourceUrl": "https://github.com/anthropics/anthropic-sdk-typescript",
+      "docsUrl": "https://docs.anthropic.com/en/api/client-sdks",
+      "license": {
+        "spdxId": "MIT",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "lib-ai-sdk",
+        "tool-claude-code"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Anthropic TypeScript SDK",
+          "summary": "SDK TypeScript chính thức cho các mô hình Claude, hỗ trợ Messages streaming, gọi công cụ, prompt caching và xử lý theo lô."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Integrate Claude Messages",
+        "streaming",
+        "tool use and prompt caching in TypeScript"
+      ],
+      "platforms": [
+        "Node.js",
+        "Bun",
+        "Deno",
+        "Edge"
+      ],
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "npm",
+          "name": "@anthropic-ai/sdk"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-dspy",
+      "slug": "dspy",
+      "title": "DSPy",
+      "summary": "Declarative framework from Stanford NLP for programming—rather than manually prompting—modular language model pipelines and optimizers.",
+      "tags": [
+        "python",
+        "llm",
+        "agents",
+        "rag",
+        "evaluation"
+      ],
+      "topics": [
+        "agent-building",
+        "testing"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Stanford NLP",
+        "url": "https://github.com/stanfordnlp"
+      },
+      "sourceUrl": "https://github.com/stanfordnlp/dspy",
+      "docsUrl": "https://dspy.ai",
+      "license": {
+        "spdxId": "MIT",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "lib-llama-index",
+        "lib-pydantic-ai"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "DSPy",
+          "summary": "Framework khai báo từ Stanford NLP giúp lập trình và tối ưu hóa pipeline mô hình ngôn ngữ dạng module thay vì tinh chỉnh chuỗi prompt thủ công."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Compose and optimize modular LLM signatures",
+        "RAG pipelines and evaluators"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": "https://dspy.ai",
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "dspy"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-fastmcp",
+      "slug": "fastmcp",
+      "title": "FastMCP",
+      "summary": "A fast, Pythonic way to build MCP servers and clients.",
+      "tags": [
+        "python",
+        "mcp",
+        "sdk"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Prefect",
+        "url": "https://github.com/PrefectHQ"
+      },
+      "sourceUrl": "https://github.com/PrefectHQ/fastmcp",
+      "docsUrl": "https://github.com/PrefectHQ/fastmcp",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T02:19:38Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:40.800Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-fastmcp",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:40.800Z",
+          "lastAttemptAt": "2026-12-18T02:21:40.301Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-fastmcp",
+          "repo": "PrefectHQ/fastmcp",
+          "status": "ok",
+          "htmlUrl": "https://github.com/PrefectHQ/fastmcp",
+          "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+          "stars": 29049,
+          "forks": 2758,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-18T02:19:38Z",
+          "archived": false,
+          "topics": [
+            "agents",
+            "fastmcp",
+            "llms",
+            "mcp",
+            "mcp-clients",
+            "mcp-servers",
+            "mcp-tools",
+            "model-context-protocol",
+            "python"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "FastMCP: thư viện Python xây máy chủ và client MCP",
+          "summary": "Thư viện Python gọn nhẹ giúp định nghĩa tool, resource và dựng máy chủ hoặc client MCP nhanh bằng decorator quen thuộc."
+        },
+        "es": {
+          "title": "FastMCP: librería Python para servidores y clientes MCP",
+          "summary": "Forma directa y idiomática en Python de crear servidores y clientes MCP con decoradores claros."
+        },
+        "ru": {
+          "title": "FastMCP: Python-фреймворк для серверов и клиентов MCP",
+          "summary": "Лаконичная библиотека в стиле Python для быстрой разработки MCP-серверов и клиентов."
+        },
+        "fr": {
+          "title": "FastMCP : bibliothèque Python pour serveurs et clients MCP",
+          "summary": "Approche simple et idiomatique en Python pour écrire des serveurs et des clients MCP."
+        },
+        "ja": {
+          "title": "FastMCP：Python で手軽に作る MCP サーバー・クライアント",
+          "summary": "Python らしい簡潔な記述で MCP サーバーとクライアントを素早く実装できるライブラリです。"
+        },
+        "de": {
+          "title": "FastMCP: Python-Bibliothek für MCP-Server und Clients",
+          "summary": "Schneller, idiomatischer Weg in Python, um MCP-Server und MCP-Clients aufzubauen."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build MCP servers and clients in Python"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "fastmcp"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-google-genai",
+      "slug": "google-genai-sdk",
+      "title": "Google Gen AI SDK",
+      "summary": "Unified official SDK from Google for calling Gemini and Imagen models across the Gemini Developer API and Vertex AI.",
+      "tags": [
+        "typescript",
+        "python",
+        "gemini",
+        "sdk",
+        "llm"
+      ],
+      "topics": [
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Google",
+        "url": "https://github.com/googleapis"
+      },
+      "sourceUrl": "https://github.com/googleapis/js-genai",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs/sdks",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "tool-gemini-cli",
+        "lib-ai-sdk"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Google Gen AI SDK",
+          "summary": "SDK thống nhất chính thức của Google để gọi mô hình Gemini và Imagen trên cả Gemini Developer API lẫn Vertex AI."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Call Gemini multimodal",
+        "structured output and function-calling APIs"
+      ],
+      "platforms": [
+        "Node.js",
+        "Python"
+      ],
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "npm",
+          "name": "@google/genai"
+        },
+        {
+          "registry": "pypi",
+          "name": "google-genai"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-instructor",
+      "slug": "instructor",
+      "title": "Instructor",
+      "summary": "Lightweight library for extracting validated, type-safe structured outputs from LLMs using Pydantic in Python and Zod in TypeScript.",
+      "tags": [
+        "python",
+        "typescript",
+        "structured-output",
+        "llm",
+        "validation"
+      ],
+      "topics": [
+        "agent-building",
+        "web-frontend"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "567-labs",
+        "url": "https://github.com/567-labs"
+      },
+      "sourceUrl": "https://github.com/567-labs/instructor",
+      "docsUrl": "https://python.useinstructor.com",
+      "license": {
+        "spdxId": "MIT",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "lib-pydantic-ai",
+        "lib-openai-node"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Instructor",
+          "summary": "Thư viện gọn nhẹ giúp trích xuất đầu ra có cấu trúc và kiểm tra kiểu dữ liệu từ LLM bằng Pydantic (Python) hoặc Zod (TypeScript)."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Extract schema-validated structured JSON objects with automatic retries"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "websiteUrl": "https://python.useinstructor.com",
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "instructor"
+        },
+        {
+          "registry": "npm",
+          "name": "@instructor-ai/instructor"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-langchain",
+      "slug": "langchain",
+      "title": "LangChain",
+      "summary": "A framework for building applications and agents powered by LLMs, with integrations for models, tools and retrievers.",
+      "tags": [
+        "python",
+        "llm",
+        "rag",
+        "agents"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "LangChain",
+        "url": "https://github.com/langchain-ai"
+      },
+      "sourceUrl": "https://github.com/langchain-ai/langchain",
+      "docsUrl": "https://github.com/langchain-ai/langchain",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-17T23:52:07Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:37.694Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-langchain",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:37.694Z",
+          "lastAttemptAt": "2026-12-18T02:21:37.163Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-langchain",
+          "repo": "langchain-ai/langchain",
+          "status": "ok",
+          "htmlUrl": "https://github.com/langchain-ai/langchain",
+          "description": "The agent engineering platform.",
+          "stars": 150923,
+          "forks": 25321,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-17T23:52:07Z",
+          "archived": false,
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "anthropic",
+            "chatgpt",
+            "deepagents",
+            "enterprise",
+            "framework",
+            "gemini",
+            "generative-ai",
+            "langchain",
+            "langgraph",
+            "llm",
+            "multiagent",
+            "open-source",
+            "openai",
+            "pydantic",
+            "python",
+            "rag",
+            "typescript"
+          ],
+          "defaultBranch": "master"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "LangChain",
+          "summary": "Framework để xây ứng dụng và agent dùng LLM, có tích hợp mô hình, tool và retriever."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build LLM-powered applications and agents"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "langchain"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-langchain4j",
+      "slug": "langchain4j",
+      "title": "LangChain4j",
+      "summary": "A Java library for building LLM-powered applications: model integrations, chat memory, RAG and tools.",
+      "tags": [
+        "java",
+        "llm",
+        "rag",
+        "agents"
+      ],
+      "topics": [
+        "java-spring",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "LangChain4j",
+        "url": "https://github.com/langchain4j"
+      },
+      "sourceUrl": "https://github.com/langchain4j/langchain4j",
+      "docsUrl": "https://docs.langchain4j.dev",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T01:40:36Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:30.750Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-langchain4j",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:30.750Z",
+          "lastAttemptAt": "2026-12-18T02:21:30.203Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-langchain4j",
+          "repo": "langchain4j/langchain4j",
+          "status": "ok",
+          "htmlUrl": "https://github.com/langchain4j/langchain4j",
+          "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+          "stars": 13524,
+          "forks": 2763,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-18T01:40:36Z",
+          "archived": false,
+          "topics": [
+            "agentic-ai",
+            "agents",
+            "ai-agents",
+            "anthropic",
+            "embeddings",
+            "function-calling",
+            "gemini",
+            "generative-ai",
+            "java",
+            "jvm",
+            "langchain",
+            "llm",
+            "mcp",
+            "ollama",
+            "openai",
+            "quarkus",
+            "rag",
+            "spring-boot",
+            "tool-calling",
+            "vector-database"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "LangChain4j",
+          "summary": "Thư viện Java để xây ứng dụng dùng LLM: tích hợp mô hình, bộ nhớ hội thoại, RAG và tool."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Integrate LLMs into Java applications"
+      ],
+      "platforms": [],
+      "languages": [
+        "Java"
+      ],
+      "websiteUrl": "https://docs.langchain4j.dev",
+      "packages": [
+        {
+          "registry": "maven",
+          "name": "dev.langchain4j:langchain4j"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-langgraph",
+      "slug": "langgraph",
+      "title": "LangGraph",
+      "summary": "A low-level orchestration framework for building stateful, long-running agents as graphs.",
+      "tags": [
+        "python",
+        "agents",
+        "orchestration"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "LangChain",
+        "url": "https://github.com/langchain-ai"
+      },
+      "sourceUrl": "https://github.com/langchain-ai/langgraph",
+      "docsUrl": "https://github.com/langchain-ai/langgraph",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T02:08:16Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:38.211Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-langgraph",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:38.211Z",
+          "lastAttemptAt": "2026-12-18T02:21:37.694Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-langgraph",
+          "repo": "langchain-ai/langgraph",
+          "status": "ok",
+          "htmlUrl": "https://github.com/langchain-ai/langgraph",
+          "description": "Build resilient agents.",
+          "stars": 46467,
+          "forks": 8084,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-18T02:08:16Z",
+          "archived": false,
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "chatgpt",
+            "deepagents",
+            "enterprise",
+            "framework",
+            "gemini",
+            "generative-ai",
+            "langchain",
+            "langgraph",
+            "llm",
+            "multiagent",
+            "open-source",
+            "openai",
+            "pydantic",
+            "python",
+            "rag"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "LangGraph",
+          "summary": "Framework điều phối mức thấp để xây agent có trạng thái, chạy lâu dưới dạng đồ thị."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Orchestrate stateful multi-step agents as graphs"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "langgraph"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-llama-index",
+      "slug": "llama-index",
+      "title": "LlamaIndex",
+      "summary": "A document processing platform and framework for building LLM applications over your own data.",
+      "tags": [
+        "python",
+        "rag",
+        "llm",
+        "data"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "LlamaIndex",
+        "url": "https://github.com/run-llama"
+      },
+      "sourceUrl": "https://github.com/run-llama/llama_index",
+      "docsUrl": "https://github.com/run-llama/llama_index",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-17T19:18:34Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:38.750Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-llama-index",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:38.750Z",
+          "lastAttemptAt": "2026-12-18T02:21:38.211Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-llama-index",
+          "repo": "run-llama/llama_index",
+          "status": "ok",
+          "htmlUrl": "https://github.com/run-llama/llama_index",
+          "description": "LlamaIndex is the document processing platform for AI",
+          "stars": 53285,
+          "forks": 8844,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-17T19:18:34Z",
+          "archived": false,
+          "topics": [
+            "agents",
+            "application",
+            "data",
+            "fine-tuning",
+            "framework",
+            "llamaindex",
+            "llm",
+            "multi-agents",
+            "rag",
+            "vector-database"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "LlamaIndex",
+          "summary": "Nền tảng xử lý tài liệu và framework để xây ứng dụng LLM trên dữ liệu của bạn."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Ingest documents and build RAG pipelines over private data"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "llama-index"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-mcp-java-sdk",
+      "slug": "mcp-java-sdk",
+      "title": "MCP Java SDK",
+      "summary": "The Java SDK for the Model Context Protocol: build MCP clients and servers on the JVM.",
+      "tags": [
+        "mcp",
+        "java",
+        "sdk"
+      ],
+      "topics": [
+        "java-spring",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Model Context Protocol",
+        "url": "https://github.com/modelcontextprotocol"
+      },
+      "sourceUrl": "https://github.com/modelcontextprotocol/java-sdk",
+      "docsUrl": "https://github.com/modelcontextprotocol/java-sdk",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-14T05:53:52Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:31.288Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [
+        "skill-mcp-builder"
+      ],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-mcp-java-sdk",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:31.288Z",
+          "lastAttemptAt": "2026-12-18T02:21:30.750Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-mcp-java-sdk",
+          "repo": "modelcontextprotocol/java-sdk",
+          "status": "ok",
+          "htmlUrl": "https://github.com/modelcontextprotocol/java-sdk",
+          "description": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
+          "stars": 3779,
+          "forks": 1072,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-14T05:53:52Z",
+          "archived": false,
+          "topics": [
+            "java",
+            "mcp",
+            "mcp-client",
+            "mcp-server"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "MCP Java SDK",
+          "summary": "SDK Java cho Model Context Protocol: xây MCP client và server trên JVM."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build MCP servers and clients in Java"
+      ],
+      "platforms": [],
+      "languages": [
+        "Java"
+      ],
+      "websiteUrl": "https://github.com/modelcontextprotocol/java-sdk",
+      "packages": [
+        {
+          "registry": "maven",
+          "name": "io.modelcontextprotocol.sdk:mcp"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-mcp-python-sdk",
+      "slug": "mcp-python-sdk",
+      "title": "MCP Python SDK",
+      "summary": "The Python SDK maintained in the Model Context Protocol organization: build MCP servers and clients in Python.",
+      "tags": [
+        "python",
+        "mcp",
+        "sdk"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Model Context Protocol",
+        "url": "https://github.com/modelcontextprotocol"
+      },
+      "sourceUrl": "https://github.com/modelcontextprotocol/python-sdk",
+      "docsUrl": "https://github.com/modelcontextprotocol/python-sdk",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T02:04:06Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:40.301Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-mcp-python-sdk",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:40.301Z",
+          "lastAttemptAt": "2026-12-18T02:21:39.776Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-mcp-python-sdk",
+          "repo": "modelcontextprotocol/python-sdk",
+          "status": "ok",
+          "htmlUrl": "https://github.com/modelcontextprotocol/python-sdk",
+          "description": "The official Python SDK for Model Context Protocol servers and clients",
+          "stars": 25189,
+          "forks": 4270,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-18T02:04:06Z",
+          "archived": false,
+          "topics": [
+            "mcp",
+            "mcp-client",
+            "mcp-server",
+            "python"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "MCP Python SDK",
+          "summary": "SDK Python do tổ chức Model Context Protocol duy trì: xây MCP server và client bằng Python."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build MCP servers and clients in Python"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "mcp"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-mcp-typescript-sdk",
+      "slug": "mcp-typescript-sdk",
+      "title": "MCP TypeScript SDK",
+      "summary": "The TypeScript SDK maintained in the Model Context Protocol organization: build MCP servers and clients in Node.js.",
+      "tags": [
+        "mcp",
+        "typescript",
+        "sdk"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Model Context Protocol",
+        "url": "https://github.com/modelcontextprotocol"
+      },
+      "sourceUrl": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "docsUrl": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "license": {
+        "spdxId": "MIT",
+        "name": null,
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-17T19:00:23Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:33.128Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [
+        "skill-mcp-builder"
+      ],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-mcp-ts-sdk",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:32.413Z",
+          "lastAttemptAt": "2026-12-18T02:21:31.855Z",
+          "lastError": null
+        },
+        {
+          "sourceId": "npm-mcp-ts-sdk",
+          "adapter": "npm",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:33.128Z",
+          "lastAttemptAt": "2026-12-18T02:21:32.886Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-mcp-ts-sdk",
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "status": "ok",
+          "htmlUrl": "https://github.com/modelcontextprotocol/typescript-sdk",
+          "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+          "stars": 13935,
+          "forks": 2525,
+          "license": {
+            "spdxId": null,
+            "name": "Other"
+          },
+          "pushedAt": "2026-12-17T19:00:23Z",
+          "archived": false,
+          "topics": [
+            "mcp",
+            "mcp-client",
+            "mcp-server",
+            "typescript"
+          ],
+          "defaultBranch": "main"
+        },
+        {
+          "adapter": "npm",
+          "sourceId": "npm-mcp-ts-sdk",
+          "name": "@modelcontextprotocol/sdk",
+          "status": "ok",
+          "version": "1.32.3",
+          "license": "MIT",
+          "homepage": "https://modelcontextprotocol.io/",
+          "description": "Model Context Protocol implementation for TypeScript"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "MCP TypeScript SDK",
+          "summary": "SDK TypeScript do tổ chức Model Context Protocol duy trì: xây MCP server và client trên Node.js."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build MCP servers and clients in TypeScript"
+      ],
+      "platforms": [],
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "websiteUrl": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "packages": [
+        {
+          "registry": "npm",
+          "name": "@modelcontextprotocol/sdk"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-openai-agents-python",
+      "slug": "openai-agents-python",
+      "title": "OpenAI Agents SDK (Python)",
+      "summary": "OpenAI's lightweight Python framework for building multi-agent workflows.",
+      "tags": [
+        "python",
+        "agents",
+        "openai"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "OpenAI",
+        "url": "https://github.com/openai"
+      },
+      "sourceUrl": "https://github.com/openai/openai-agents-python",
+      "docsUrl": "https://github.com/openai/openai-agents-python",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-17T18:23:01Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:39.776Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-openai-agents-python",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:39.776Z",
+          "lastAttemptAt": "2026-12-18T02:21:39.303Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-openai-agents-python",
+          "repo": "openai/openai-agents-python",
+          "status": "ok",
+          "htmlUrl": "https://github.com/openai/openai-agents-python",
+          "description": "A lightweight, powerful framework for multi-agent workflows",
+          "stars": 31333,
+          "forks": 5259,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-17T18:23:01Z",
+          "archived": false,
+          "topics": [
+            "agents",
+            "ai",
+            "framework",
+            "harness",
+            "llm",
+            "openai",
+            "python"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "OpenAI Agents SDK (Python)",
+          "summary": "Framework Python gọn nhẹ của OpenAI để xây quy trình nhiều agent."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build multi-agent handoffs",
+        "guardrails and tool loops in Python"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "openai-agents"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-openai-node",
+      "slug": "openai-node",
+      "title": "OpenAI Node / TypeScript SDK",
+      "summary": "Official TypeScript and JavaScript client library for the OpenAI Responses, Chat Completions, Realtime, Images, and Embeddings APIs.",
+      "tags": [
+        "typescript",
+        "javascript",
+        "openai",
+        "sdk",
+        "llm"
+      ],
+      "topics": [
+        "web-frontend",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "OpenAI",
+        "url": "https://github.com/openai"
+      },
+      "sourceUrl": "https://github.com/openai/openai-node",
+      "docsUrl": "https://github.com/openai/openai-node",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "lib-ai-sdk",
+        "lib-openai-agents-python"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "OpenAI Node / TypeScript SDK",
+          "summary": "Thư viện client TypeScript và JavaScript chính thức cho các API Responses, Chat, Realtime, Images và Embeddings của OpenAI."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Call OpenAI text",
+        "structured output",
+        "tool-calling and streaming APIs in TypeScript"
+      ],
+      "platforms": [
+        "Node.js",
+        "Bun",
+        "Deno",
+        "Edge"
+      ],
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "websiteUrl": "https://developers.openai.com/api/docs",
+      "packages": [
+        {
+          "registry": "npm",
+          "name": "openai"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-pydantic-ai",
+      "slug": "pydantic-ai",
+      "title": "Pydantic AI",
+      "summary": "A Python agent framework from the Pydantic team for building type-safe LLM applications.",
+      "tags": [
+        "python",
+        "agents",
+        "llm",
+        "typing"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Pydantic",
+        "url": "https://github.com/pydantic"
+      },
+      "sourceUrl": "https://github.com/pydantic/pydantic-ai",
+      "docsUrl": "https://github.com/pydantic/pydantic-ai",
+      "license": {
+        "spdxId": "MIT",
+        "name": "MIT License",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-18T02:18:59Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:39.302Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-pydantic-ai",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:39.302Z",
+          "lastAttemptAt": "2026-12-18T02:21:38.750Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-pydantic-ai",
+          "repo": "pydantic/pydantic-ai",
+          "status": "ok",
+          "htmlUrl": "https://github.com/pydantic/pydantic-ai",
+          "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+          "stars": 21756,
+          "forks": 3487,
+          "license": {
+            "spdxId": "MIT",
+            "name": "MIT License"
+          },
+          "pushedAt": "2026-12-18T02:18:59Z",
+          "archived": false,
+          "topics": [
+            "agent-framework",
+            "genai",
+            "harness",
+            "harness-engineering",
+            "llm",
+            "pydantic",
+            "python"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Pydantic AI",
+          "summary": "Framework agent Python của nhóm Pydantic để xây ứng dụng LLM an toàn kiểu dữ liệu."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build type-safe LLM agents with Pydantic validation"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "pydantic-ai"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-smolagents",
+      "slug": "smolagents",
+      "title": "smolagents",
+      "summary": "Compact Python agent library from Hugging Face where agents write and execute Python code actions in sandboxed environments with MCP tool support.",
+      "tags": [
+        "python",
+        "agents",
+        "open-source",
+        "mcp",
+        "sandbox"
+      ],
+      "topics": [
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Hugging Face",
+        "url": "https://github.com/huggingface"
+      },
+      "sourceUrl": "https://github.com/huggingface/smolagents",
+      "docsUrl": "https://huggingface.co/docs/smolagents",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": null,
+        "url": null,
+        "source": "editorial"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": null,
+      "editorialUpdatedAt": "2026-11-27",
+      "lastSuccessfulSyncAt": null,
+      "publishedAt": "2026-11-27",
+      "provenance": "editorial",
+      "originalContent": false,
+      "related": [
+        "lib-mcp-python-sdk",
+        "lib-fastmcp"
+      ],
+      "compatibility": [],
+      "sync": [],
+      "providers": [],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "smolagents",
+          "summary": "Thư viện agent Python nhỏ gọn từ Hugging Face, cho phép agent sinh hành động dưới dạng mã Python trong môi trường cô lập và gắn công cụ MCP."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Build code-first Python agents compatible with local",
+        "Hub and API models"
+      ],
+      "platforms": [],
+      "languages": [
+        "Python"
+      ],
+      "websiteUrl": null,
+      "packages": [
+        {
+          "registry": "pypi",
+          "name": "smolagents"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    },
+    {
+      "id": "lib-spring-ai",
+      "slug": "spring-ai",
+      "title": "Spring AI",
+      "summary": "Spring's application framework for AI engineering: integrate chat models, embeddings, vector stores and tool calling into Spring Boot applications.",
+      "tags": [
+        "spring",
+        "llm",
+        "java",
+        "rag"
+      ],
+      "topics": [
+        "java-spring",
+        "agent-building"
+      ],
+      "useCases": [],
+      "author": null,
+      "publisher": {
+        "name": "Spring",
+        "url": "https://github.com/spring-projects"
+      },
+      "sourceUrl": "https://github.com/spring-projects/spring-ai",
+      "docsUrl": "https://spring.io/projects/spring-ai",
+      "license": {
+        "spdxId": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "url": null,
+        "source": "provider"
+      },
+      "status": "published",
+      "createdAt": null,
+      "sourceUpdatedAt": "2026-12-17T21:18:16Z",
+      "editorialUpdatedAt": "2026-11-15",
+      "lastSuccessfulSyncAt": "2026-12-18T02:21:30.203Z",
+      "publishedAt": "2026-11-15",
+      "provenance": "mixed",
+      "originalContent": false,
+      "related": [
+        "prompt-review-spring-boot-api"
+      ],
+      "compatibility": [],
+      "sync": [
+        {
+          "sourceId": "src-lib-spring-ai",
+          "adapter": "github-repo",
+          "lastSuccessfulSyncAt": "2026-12-18T02:21:30.203Z",
+          "lastAttemptAt": "2026-12-18T02:21:29.666Z",
+          "lastError": null
+        }
+      ],
+      "providers": [
+        {
+          "adapter": "github-repo",
+          "sourceId": "src-lib-spring-ai",
+          "repo": "spring-projects/spring-ai",
+          "status": "ok",
+          "htmlUrl": "https://github.com/spring-projects/spring-ai",
+          "description": "An Application Framework for AI Engineering",
+          "stars": 9761,
+          "forks": 3153,
+          "license": {
+            "spdxId": "Apache-2.0",
+            "name": "Apache License 2.0"
+          },
+          "pushedAt": "2026-12-17T21:18:16Z",
+          "archived": false,
+          "topics": [
+            "artificial-intelligence",
+            "java",
+            "spring-ai"
+          ],
+          "defaultBranch": "main"
+        }
+      ],
+      "body": null,
+      "i18n": {
+        "vi": {
+          "title": "Spring AI",
+          "summary": "Framework ứng dụng của Spring cho kỹ thuật AI: tích hợp chat model, embedding, vector store và gọi tool vào ứng dụng Spring Boot."
+        }
+      },
+      "type": "library",
+      "jobs": [
+        "Add LLM features to Spring Boot services"
+      ],
+      "platforms": [],
+      "languages": [
+        "Java"
+      ],
+      "websiteUrl": "https://spring.io/projects/spring-ai",
+      "packages": [
+        {
+          "registry": "maven",
+          "name": "org.springframework.ai:spring-ai-bom"
+        }
+      ],
+      "cost": {
+        "model": "unknown",
+        "evidenceUrl": null,
+        "checkedAt": null,
+        "note": null
+      }
+    }
+  ]
+}
