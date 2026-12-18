@@ -3,8 +3,8 @@ slug: systematic-debugging
 type: skill
 title: Systematic Debugging
 summary: "Disciplined debugging workflow that guides coding agents to reproduce failures, isolate root causes with evidence, and verify fixes instead of guessing patches."
-tags: [debugging, root-cause, troubleshooting, workflow]
-topics: [debugging, testing]
+tags: [ debugging, root-cause, troubleshooting, workflow ]
+topics: [ debugging, testing ]
 publisher: { name: "Obra Superpowers", url: "https://github.com/obra" }
 repoUrl: "https://github.com/obra/superpowers"
 path: skills/systematic-debugging
@@ -27,8 +27,23 @@ compatibility:
   - agent: codex
     evidenceUrl: "https://github.com/obra/superpowers"
     note: Standard `SKILL.md` layout from the `obra/superpowers` skill collection.
-related: [prompt-debug-stack-trace, skill-test-driven-development]
+related: [ prompt-debug-stack-trace, skill-test-driven-development ]
 i18n:
   vi:
-    title: "Systematic Debugging"
-    summary: "Quy trình gỡ lỗi có kỷ luật hướng dẫn agent tái hiện lỗi, khoanh vùng nguyên nhân gốc bằng bằng chứng và xác minh bản sửa thay vì đoán mò."
+    title: "Kỹ năng Gỡ lỗi có hệ thống (Systematic Debugging)"
+    summary: "Quy trình gỡ lỗi theo bằng chứng giúp agent tái hiện lỗi, khoanh vùng nguyên nhân gốc và xác minh bản vá thay vì sửa đoán mò."
+  es:
+    title: Skill de depuración sistemática (Systematic Debugging)
+    summary: Flujo disciplinado que guía a los agentes a reproducir fallos, aislar la causa raíz con evidencia y verificar la corrección en lugar de probar parches al azar.
+  ru:
+    title: Навык системной отладки (Systematic Debugging)
+    summary: "Дисциплинированный процесс отладки: учит ИИ-агента воспроизводить сбой, находить первопричину по фактам и проверять исправление вместо угадывания."
+  fr:
+    title: Skill de débogage systématique (Systematic Debugging)
+    summary: Méthode rigoureuse qui pousse l’agent à reproduire le bug, isoler la cause réelle avec des preuves et vérifier le correctif au lieu de tâtonner.
+  ja:
+    title: 体系的デバッグ Skill (Systematic Debugging)
+    summary: 当てずっぽうの修正を避け、障害の再現・証拠に基づく根本原因の特定・修正後の検証を順に進めるデバッグ手順です。
+  de:
+    title: Systematisches Debugging Skill
+    summary: Strukturierter Debugging-Workflow, der Coding-Agenten anleitet, Fehler zu reproduzieren, Ursachen mit Belegen einzugrenzen und Fixes sauber zu prüfen.

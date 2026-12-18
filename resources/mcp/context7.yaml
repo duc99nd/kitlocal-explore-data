@@ -22,11 +22,23 @@ clientConfigs:
     note: "Endpoint taken from the MCP Registry entry; check the server docs for optional API-key settings."
 i18n:
   vi:
-    title: "Context7"
-    summary: "MCP server đưa tài liệu thư viện và ví dụ code mới nhất vào ngữ cảnh của trợ lý, để câu trả lời khớp với phiên bản bạn đang dùng."
+    title: "Context7: máy chủ MCP tra cứu tài liệu thư viện mới nhất"
+    summary: "Máy chủ MCP lấy tài liệu và ví dụ mã nguồn theo đúng phiên bản thư viện vào ngữ cảnh trợ lý AI để câu trả lời luôn chính xác."
   es:
-    title: Context7
-    summary: Servidor MCP que incorpora documentación actualizada y ejemplos de código de librerías al contexto del asistente para coincidir con la versión exacta que usas.
+    title: "Context7: servidor MCP de documentación actualizada"
+    summary: Servidor MCP que incorpora documentación vigente y ejemplos de código en el contexto del asistente para que las respuestas coincidan con tu versión.
+  ru:
+    title: "Context7: MCP-сервер актуальной документации библиотек"
+    summary: MCP-сервер, который подгружает свежую документацию и примеры кода в контекст ассистента под точную версию используемой библиотеки.
+  fr:
+    title: "Context7 : serveur MCP de documentation à jour"
+    summary: Serveur MCP qui injecte la documentation actuelle et des exemples de code dans le contexte de l’assistant selon la version exacte utilisée.
+  ja:
+    title: Context7：最新ライブラリ文書を取得する MCP サーバー
+    summary: 使用中バージョンに合った最新のライブラリ公式ドキュメントとコード例を AI のコンテキストへ直接読み込む MCP サーバーです。
+  de:
+    title: "Context7: MCP-Server für aktuelle Bibliotheks-Doku"
+    summary: MCP-Server, der aktuelle Dokumentation und Codebeispiele passend zur genutzten Bibliotheksversion in den Kontext eines Assistenten lädt.
 toolsEvidenceUrl: https://github.com/upstash/context7#available-tools
 tools:
   - name: resolve-library-id

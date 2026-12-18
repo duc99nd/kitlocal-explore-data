@@ -3,8 +3,8 @@ slug: agents-md-nextjs
 type: template
 title: AGENTS.md for a Next.js App Router project
 summary: "A starting AGENTS.md that tells coding agents how to build, test and change a Next.js App Router codebase safely: commands, boundaries and what never to do without asking."
-tags: [agents-md, nextjs, react, instructions]
-topics: [web-frontend, agent-building]
+tags: [ agents-md, nextjs, react, instructions ]
+topics: [ web-frontend, agent-building ]
 author: KitLocal
 originalContent: true
 publishedAt: 2026-11-15
@@ -21,7 +21,7 @@ templateKind: agents-md
 fileName: AGENTS.md
 variables:
   - { name: projectName, label: Project name, kind: text, required: true }
-  - { name: packageManager, label: Package manager, kind: select, required: true, options: [npm, pnpm, yarn, bun], defaultValue: npm }
+  - { name: packageManager, label: Package manager, kind: select, required: true, options: [ npm, pnpm, yarn, bun ], defaultValue: npm }
   - { name: nextVersion, label: Next.js version, kind: text, required: true, defaultValue: "16" }
   - { name: testCommand, label: Test command, kind: text, required: true, defaultValue: "npm test" }
   - { name: lintCommand, label: Lint and type-check command, kind: text, required: true, defaultValue: "npm run lint && npx tsc --noEmit" }
@@ -55,5 +55,20 @@ content: |
   {{extraRules}}
 i18n:
   vi:
-    title: "AGENTS.md cho dự án Next.js App Router"
-    summary: "AGENTS.md khởi đầu hướng dẫn coding agent build, test và thay đổi dự án Next.js App Router an toàn: lệnh chạy, ranh giới và điều không được làm khi chưa hỏi."
+    title: "Mẫu AGENTS.md cho dự án Next.js App Router"
+    summary: "Tệp AGENTS.md khởi đầu giúp agent lập trình biết rõ lệnh build, test, ranh giới sửa đổi và các quy tắc an toàn trong dự án Next.js App Router."
+  es:
+    title: Plantilla AGENTS.md para proyectos Next.js App Router
+    summary: Archivo AGENTS.md base que indica a los agentes de código cómo compilar, probar y modificar un proyecto Next.js App Router con límites claros.
+  ru:
+    title: Шаблон AGENTS.md для проекта на Next.js App Router
+    summary: Стартовый файл AGENTS.md с командами сборки и тестов, границами изменений и правилами безопасности для ИИ-агентов в Next.js App Router.
+  fr:
+    title: Modèle AGENTS.md pour projet Next.js App Router
+    summary: Fichier AGENTS.md de départ indiquant aux agents comment compiler, tester et modifier une base Next.js App Router sans dépasser les limites fixées.
+  ja:
+    title: Next.js App Router 向け AGENTS.md テンプレート
+    summary: Next.js App Router プロジェクトのビルド・テスト手順や変更時の境界ルールをコーディングエージェントへ伝える AGENTS.md の雛形です。
+  de:
+    title: AGENTS.md-Vorlage für Next.js App Router Projekte
+    summary: Startvorlage für AGENTS.md mit Build- und Testbefehlen, Grenzen und Sicherheitsregeln für Coding-Agenten in einer Next.js-App-Router-Codebasis.

@@ -36,11 +36,23 @@ clientConfigs:
     note: Package name taken from the MCP Registry entry; requires Node.js.
 i18n:
   vi:
-    title: Playwright MCP
-    summary: "Tự động hóa trình duyệt cho trợ lý AI qua Playwright: mở trang, tương tác với phần tử và đọc trạng thái trang."
+    title: "Playwright MCP: tự động hóa trình duyệt cho trợ lý AI"
+    summary: "Máy chủ MCP dùng Playwright giúp trợ lý AI mở trang web, thao tác phần tử giao diện và đọc trạng thái trang trực tiếp."
   es:
-    title: Playwright MCP
-    summary: "Automatización de navegador para asistentes de IA mediante Playwright: navega páginas, interactúa con elementos y lee el estado de la interfaz."
+    title: "Playwright MCP: automatización de navegador para asistentes IA"
+    summary: "Servidor MCP basado en Playwright que permite a un asistente IA navegar páginas, interactuar con elementos y leer el estado del navegador."
+  ru:
+    title: "Playwright MCP: автоматизация браузера для ИИ-ассистентов"
+    summary: MCP-сервер на базе Playwright, позволяющий ИИ-ассистенту открывать страницы, взаимодействовать с элементами интерфейса и читать состояние DOM.
+  fr:
+    title: "Playwright MCP : automatisation navigateur pour assistants IA"
+    summary: Serveur MCP basé sur Playwright permettant à un assistant IA de naviguer, cliquer sur des éléments et lire l’état réel des pages web.
+  ja:
+    title: Playwright MCP サーバー（ブラウザ操作）
+    summary: AI アシスタントから Playwright 経由でページ移動・要素操作・画面状態の読み取りを行える MCP サーバーです。
+  de:
+    title: Playwright MCP-Server für Browser-Automatisierung
+    summary: MCP-Server auf Basis von Playwright, mit dem KI-Assistenten Webseiten öffnen, Elemente bedienen und den Seitenzustand auslesen können.
 toolsEvidenceUrl: https://github.com/microsoft/playwright-mcp#tools
 tools:
   - name: browser_snapshot

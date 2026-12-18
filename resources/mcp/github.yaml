@@ -22,11 +22,23 @@ clientConfigs:
     note: "Replace the placeholder with your own token. KitLocal never asks for or stores it. Endpoint taken from the MCP Registry entry."
 i18n:
   vi:
-    title: "GitHub MCP Server"
-    summary: "MCP server của GitHub: cho trợ lý AI làm việc với repository, issue, pull request và workflow thông qua các tool."
+    title: "Máy chủ MCP GitHub chính thức"
+    summary: "Máy chủ MCP của GitHub giúp trợ lý AI làm việc với repository, issue, pull request và workflow ngay qua tập công cụ chuẩn."
   es:
-    title: GitHub MCP Server
-    summary: Servidor MCP oficial de GitHub que permite al asistente trabajar con repositorios, issues, pull requests y flujos de trabajo mediante herramientas.
+    title: Servidor MCP oficial de GitHub
+    summary: Servidor MCP de GitHub que permite a un asistente IA gestionar repositorios, issues, pull requests y flujos de GitHub Actions.
+  ru:
+    title: Официальный GitHub MCP-сервер
+    summary: MCP-сервер GitHub, дающий ИИ-ассистенту доступ к репозиториям, задачам, pull request и сценариям CI/CD через стандартные инструменты.
+  fr:
+    title: Serveur MCP officiel GitHub
+    summary: Serveur MCP de GitHub permettant à un assistant IA d’agir sur les dépôts, issues, pull requests et workflows via des outils dédiés.
+  ja:
+    title: GitHub 公式 MCP サーバー
+    summary: AI アシスタントから GitHub のリポジトリ、Issue、Pull Request、ワークフローを操作できる公式 MCP サーバーです。
+  de:
+    title: Offizieller GitHub MCP-Server
+    summary: GitHubs MCP-Server, über den KI-Assistenten auf Repositories, Issues, Pull Requests und Workflows zugreifen können.
 toolsEvidenceUrl: https://github.com/github/github-mcp-server#tools
 tools:
   - name: get_file_contents

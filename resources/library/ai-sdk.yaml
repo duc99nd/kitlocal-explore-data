@@ -3,18 +3,33 @@ slug: ai-sdk
 type: library
 title: AI SDK
 summary: A TypeScript toolkit for building AI-powered applications and agents with a unified API across model providers.
-tags: [typescript, llm, react, nextjs]
-topics: [web-frontend, agent-building]
+tags: [ typescript, llm, react, nextjs ]
+topics: [ web-frontend, agent-building ]
 publisher: { name: Vercel, url: "https://github.com/vercel" }
 websiteUrl: "https://ai-sdk.dev/docs"
 docsUrl: "https://ai-sdk.dev/docs"
-languages: [TypeScript, JavaScript]
-jobs: [Add LLM features to web apps]
-packages: [{ registry: npm, name: ai }]
+languages: [ TypeScript, JavaScript ]
+jobs: [ Add LLM features to web apps ]
+packages: [ { registry: npm, name: ai } ]
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: "AI SDK"
-    summary: "Bộ công cụ TypeScript để xây ứng dụng và agent dùng AI với một API thống nhất cho nhiều nhà cung cấp mô hình."
+    title: "Vercel AI SDK: bộ thư viện TypeScript xây ứng dụng AI"
+    summary: "Bộ công cụ TypeScript để xây dựng ứng dụng và agent AI với một API thống nhất cho nhiều nhà cung cấp mô hình."
+  es:
+    title: "AI SDK: librería TypeScript para aplicaciones y agentes IA"
+    summary: Kit de herramientas en TypeScript para desarrollar aplicaciones y agentes de IA con una API unificada entre proveedores de modelos.
+  ru:
+    title: "AI SDK: TypeScript-библиотека для ИИ-приложений и агентов"
+    summary: Инструментарий на TypeScript для создания ИИ-приложений и агентов через единый API поверх разных провайдеров моделей.
+  fr:
+    title: "AI SDK : boîte à outils TypeScript pour applications IA"
+    summary: Bibliothèque TypeScript permettant de créer des applications et agents IA via une API unifiée compatible avec plusieurs fournisseurs de modèles.
+  ja:
+    title: AI SDK：マルチプロバイダー対応 TypeScript AI ライブラリ
+    summary: 複数のモデルプロバイダーを統一 API で扱い、AI アプリやエージェントを構築できる TypeScript 向けツールキットです。
+  de:
+    title: "AI SDK: TypeScript-Toolkit für KI-Apps und Agenten"
+    summary: TypeScript-Bibliothek zum Entwickeln von KI-Anwendungen und Agenten über eine einheitliche API für verschiedene Modellanbieter.

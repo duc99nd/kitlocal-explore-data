@@ -3,8 +3,8 @@ slug: using-git-worktrees
 type: skill
 title: Using Git Worktrees
 summary: "Structured workflow for isolating parallel feature branches or risky refactors in separate git worktrees so the primary checkout stays clean."
-tags: [git, worktree, branching, isolation, workflow]
-topics: [devops, agent-building]
+tags: [ git, worktree, branching, isolation, workflow ]
+topics: [ devops, agent-building ]
 publisher: { name: "Obra Superpowers", url: "https://github.com/obra" }
 repoUrl: "https://github.com/obra/superpowers"
 path: skills/using-git-worktrees
@@ -27,8 +27,23 @@ compatibility:
   - agent: codex
     evidenceUrl: "https://github.com/obra/superpowers"
     note: Part of `obra/superpowers`.
-related: [skill-dispatching-parallel-agents, mcp-git]
+related: [ skill-dispatching-parallel-agents, mcp-git ]
 i18n:
   vi:
-    title: "Using Git Worktrees"
-    summary: "Quy trình cô lập nhánh tính năng hoặc tái cấu trúc rủi ro bằng git worktree để giữ thư mục làm việc chính luôn sạch."
+    title: "Kỹ năng Làm việc song song với Git Worktrees"
+    summary: "Quy trình tách nhánh tính năng hoặc refactor rủi ro sang các thư mục git worktree riêng để giữ thư mục làm việc chính luôn sạch."
+  es:
+    title: Skill para trabajar con Git Worktrees
+    summary: Flujo estructurado para aislar ramas en paralelo o refactorizaciones delicadas en git worktrees separados sin ensuciar la copia principal.
+  ru:
+    title: Навык работы с Git Worktrees
+    summary: Упорядоченный процесс изоляции параллельных веток или сложных рефакторингов в отдельных git worktree, чтобы основная рабочая копия оставалась чистой.
+  fr:
+    title: Skill d’utilisation des Git Worktrees
+    summary: Méthode pour isoler des branches parallèles ou des refactorisations risquées dans des git worktrees dédiés tout en gardant le dossier principal propre.
+  ja:
+    title: Git Worktrees 活用ワークフロー Skill
+    summary: 並行開発ブランチやリスクの高いリファクタリングを別の git worktree に分離し、メイン作業ツリーを清潔に保つ手順です。
+  de:
+    title: Arbeiten mit Git Worktrees Skill
+    summary: Strukturierter Ablauf, um parallele Feature-Branches oder riskante Refactorings in eigenen Git-Worktrees zu isolieren und den Haupt-Checkout sauber zu halten.

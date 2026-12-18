@@ -22,11 +22,23 @@ clientConfigs:
     note: "Package name taken from the MCP Registry entry; requires Node.js."
 i18n:
   vi:
-    title: "Next.js DevTools MCP"
-    summary: "MCP server của Vercel, cung cấp cho coding agent công cụ phát triển Next.js và quyền truy cập tài liệu."
+    title: "Next.js DevTools MCP của Vercel"
+    summary: "Máy chủ MCP của Vercel cung cấp công cụ chẩn đoán lỗi dev server và tra cứu tài liệu Next.js trực tiếp cho agent lập trình."
   es:
-    title: Next.js DevTools MCP
-    summary: Servidor MCP de Vercel que brinda a los agentes de programación herramientas de desarrollo y acceso directo a la documentación de Next.js.
+    title: Next.js DevTools MCP de Vercel
+    summary: Servidor MCP de Vercel que aporta herramientas de desarrollo y acceso a la documentación oficial de Next.js para agentes de código.
+  ru:
+    title: Next.js DevTools MCP от Vercel
+    summary: MCP-сервер Vercel, открывающий ИИ-агентам доступ к инструментам отладки dev-сервера и актуальной документации Next.js.
+  fr:
+    title: Next.js DevTools MCP de Vercel
+    summary: Serveur MCP de Vercel offrant aux agents de code des outils de diagnostic local et l’accès à la documentation Next.js.
+  ja:
+    title: Next.js DevTools MCP サーバー（Vercel 公式）
+    summary: 開発サーバーの診断情報や Next.js 公式ドキュメントへのアクセスをコーディングエージェントへ提供する Vercel の MCP サーバーです。
+  de:
+    title: Next.js DevTools MCP-Server von Vercel
+    summary: Vercels MCP-Server, der Coding-Agenten lokale Next.js-Entwicklungswerkzeuge und Dokumentationszugriff bereitstellt.
 toolsEvidenceUrl: https://github.com/vercel/next-devtools-mcp#tools
 tools:
   - name: nextjs_index

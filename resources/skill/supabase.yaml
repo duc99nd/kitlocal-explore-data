@@ -3,8 +3,8 @@ slug: supabase
 type: skill
 title: "Supabase Agent Skill"
 summary: "Official Supabase guide for Database, Auth, RLS, Edge Functions, Storage, Realtime, SSR integrations, CLI migrations, and live log debugging."
-tags: [supabase, postgres, auth, rls, edge-functions]
-topics: [databases, security]
+tags: [ supabase, postgres, auth, rls, edge-functions ]
+topics: [ databases, security ]
 publisher: { name: "Supabase", url: "https://github.com/supabase" }
 repoUrl: "https://github.com/supabase/agent-skills"
 path: skills/supabase
@@ -27,8 +27,23 @@ compatibility:
   - agent: codex
     evidenceUrl: "https://github.com/supabase/agent-skills"
     note: "Published in official `supabase/agent-skills` (skills/supabase)."
-related: [mcp-supabase, skill-supabase-postgres-best-practices, prompt-taste-supabase-rls-guardrails]
+related: [ mcp-supabase, skill-supabase-postgres-best-practices, prompt-taste-supabase-rls-guardrails ]
 i18n:
   vi:
-    title: "Supabase Agent Skill"
-    summary: "Hướng dẫn chính thức từ Supabase cho Database, Auth, RLS, Edge Functions, Storage, Realtime, tích hợp SSR, migration CLI và gỡ lỗi log."
+    title: "Kỹ năng Supabase cho Agent lập trình"
+    summary: "Hướng dẫn chính thức từ Supabase về Database, Auth, RLS, Edge Functions, Storage, Realtime, tích hợp SSR, migration qua CLI và đọc log trực tiếp."
+  es:
+    title: Skill oficial de Supabase para agentes
+    summary: Guía oficial de Supabase sobre base de datos, Auth, políticas RLS, Edge Functions, Storage, Realtime, integración SSR, migraciones CLI y diagnóstico de logs.
+  ru:
+    title: Официальный навык Supabase для ИИ-агентов
+    summary: Официальное руководство Supabase по базе данных, Auth, RLS, Edge Functions, Storage, Realtime, SSR-интеграциям, миграциям CLI и разбору логов.
+  fr:
+    title: Skill officielle Supabase pour agents IA
+    summary: Guide officiel Supabase couvrant base de données, Auth, RLS, Edge Functions, Storage, Realtime, intégrations SSR, migrations CLI et analyse des journaux.
+  ja:
+    title: Supabase 公式エージェント Skill
+    summary: Database、Auth、RLS、Edge Functions、Storage、Realtime、SSR 連携、CLI マイグレーション、ログ調査を網羅する Supabase 公式ガイドです。
+  de:
+    title: Offizieller Supabase Agent Skill
+    summary: Offizieller Supabase-Leitfaden für Datenbank, Auth, RLS, Edge Functions, Storage, Realtime, SSR-Integration, CLI-Migrationen und Live-Log-Analyse.

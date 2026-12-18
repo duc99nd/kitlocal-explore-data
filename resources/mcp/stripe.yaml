@@ -26,8 +26,20 @@ editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: Stripe MCP Server
-    summary: "MCP server của Stripe: các tool để làm việc với tài nguyên Stripe như khách hàng, sản phẩm và thanh toán."
+    title: Máy chủ MCP Stripe chính thức
+    summary: "Máy chủ MCP của Stripe cung cấp công cụ để trợ lý AI tra cứu và thao tác với khách hàng, sản phẩm, giá và giao dịch thanh toán Stripe."
   es:
-    title: Stripe MCP Server
-    summary: Servidor MCP oficial de Stripe con herramientas para operar recursos de Stripe como clientes, productos, suscripciones y pagos.
+    title: Servidor MCP oficial de Stripe
+    summary: Servidor MCP de Stripe con herramientas para consultar y gestionar clientes, productos, precios y pagos en Stripe.
+  ru:
+    title: Официальный Stripe MCP-сервер
+    summary: MCP-сервер Stripe с инструментами для работы с клиентами, продуктами, тарифами и платежами через API Stripe.
+  fr:
+    title: Serveur MCP officiel Stripe
+    summary: Serveur MCP de Stripe fournissant des outils pour manipuler clients, produits, tarifs et paiements Stripe depuis un assistant IA.
+  ja:
+    title: Stripe 公式 MCP サーバー
+    summary: 顧客・商品・決済など Stripe リソースを AI アシスタントから扱うための公式 MCP サーバーです。
+  de:
+    title: Offizieller Stripe MCP-Server
+    summary: Stripes MCP-Server mit Tools zum Arbeiten mit Kunden, Produkten und Zahlungen in Stripe.

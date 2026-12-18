@@ -26,11 +26,23 @@ clientConfigs:
     note: "Stores the local graph file on disk; configure MEMORY_FILE_PATH if you want a custom location."
 i18n:
   vi:
-    title: "Memory MCP Server"
-    summary: "MCP server tham chiếu chính thức lưu trí nhớ bền vững giữa các phiên làm việc bằng đồ thị tri thức cục bộ gồm thực thể và quan hệ."
+    title: "Máy chủ MCP Memory (đồ thị tri thức cục bộ dài hạn)"
+    summary: "Máy chủ MCP chuẩn lưu trữ bộ nhớ xuyên phiên làm việc dựa trên đồ thị thực thể, quan hệ và ghi chú ngay trên máy cục bộ."
   es:
-    title: Memory MCP Server
-    summary: Servidor MCP de referencia oficial que brinda memoria persistente entre sesiones respaldada por un grafo local de entidades, relaciones y observaciones.
+    title: Servidor MCP Memory (memoria persistente en grafo local)
+    summary: Servidor MCP de referencia que guarda memoria entre sesiones usando un grafo local de entidades, relaciones y observaciones.
+  ru:
+    title: Memory MCP-сервер (долговременная память на графе знаний)
+    summary: Эталонный MCP-сервер с постоянной памятью между сессиями на базе локального графа сущностей, связей и наблюдений.
+  fr:
+    title: Serveur MCP Memory (mémoire locale par graphe de connaissances)
+    summary: Serveur MCP de référence offrant une mémoire persistante entre sessions grâce à un graphe local d’entités, de relations et d’observations.
+  ja:
+    title: Memory MCP サーバー（ローカル知識グラフ記憶）
+    summary: エンティティ・関係・メモをローカルの知識グラフに保存し、セッションをまたいだ記憶を提供する公式リファレンス MCP サーバーです。
+  de:
+    title: Memory MCP-Server (persistenter lokaler Wissensgraph)
+    summary: Offizieller MCP-Referenzserver für sitzungsübergreifendes Gedächtnis auf Basis eines lokalen Wissensgraphen aus Entitäten, Beziehungen und Notizen.
 toolsEvidenceUrl: https://github.com/modelcontextprotocol/servers/tree/main/src/memory#tools
 tools:
   - name: create_entities

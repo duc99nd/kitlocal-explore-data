@@ -26,11 +26,23 @@ clientConfigs:
     note: "Requires uv/Python. Point --repository at the local git workspace."
 i18n:
   vi:
-    title: "Git MCP Server"
-    summary: "MCP server tham chiếu chính thức cho phép đọc trạng thái, lịch sử commit, diff và nhánh của kho Git cục bộ."
+    title: "Máy chủ MCP Git (đọc và kiểm tra kho mã cục bộ)"
+    summary: "Máy chủ MCP chuẩn cung cấp thao tác kiểm tra kho Git cục bộ như trạng thái working tree, diff, lịch sử commit và nhánh."
   es:
-    title: Git MCP Server
-    summary: Servidor MCP de referencia oficial que expone inspección local de repositorios Git y operaciones de control de versiones como status, diffs, logs y ramas.
+    title: Servidor MCP Git (inspección de repositorios locales)
+    summary: Servidor MCP de referencia que expone operaciones locales de Git como estado, diffs, historial de commits y ramas.
+  ru:
+    title: Git MCP-сервер (работа с локальным Git-репозиторием)
+    summary: "Эталонный MCP-сервер для локальных операций Git: статус рабочей копии, diff, журнал коммитов и управление ветками."
+  fr:
+    title: Serveur MCP Git (inspection de dépôt Git local)
+    summary: Serveur MCP de référence exposant les commandes Git locales courantes comme status, diff, journal des commits et gestion des branches.
+  ja:
+    title: Git MCP サーバー（ローカルリポジトリ操作）
+    summary: ローカル Git リポジトリの status・diff・ログ・ブランチ操作などを AI から扱える公式リファレンス MCP サーバーです。
+  de:
+    title: Git MCP-Server für lokale Repository-Prüfung
+    summary: Offizieller MCP-Referenzserver für lokale Git-Befehle wie Status, Diffs, Commit-Logs und Branch-Übersichten.
 toolsEvidenceUrl: https://github.com/modelcontextprotocol/servers/tree/main/src/git#tools
 tools:
   - name: git_status

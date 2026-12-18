@@ -3,14 +3,14 @@ slug: claude-code
 type: tool
 title: Claude Code
 summary: Anthropic's agentic coding tool that works in your terminal and codebase.
-tags: [coding-agent, terminal, cli]
-topics: [agent-building]
+tags: [ coding-agent, terminal, cli ]
+topics: [ agent-building ]
 publisher: { name: Anthropic, url: "https://github.com/anthropics" }
 websiteUrl: "https://code.claude.com/docs"
 docsUrl: "https://code.claude.com/docs"
-jobs: [Agentic coding in a terminal session]
-platforms: [CLI, macOS, Linux, Windows, VS Code, JetBrains]
-languages: [Multi-language]
+jobs: [ Agentic coding in a terminal session ]
+platforms: [ CLI, macOS, Linux, Windows, VS Code, JetBrains ]
+languages: [ Multi-language ]
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-12-04
 cost:
@@ -18,8 +18,23 @@ cost:
   evidenceUrl: "https://claude.com/pricing"
   checkedAt: "2026-12-04"
   note: "Included with paid Claude Pro, Max, Team, and Enterprise subscriptions (not on the Free tier) or billed pay-per-token via a Claude Console API key."
-related: [mcp-github, skill-skill-creator, tpl-claude-md-starter]
+related: [ mcp-github, skill-skill-creator, tpl-claude-md-starter ]
 i18n:
   vi:
-    title: "Claude Code"
-    summary: "Công cụ lập trình dạng agent của Anthropic, làm việc trong terminal và codebase của bạn."
+    title: "Claude Code: công cụ lập trình agent chạy trên terminal"
+    summary: "Công cụ lập trình dạng agent của Anthropic hoạt động trực tiếp trong terminal và kho mã nguồn cục bộ của bạn."
+  es:
+    title: "Claude Code: asistente de programación en terminal"
+    summary: Herramienta de programación agéntica de Anthropic que trabaja directamente en tu terminal y sobre tu repositorio local.
+  ru:
+    title: "Claude Code: консольный ИИ-агент для разработки"
+    summary: Агентный инструмент разработки от Anthropic, работающий напрямую в терминале и вашей локальной кодовой базе.
+  fr:
+    title: "Claude Code : agent de développement en terminal"
+    summary: Outil de développement agentique d’Anthropic qui s’exécute directement dans votre terminal et sur votre dépôt de code.
+  ja:
+    title: Claude Code：ターミナル型コーディングエージェント
+    summary: 手元のターミナルとコードベース上で直接動作する Anthropic のエージェント型開発ツールです。
+  de:
+    title: "Claude Code: KI-Coding-Agent im Terminal"
+    summary: Anthropics agentisches Entwicklerwerkzeug, das direkt im Terminal und in deiner lokalen Codebasis arbeitet.

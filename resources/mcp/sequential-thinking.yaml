@@ -26,8 +26,20 @@ clientConfigs:
     note: "Requires Node.js. Runs completely locally over stdio."
 i18n:
   vi:
-    title: "Sequential Thinking MCP Server"
-    summary: "MCP server tham chiếu chính thức giúp agent phân tách bài toán phức tạp thành từng bước có thể rẽ nhánh và hiệu chỉnh."
+    title: "Máy chủ MCP Sequential Thinking (phân rã bài toán từng bước)"
+    summary: "Máy chủ MCP chuẩn hỗ trợ agent tách bài toán phức tạp thành từng bước suy luận, rẽ nhánh phương án và điều chỉnh lại khi cần."
   es:
-    title: Sequential Thinking MCP Server
-    summary: Servidor MCP de referencia oficial para descomposición estructurada paso a paso, permitiendo a los agentes ramificar, revisar y rastrear su razonamiento.
+    title: Servidor MCP Sequential Thinking (razonamiento paso a paso)
+    summary: Servidor MCP de referencia para descomponer problemas paso a paso, permitiendo al agente ramificar, revisar y seguir sus hipótesis.
+  ru:
+    title: Sequential Thinking MCP-сервер (пошаговый разбор задач)
+    summary: Эталонный MCP-сервер для структурированной пошаговой декомпозиции задач с возможностью ветвления и пересмотра шагов рассуждения.
+  fr:
+    title: Serveur MCP Sequential Thinking (raisonnement étape par étape)
+    summary: Serveur MCP de référence pour décomposer un problème étape par étape, avec possibilité de bifurquer et de réviser les raisonnements.
+  ja:
+    title: Sequential Thinking MCP サーバー（段階的思考）
+    summary: 複雑な課題をステップ単位に分解し、分岐や見直しをしながら推論過程を追跡できる公式リファレンス MCP サーバーです。
+  de:
+    title: Sequential Thinking MCP-Server (schrittweise Analyse)
+    summary: Offizieller MCP-Referenzserver zur strukturierten Schritt-für-Schritt-Zerlegung von Problemen inklusive Verzweigung und Revision.

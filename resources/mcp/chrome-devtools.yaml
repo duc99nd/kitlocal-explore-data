@@ -36,11 +36,23 @@ clientConfigs:
     note: Package name taken from the MCP Registry entry; requires Node.js and Chrome.
 i18n:
   vi:
-    title: Chrome DevTools MCP
-    summary: "Cho trợ lý AI điều khiển và kiểm tra trình duyệt Chrome đang chạy qua DevTools: performance trace, network, console và ảnh chụp màn hình."
+    title: "Chrome DevTools MCP: kiểm tra và gỡ lỗi trình duyệt Chrome"
+    summary: "Cho phép trợ lý AI điều khiển và phân tích Chrome trực tiếp qua DevTools: trace hiệu năng, mạng, console và ảnh chụp màn hình."
   es:
-    title: Chrome DevTools MCP
-    summary: "Permite que un asistente de IA controle e inspeccione un navegador Chrome real mediante DevTools: trazas de rendimiento, red, consola y capturas."
+    title: "Chrome DevTools MCP: inspección y rendimiento en Chrome"
+    summary: "Permite a un asistente IA controlar e inspeccionar Chrome mediante DevTools: trazas de rendimiento, red, consola y capturas."
+  ru:
+    title: "Chrome DevTools MCP: отладка и профилирование Chrome"
+    summary: "Позволяет ИИ-ассистенту управлять живым браузером Chrome через DevTools: снимать трейсы производительности, сетевые запросы, консоль и скриншоты."
+  fr:
+    title: "Chrome DevTools MCP : inspection et traces Chrome"
+    summary: "Permet à un assistant IA de piloter et d’inspecter Chrome via DevTools : traces de performance, requêtes réseau, console et captures d’écran."
+  ja:
+    title: Chrome DevTools MCP サーバー（ブラウザ検証）
+    summary: DevTools 経由で実行中の Chrome を操作・検査し、パフォーマンストレース・ネットワーク・コンソール・スクリーンショットを取得できる MCP サーバーです。
+  de:
+    title: Chrome DevTools MCP-Server für Live-Debugging
+    summary: "Ermöglicht KI-Assistenten die Steuerung und Analyse von Chrome über DevTools: Performance-Traces, Netzwerk, Konsole und Screenshots."
 toolsEvidenceUrl: https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/tool-reference.md
 tools:
   - name: list_pages

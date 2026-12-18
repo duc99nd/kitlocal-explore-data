@@ -27,11 +27,23 @@ editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: Supabase MCP Server
-    summary: "MCP server của Supabase: cho trợ lý AI làm việc với nền tảng Supabase thông qua các tool."
+    title: Máy chủ MCP Supabase chính thức
+    summary: "Máy chủ MCP của Supabase cho phép trợ lý AI tra cứu bảng, chạy migration, xem log và thao tác trực tiếp với nền tảng Supabase."
   es:
-    title: Supabase MCP Server
-    summary: Servidor MCP oficial de Supabase que permite al asistente de IA trabajar directamente con la plataforma Supabase mediante herramientas.
+    title: Servidor MCP oficial de Supabase
+    summary: Servidor MCP de Supabase que conecta a tu asistente IA con bases de datos, migraciones y servicios de la plataforma Supabase.
+  ru:
+    title: Официальный Supabase MCP-сервер
+    summary: MCP-сервер Supabase, позволяющий ИИ-ассистенту работать с проектами, таблицами, миграциями и логами платформы Supabase.
+  fr:
+    title: Serveur MCP officiel Supabase
+    summary: Serveur MCP de Supabase permettant à un assistant IA d’interagir directement avec les bases de données et services Supabase.
+  ja:
+    title: Supabase 公式 MCP サーバー
+    summary: AI アシスタントから Supabase プラットフォームのデータベースや各種リソースを操作できる公式 MCP サーバーです。
+  de:
+    title: Offizieller Supabase MCP-Server
+    summary: Supabases MCP-Server für den direkten Zugriff eines KI-Assistenten auf Datenbanken, Migrationen und Projekte in Supabase.
 toolsEvidenceUrl: https://supabase.com/docs/guides/getting-started/mcp#available-tools
 tools:
   - name: list_tables

@@ -3,8 +3,8 @@ slug: mcp-builder
 type: skill
 title: MCP Builder
 summary: A guide for building high-quality MCP servers, in Python (FastMCP) or Node/TypeScript, so an LLM can use an external API through well-designed tools.
-tags: [mcp, server, authoring]
-topics: [agent-building]
+tags: [ mcp, server, authoring ]
+topics: [ agent-building ]
 publisher: { name: Anthropic, url: "https://github.com/anthropics" }
 repoUrl: "https://github.com/anthropics/skills"
 path: skills/mcp-builder
@@ -25,8 +25,23 @@ compatibility:
   - agent: claude-code
     evidenceUrl: "https://code.claude.com/docs/en/skills"
     note: Documented skills folder format; check the skill's own notes for other environments.
-related: [mcp-github, lib-mcp-typescript-sdk, lib-mcp-java-sdk]
+related: [ mcp-github, lib-mcp-typescript-sdk, lib-mcp-java-sdk ]
 i18n:
   vi:
-    title: "MCP Builder"
-    summary: "Hướng dẫn xây MCP server chất lượng cao bằng Python (FastMCP) hoặc Node/TypeScript, để LLM dùng được API bên ngoài qua các tool được thiết kế tốt."
+    title: "Kỹ năng Xây dựng máy chủ MCP (MCP Builder)"
+    summary: "Hướng dẫn tạo máy chủ MCP chất lượng bằng Python (FastMCP) hoặc Node/TypeScript để mô hình ngôn ngữ gọi API bên ngoài qua các công cụ rõ ràng."
+  es:
+    title: Skill para construir servidores MCP (MCP Builder)
+    summary: Guía para desarrollar servidores MCP en Python (FastMCP) o Node/TypeScript que permitan a un LLM consultar APIs externas con herramientas bien diseñadas.
+  ru:
+    title: Навык создания MCP-серверов (MCP Builder)
+    summary: Руководство по разработке MCP-серверов на Python (FastMCP) или Node/TypeScript, чтобы LLM могла работать с внешними API через понятные инструменты.
+  fr:
+    title: Skill de création de serveurs MCP (MCP Builder)
+    summary: Guide pour bâtir des serveurs MCP en Python (FastMCP) ou Node/TypeScript afin qu’un LLM interagisse avec des API externes via des outils bien structurés.
+  ja:
+    title: MCP サーバー構築ガイド Skill (MCP Builder)
+    summary: Python (FastMCP) や Node/TypeScript で品質の高い MCP サーバーを設計・実装し、LLM から外部 API を安全に扱うためのガイドです。
+  de:
+    title: MCP-Server-Entwicklung Skill (MCP Builder)
+    summary: Leitfaden zum Entwickeln hochwertiger MCP-Server in Python (FastMCP) oder Node/TypeScript, damit LLMs externe APIs über klar definierte Tools nutzen.

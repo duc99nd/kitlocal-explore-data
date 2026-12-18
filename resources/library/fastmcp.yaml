@@ -3,17 +3,32 @@ slug: fastmcp
 type: library
 title: "FastMCP"
 summary: "A fast, Pythonic way to build MCP servers and clients."
-tags: [python, mcp, sdk]
-topics: [agent-building]
+tags: [ python, mcp, sdk ]
+topics: [ agent-building ]
 publisher: { name: "Prefect", url: "https://github.com/PrefectHQ" }
 docsUrl: "https://github.com/PrefectHQ/fastmcp"
-languages: [Python]
-jobs: [Build MCP servers and clients in Python]
-packages: [{ registry: pypi, name: fastmcp }]
+languages: [ Python ]
+jobs: [ Build MCP servers and clients in Python ]
+packages: [ { registry: pypi, name: fastmcp } ]
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: "FastMCP"
-    summary: "Cách nhanh, đậm chất Python để xây MCP server và client."
+    title: "FastMCP: thư viện Python xây máy chủ và client MCP"
+    summary: "Thư viện Python gọn nhẹ giúp định nghĩa tool, resource và dựng máy chủ hoặc client MCP nhanh bằng decorator quen thuộc."
+  es:
+    title: "FastMCP: librería Python para servidores y clientes MCP"
+    summary: Forma directa y idiomática en Python de crear servidores y clientes MCP con decoradores claros.
+  ru:
+    title: "FastMCP: Python-фреймворк для серверов и клиентов MCP"
+    summary: Лаконичная библиотека в стиле Python для быстрой разработки MCP-серверов и клиентов.
+  fr:
+    title: "FastMCP : bibliothèque Python pour serveurs et clients MCP"
+    summary: Approche simple et idiomatique en Python pour écrire des serveurs et des clients MCP.
+  ja:
+    title: FastMCP：Python で手軽に作る MCP サーバー・クライアント
+    summary: Python らしい簡潔な記述で MCP サーバーとクライアントを素早く実装できるライブラリです。
+  de:
+    title: "FastMCP: Python-Bibliothek für MCP-Server und Clients"
+    summary: Schneller, idiomatischer Weg in Python, um MCP-Server und MCP-Clients aufzubauen.

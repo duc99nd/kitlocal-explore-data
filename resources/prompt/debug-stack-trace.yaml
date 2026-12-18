@@ -3,8 +3,8 @@ slug: debug-stack-trace
 type: prompt
 title: Diagnose a stack trace
 summary: Turns a stack trace plus a short description of what you were doing into ranked hypotheses, the first checks to run for each, and what extra evidence would settle it.
-tags: [debugging, stack-trace, troubleshooting]
-topics: [debugging]
+tags: [ debugging, stack-trace, troubleshooting ]
+topics: [ debugging ]
 author: KitLocal
 originalContent: true
 publishedAt: 2026-11-15
@@ -20,7 +20,7 @@ variables:
   - { name: stackTrace, label: Stack trace, kind: textarea, required: true }
   - { name: situation, label: What were you doing / what changed, kind: textarea, required: true }
   - { name: language, label: Language or runtime, kind: text, required: false, placeholder: "e.g. Java 21 / Spring Boot, Node 22" }
-  - { name: reproducible, label: Reproducible, kind: select, required: true, options: [Always, Sometimes, Once, Unknown], defaultValue: Unknown }
+  - { name: reproducible, label: Reproducible, kind: select, required: true, options: [ Always, Sometimes, Once, Unknown ], defaultValue: Unknown }
 template: |
   Help me diagnose this error. Runtime: {{language}}. Reproducible: {{reproducible}}.
 
@@ -61,5 +61,20 @@ examples:
       4. **Suggested fix (unverified until H1/H2 confirmed):** Add a schema check (`zod` or explicit guard) for the nullable nested field and skip or log cleanly when inapplicable.
 i18n:
   vi:
-    title: "Chẩn đoán stack trace"
-    summary: "Biến stack trace và mô tả ngắn về việc bạn đang làm thành các giả thuyết xếp hạng, phép kiểm tra nhanh nhất cho từng giả thuyết và bằng chứng cần bổ sung."
+    title: "Chẩn đoán lỗi từ stack trace theo giả thuyết ưu tiên"
+    summary: "Chuyển stack trace và mô tả ngắn ngữ cảnh lỗi thành danh sách giả thuyết xếp hạng, bước kiểm tra đầu tiên cho từng giả thuyết và bằng chứng cần thu thập thêm."
+  es:
+    title: Diagnosticar un stack trace con hipótesis ordenadas
+    summary: Convierte un stack trace y una breve descripción de lo que hacías en hipótesis priorizadas, primeras comprobaciones para cada una y qué datos faltan para confirmar la causa.
+  ru:
+    title: Диагностика stack trace с ранжированием гипотез
+    summary: Превращает stack trace и краткое описание ситуации в список вероятных причин, первые проверки для каждой гипотезы и перечень нужных дополнительных данных.
+  fr:
+    title: Diagnostiquer une stack trace avec hypothèses classées
+    summary: Transforme une stack trace et un court contexte en hypothèses hiérarchisées, premières vérifications à lancer et preuves complémentaires pour trancher.
+  ja:
+    title: スタックトレースから原因仮説を優先順位付けするプロンプト
+    summary: スタックトレースと発生状況の短いメモから、有力な原因仮説・最初に試すべき確認手順・切り分けに必要な追加情報を整理します。
+  de:
+    title: Stack Trace mit priorisierten Hypothesen diagnostizieren
+    summary: Verwandelt einen Stack Trace plus kurzen Kontext in geordnete Ursachenhypothesen, erste Prüfungen je Hypothese und fehlende Belege zur Eingrenzung.

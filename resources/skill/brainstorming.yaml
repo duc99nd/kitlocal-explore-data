@@ -3,8 +3,8 @@ slug: brainstorming
 type: skill
 title: Design Brainstorming
 summary: "Pre-implementation discovery workflow that helps clarify requirements, explore trade-offs, and converge on a clean design before writing code."
-tags: [design, brainstorming, requirements, architecture, workflow]
-topics: [agent-building, documentation]
+tags: [ design, brainstorming, requirements, architecture, workflow ]
+topics: [ agent-building, documentation ]
 publisher: { name: "Obra Superpowers", url: "https://github.com/obra" }
 repoUrl: "https://github.com/obra/superpowers"
 path: skills/brainstorming
@@ -27,8 +27,23 @@ compatibility:
   - agent: codex
     evidenceUrl: "https://github.com/obra/superpowers"
     note: Part of `obra/superpowers`.
-related: [skill-writing-plans, skill-frontend-design]
+related: [ skill-writing-plans, skill-frontend-design ]
 i18n:
   vi:
-    title: "Design Brainstorming"
-    summary: "Quy trình khám phá yêu cầu và so sánh phương án thiết kế trước khi lập trình, giúp chốt kiến trúc rõ ràng và tránh làm lại."
+    title: "Kỹ năng Phân tích và thiết kế trước khi code (Brainstorming)"
+    summary: "Quy trình làm rõ yêu cầu, cân nhắc các phương án đánh đổi và chốt kiến trúc gọn gàng trước khi bắt đầu viết mã."
+  es:
+    title: Skill de lluvia de ideas y diseño técnico (Brainstorming)
+    summary: Flujo de análisis previo a la implementación para aclarar requisitos, evaluar alternativas y acordar un diseño limpio antes de escribir código.
+  ru:
+    title: Навык проработки дизайна до написания кода (Brainstorming)
+    summary: "Структурированный этап проектирования до реализации: помогает уточнить требования, сравнить компромиссы и согласовать чистую архитектуру."
+  fr:
+    title: Skill de conception et cadrage avant code (Brainstorming)
+    summary: Méthode d’analyse préalable pour clarifier le besoin, comparer les compromis techniques et valider une architecture propre avant de coder.
+  ja:
+    title: 実装前の設計ブレインストーミング Skill
+    summary: コードを書く前に要件を整理し、トレードオフを比較しながらシンプルな設計へ収束させる事前検討ワークフローです。
+  de:
+    title: Design-Brainstorming Skill vor der Implementierung
+    summary: Vorbereitender Design-Workflow zum Klären von Anforderungen, Abwägen von Trade-offs und Festlegen einer klaren Architektur vor dem Programmieren.

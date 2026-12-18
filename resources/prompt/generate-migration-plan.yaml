@@ -3,8 +3,8 @@ slug: generate-migration-plan
 type: prompt
 title: Plan a safe migration
 summary: Turns a description of a risky change (schema, dependency or API) into ordered steps with a check and a rollback for each.
-tags: [migration, planning, rollback]
-topics: [devops, code-review]
+tags: [ migration, planning, rollback ]
+topics: [ devops, code-review ]
 author: KitLocal
 originalContent: true
 publishedAt: 2026-11-15
@@ -16,7 +16,7 @@ inputs:
   - What changes, current and target state, and how much downtime you can accept.
 variables:
   - { name: change, label: Describe the change, kind: textarea, required: true }
-  - { name: downtime, label: Acceptable downtime, kind: select, required: true, options: [None, Minutes, A maintenance window], defaultValue: None }
+  - { name: downtime, label: Acceptable downtime, kind: select, required: true, options: [ None, Minutes, A maintenance window ], defaultValue: None }
   - { name: environment, label: Environment and scale, kind: text, required: false, placeholder: "e.g. PostgreSQL 16, 40M rows, 3 services read it" }
 template: |
   Plan a migration for the change below. Acceptable downtime: {{downtime}}.
@@ -58,5 +58,20 @@ examples:
       4. **Switch reads, then contract (destructive — separate deploy window):** Switch services to read `first_name`/`last_name`, soak for one release cycle, then drop `full_name`.
 i18n:
   vi:
-    title: "Lập kế hoạch migration an toàn"
-    summary: "Biến mô tả một thay đổi rủi ro (schema, dependency hoặc API) thành các bước có thứ tự, mỗi bước có cách kiểm tra và rollback."
+    title: "Lập kế hoạch migration an toàn kèm bước rollback"
+    summary: "Chuyển mô tả một thay đổi rủi ro (schema, thư viện hoặc API) thành danh sách bước tuần tự, mỗi bước có điều kiện kiểm tra và phương án rollback."
+  es:
+    title: Planificar una migración segura paso a paso
+    summary: Convierte la descripción de un cambio delicado (esquema, dependencia o API) en pasos ordenados con verificación y rollback para cada etapa.
+  ru:
+    title: Составить план безопасной миграции с откатом
+    summary: Превращает описание сложного изменения (схемы БД, зависимостей или API) в последовательный план шагов с проверкой и откатом на каждом этапе.
+  fr:
+    title: Planifier une migration sécurisée avec rollback
+    summary: Transforme la description d’un changement sensible (schéma, dépendance ou API) en étapes ordonnées assorties chacune d’un contrôle et d’un plan de retour arrière.
+  ja:
+    title: 安全なマイグレーション計画を作成するプロンプト
+    summary: スキーマ・依存関係・API の変更内容から、各段階の確認方法とロールバック手順を備えた実行順序付きプランを生成します。
+  de:
+    title: Sicheren Migrationsplan mit Rollback erstellen
+    summary: Erstellt aus der Beschreibung einer riskanten Änderung (Schema, Abhängigkeit oder API) eine geordnete Schrittfolge mit Prüfung und Rollback je Schritt.

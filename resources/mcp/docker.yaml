@@ -26,8 +26,20 @@ clientConfigs:
     note: "Requires Docker Desktop or the Docker MCP CLI plugin; see github.com/docker/mcp-gateway for client wiring."
 i18n:
   vi:
-    title: "Docker MCP Gateway"
-    summary: "Cổng kết nối và danh mục MCP chính thức của Docker giúp chạy các MCP server trong container cô lập với quản lý secret tập trung."
+    title: "Docker MCP Gateway: chạy máy chủ MCP trong container cô lập"
+    summary: "Cổng quản lý MCP chính thức của Docker giúp chạy máy chủ MCP trong container với secret tách biệt, chính sách mạng và định tuyến client tập trung."
   es:
-    title: Docker MCP Gateway
-    summary: Gateway y catálogo MCP oficial de Docker para ejecutar servidores MCP en contenedores con secretos aislados, políticas de red y enrutamiento unificado.
+    title: "Docker MCP Gateway: servidores MCP en contenedores"
+    summary: Pasarela y catálogo oficial de Docker para ejecutar servidores MCP en contenedores con secretos aislados, reglas de red y enrutamiento unificado.
+  ru:
+    title: "Docker MCP Gateway: запуск MCP-серверов в контейнерах"
+    summary: Официальный шлюз и каталог Docker для запуска контейнеризированных MCP-серверов с изолированными секретами, сетевыми политиками и общей маршрутизацией.
+  fr:
+    title: "Docker MCP Gateway : exécuter des serveurs MCP en conteneurs"
+    summary: Passerelle officielle de Docker pour lancer des serveurs MCP conteneurisés avec secrets isolés, règles réseau et routage client unifié.
+  ja:
+    title: Docker MCP Gateway（コンテナ型 MCP 基盤）
+    summary: シークレット隔離やネットワーク制御付きでコンテナ化された MCP サーバーをまとめて運用できる Docker 公式ゲートウェイです。
+  de:
+    title: Docker MCP Gateway für containerisierte MCP-Server
+    summary: Offizielles Docker-Gateway zum Betreiben von MCP-Servern in Containern mit isolierten Secrets, Netzwerkregeln und zentralem Client-Routing.

@@ -39,11 +39,23 @@ clientConfigs:
     note: "Only paths passed as arguments are accessible to the server."
 i18n:
   vi:
-    title: "Filesystem MCP Server"
-    summary: "MCP server tham chiếu chính thức cho phép trợ lý AI đọc, ghi, tìm kiếm và liệt kê tệp trong các thư mục bạn cấp quyền rõ ràng."
+    title: "Máy chủ MCP Filesystem (truy cập thư mục cục bộ có giới hạn)"
+    summary: "Máy chủ MCP chuẩn cho phép trợ lý AI đọc, ghi, tìm kiếm và liệt kê tệp trong đúng những thư mục bạn cho phép rõ ràng."
   es:
-    title: Filesystem MCP Server
-    summary: Servidor MCP de referencia oficial que concede al asistente acceso acotado de lectura, escritura, búsqueda y listado de directorios en carpetas autorizadas.
+    title: Servidor MCP Filesystem (acceso local acotado)
+    summary: Servidor MCP de referencia que otorga a un asistente IA acceso controlado de lectura, escritura y búsqueda únicamente en las carpetas permitidas.
+  ru:
+    title: Filesystem MCP-сервер (ограниченный доступ к файлам)
+    summary: Эталонный MCP-сервер, предоставляющий ИИ-ассистенту чтение, запись, поиск и просмотр каталогов строго в разрешённых папках.
+  fr:
+    title: Serveur MCP Filesystem (accès local restreint)
+    summary: Serveur MCP de référence donnant à un assistant IA un accès lecture, écriture et recherche limité aux dossiers explicitement autorisés.
+  ja:
+    title: Filesystem MCP サーバー（許可ディレクトリ限定）
+    summary: 明示的に許可したフォルダ内のみで読み取り・書き込み・検索・一覧取得を AI へ提供する公式リファレンス MCP サーバーです。
+  de:
+    title: Filesystem MCP-Server (begrenzter Ordnerzugriff)
+    summary: Offizieller MCP-Referenzserver für kontrollierten Lese-, Schreib- und Suchzugriff ausschließlich auf ausdrücklich freigegebene Ordner.
 toolsEvidenceUrl: https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem#tools
 tools:
   - name: read_text_file

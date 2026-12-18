@@ -3,8 +3,8 @@ slug: frontend-design
 type: skill
 title: Frontend Design
 summary: Guidance for making intentional visual design choices (direction, typography, polish) when building new UI or reshaping an existing one, so results do not look like templated defaults.
-tags: [design, ui, frontend]
-topics: [web-frontend]
+tags: [ design, ui, frontend ]
+topics: [ web-frontend ]
 publisher: { name: Anthropic, url: "https://github.com/anthropics" }
 repoUrl: "https://github.com/anthropics/skills"
 path: skills/frontend-design
@@ -28,5 +28,44 @@ compatibility:
 related: []
 i18n:
   vi:
-    title: "Frontend Design"
-    summary: "Hướng dẫn đưa ra các lựa chọn thiết kế giao diện có chủ đích (định hướng, typography, độ hoàn thiện) khi xây UI mới hoặc chỉnh lại UI hiện có, để kết quả không giống mẫu mặc định."
+    title: "Kỹ năng Thiết kế giao diện Frontend (Frontend Design)"
+    summary: "Hướng dẫn đưa ra các lựa chọn thiết kế giao diện có chủ đích về bố cục, typography và độ hoàn thiện khi xây UI mới hoặc làm lại giao diện cũ."
+    body: |-
+      ### Khi nào nên dùng kỹ năng này
+      - Khi dựng trang đích, dashboard hoặc giao diện sản phẩm mới và muốn tránh cảm giác mẫu mặc định.
+      - Đọc kỹ file `SKILL.md` và các tài liệu kèm theo trước khi sao chép vào thư mục `.claude/skills/frontend-design/`.
+  es:
+    title: Skill de Diseño Frontend para interfaces web
+    summary: Guía práctica para tomar decisiones claras de dirección visual, tipografía y acabado al crear una interfaz nueva o rediseñar una existente sin caer en plantillas genéricas.
+    body: |-
+      ### Cuándo conviene usarla
+      - Al construir pantallas nuevas o pulir una interfaz que todavía se ve como una plantilla estándar.
+      - Revisa `SKILL.md` y los archivos de referencia antes de copiar la carpeta completa a `.claude/skills/frontend-design/`.
+  ru:
+    title: "Навык Frontend Design: проектирование веб-интерфейсов"
+    summary: Руководство по осознанным визуальным решениям (композиция, типографика, детализация) при создании нового интерфейса или редизайне существующего UI.
+    body: |-
+      ### Когда применять этот навык
+      - При создании нового интерфейса или переработке экрана, который выглядит слишком шаблонно.
+      - Просмотрите `SKILL.md` и сопутствующие файлы перед копированием папки в `.claude/skills/frontend-design/`.
+  fr:
+    title: Skill Design Frontend pour interfaces web
+    summary: Guide pour faire des choix visuels clairs (direction artistique, typographie, finitions) lors de la création ou de la refonte d’une interface, loin des modèles génériques.
+    body: |-
+      ### Quand utiliser cette skill
+      - Pour bâtir une nouvelle interface ou reprendre un écran dont le rendu reste trop générique.
+      - Lisez `SKILL.md` et les ressources associées avant de copier le dossier dans `.claude/skills/frontend-design/`.
+  ja:
+    title: フロントエンドデザイン Skill (Frontend Design)
+    summary: 新しい UI の設計や既存画面の刷新において、視覚的な方向性・タイポグラフィ・細部の仕上げを意図的に決め、画一的な見た目を避けるためのガイドです。
+    body: |-
+      ### 活用場面
+      - 新規画面の立ち上げや、テンプレート感が強い UI を見直したいときに役立ちます。
+      - `.claude/skills/frontend-design/` へ配置する前に `SKILL.md` と同梱ファイルの内容を確認してください。
+  de:
+    title: Frontend-Design Skill für Web-Oberflächen
+    summary: Leitfaden für bewusste visuelle Entscheidungen bei Richtung, Typografie und Feinschliff neuer oder überarbeiteter Benutzeroberflächen statt generischer Standardvorlagen.
+    body: |-
+      ### Wann sich dieser Skill lohnt
+      - Beim Aufbau einer neuen Oberfläche oder beim Überarbeiten einer UI, die noch zu sehr nach Standardvorlage wirkt.
+      - Prüfe `SKILL.md` und begleitende Dateien, bevor du den Ordner nach `.claude/skills/frontend-design/` kopierst.

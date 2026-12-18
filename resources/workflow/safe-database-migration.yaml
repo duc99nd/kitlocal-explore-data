@@ -40,8 +40,8 @@ related:
   - prompt-generate-migration-plan
 i18n:
   vi:
-    title: Triển khai migration rủi ro an toàn
-    summary: Quy trình lên kế hoạch, diễn tập và triển khai migration schema hoặc dependency, mỗi bước có kiểm tra và rollback.
+    title: Triển khai migration cơ sở dữ liệu rủi ro an toàn
+    summary: Quy trình lên kế hoạch, diễn tập trên staging và triển khai migration schema hoặc dependency từng bước, có bước kiểm tra và rollback rõ ràng.
     body: |-
       ### Lỗi thường gặp & rào chắn
       - **Khóa bảng lớn khi tạo index hoặc backfill:** Dùng `CREATE INDEX CONCURRENTLY` và cập nhật dữ liệu theo lô trước khi đặt ràng buộc `NOT NULL`.
@@ -54,6 +54,41 @@ i18n:
       WHERE state <> 'idle'
       ORDER BY query_start ASC;
       ```
+  es:
+    title: Desplegar una migración de base de datos riesgosa con seguridad
+    summary: Flujo de trabajo para planificar, ensayar en staging y ejecutar migraciones de esquema o dependencias paso a paso con verificación y rollback en cada fase.
+    body: |-
+      ### Riesgos habituales y controles
+      - Evita bloquear tablas grandes: usa `CREATE INDEX CONCURRENTLY` y rellena datos por lotes antes de aplicar `NOT NULL`.
+      - Elimina columnas antiguas en un despliegue posterior, cuando ninguna instancia ejecute ya el código previo.
+  ru:
+    title: Безопасное выполнение рискованной миграции базы данных
+    summary: Пошаговый рабочий процесс планирования, репетиции на staging и выкатки миграций схемы БД или зависимостей с проверкой и откатом на каждом этапе.
+    body: |-
+      ### Типичные риски и меры защиты
+      - Для крупных таблиц создавайте индексы через `CREATE INDEX CONCURRENTLY` и заполняйте данные батчами до установки `NOT NULL`.
+      - Удаляйте устаревшие столбцы только в следующем релизе, когда старая версия приложения полностью остановлена.
+  fr:
+    title: Déployer une migration de base de données risquée en toute sécurité
+    summary: Procédure étape par étape pour planifier, tester en préproduction et déployer une migration de schéma ou de dépendance avec contrôle et retour arrière à chaque phase.
+    body: |-
+      ### Pièges fréquents et garde-fous
+      - Sur les tables volumineuses, utilisez `CREATE INDEX CONCURRENTLY` et remplissez les données par lots avant d’ajouter `NOT NULL`.
+      - Supprimez les anciennes colonnes uniquement lors du déploiement suivant, une fois l’ancien code arrêté.
+  ja:
+    title: 高リスクなデータベースマイグレーションを安全に進める手順
+    summary: スキーマ変更や依存関係の移行を計画・ステージング検証・段階リリースまで整理し、各ステップに確認項目とロールバック手順を組み込むワークフローです。
+    body: |-
+      ### よくある失敗と対策
+      - 大規模テーブルでは `CREATE INDEX CONCURRENTLY` を使い、`NOT NULL` 制約を付ける前にバッチ単位でバックフィルします。
+      - 旧カラムの削除は旧バージョンのプロセスが完全に停止した次のリリースで行います。
+  de:
+    title: Riskante Datenbank-Migration sicher ausrollen
+    summary: Workflow zum Planen, Proben auf Staging und schrittweisen Ausrollen von Schema- oder Abhängigkeitsmigrationen mit Prüfung und Rollback pro Schritt.
+    body: |-
+      ### Häufige Risiken und Schutzmaßnahmen
+      - Bei großen Tabellen `CREATE INDEX CONCURRENTLY` nutzen und Daten vor einem `NOT NULL`-Constraint in Batches nachpflegen.
+      - Alte Spalten erst im nächsten Release entfernen, wenn keine Instanz mehr den alten Code ausführt.
 useCases:
   - Rolling out PostgreSQL/MySQL schema migrations on live production tables without downtime.
   - Using expand-and-contract steps so old and new app versions run safely during deploy.

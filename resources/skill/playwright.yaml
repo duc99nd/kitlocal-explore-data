@@ -3,8 +3,8 @@ slug: playwright
 type: skill
 title: Playwright Terminal Browser Automation
 summary: "Terminal-driven browser automation workflow for navigating pages, filling forms, capturing DOM snapshots or screenshots, and debugging live UI flows."
-tags: [playwright, browser, testing, automation, e2e]
-topics: [testing, debugging]
+tags: [ playwright, browser, testing, automation, e2e ]
+topics: [ testing, debugging ]
 publisher: { name: "OpenAI", url: "https://github.com/openai" }
 repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/playwright
@@ -24,8 +24,23 @@ compatibility:
   - agent: codex
     evidenceUrl: "https://github.com/openai/skills"
     note: Curated skill published in `openai/skills`.
-related: [skill-webapp-testing, mcp-playwright]
+related: [ skill-webapp-testing, mcp-playwright ]
 i18n:
   vi:
-    title: "Playwright Terminal Browser Automation"
-    summary: "Quy trình tự động hóa trình duyệt thật từ terminal để mở trang, điền biểu mẫu, chụp màn hình và gỡ lỗi luồng giao diện."
+    title: "Kỹ năng Tự động hóa trình duyệt Playwright qua Terminal"
+    summary: "Quy trình điều khiển trình duyệt từ dòng lệnh để mở trang, điền biểu mẫu, chụp DOM hoặc ảnh màn hình và gỡ lỗi luồng giao diện thực tế."
+  es:
+    title: Skill de automatización de navegador con Playwright CLI
+    summary: Flujo desde terminal para navegar páginas, completar formularios, capturar instantáneas del DOM o capturas de pantalla y depurar interfaces reales.
+  ru:
+    title: Навык автоматизации браузера Playwright из терминала
+    summary: Консольный рабочий процесс для открытия страниц, заполнения форм, снятия DOM-снимков или скриншотов и отладки живых UI-сценариев.
+  fr:
+    title: Skill d’automatisation navigateur Playwright en terminal
+    summary: Procédure en ligne de commande pour naviguer, remplir des formulaires, capturer le DOM ou des écrans et déboguer des parcours UI en conditions réelles.
+  ja:
+    title: Playwright ターミナルブラウザ自動化 Skill
+    summary: ページ遷移、フォーム入力、DOM スナップショットやスクリーンショット取得、実画面の UI デバッグを端末から進める自動化ワークフローです。
+  de:
+    title: Playwright Browser-Automatisierung im Terminal Skill
+    summary: Terminalgestützter Workflow zum Navigieren auf Seiten, Ausfüllen von Formularen, Erfassen von DOM-Snapshots oder Screenshots und Debuggen echter UI-Abläufe.

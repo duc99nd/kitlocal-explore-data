@@ -3,14 +3,14 @@ slug: aider
 type: tool
 title: Aider
 summary: "AI pair programming in your terminal: chat with an LLM to edit code in a local git repository."
-tags: [pair-programming, terminal, git, open-source]
-topics: [agent-building]
+tags: [ pair-programming, terminal, git, open-source ]
+topics: [ agent-building ]
 publisher: { name: Aider, url: "https://github.com/Aider-AI" }
 websiteUrl: "https://aider.chat"
 docsUrl: "https://aider.chat"
-jobs: [AI pair programming with git-aware edits]
-platforms: [CLI, macOS, Linux, Windows]
-languages: [Multi-language]
+jobs: [ AI pair programming with git-aware edits ]
+platforms: [ CLI, macOS, Linux, Windows ]
+languages: [ Multi-language ]
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-12-04
 cost:
@@ -21,5 +21,20 @@ cost:
 related: []
 i18n:
   vi:
-    title: "Aider"
-    summary: "Lập trình cặp với AI ngay trong terminal: trò chuyện với LLM để chỉnh sửa code trong một git repository cục bộ."
+    title: "Aider: lập trình đôi cùng AI ngay trên terminal và Git"
+    summary: "Công cụ lập trình đôi bằng AI trên dòng lệnh, cho phép trao đổi với LLM để chỉnh sửa và commit mã nguồn trong kho git cục bộ."
+  es:
+    title: "Aider: programación en pareja con IA en terminal y Git"
+    summary: Asistente de línea de comandos para conversar con un LLM y aplicar cambios de código directamente en un repositorio git local.
+  ru:
+    title: "Aider: парное программирование с ИИ в терминале"
+    summary: "Консольный инструмент для парного программирования с LLM: помогает редактировать код и фиксировать изменения в локальном git-репозитории."
+  fr:
+    title: "Aider : pair programming IA dans le terminal avec Git"
+    summary: Outil en ligne de commande pour discuter avec un LLM et modifier du code directement dans un dépôt git local.
+  ja:
+    title: Aider：ターミナルで使う AI ペアプログラミングツール
+    summary: ローカルの Git リポジトリ上で LLM と対話しながらコードを編集・コミットできる端末向けツールです。
+  de:
+    title: "Aider: KI-Pair-Programming im Terminal mit Git"
+    summary: Terminal-Tool für KI-Pair-Programming, mit dem du per Chat Code direkt in einem lokalen Git-Repository bearbeitest.

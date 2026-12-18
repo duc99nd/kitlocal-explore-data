@@ -15,8 +15,20 @@ editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: "Cloudflare MCP Servers"
-    summary: "Các MCP server của Cloudflare: cho trợ lý AI quản lý và kiểm tra các dịch vụ Cloudflare thông qua tool."
+    title: "Bộ máy chủ MCP Cloudflare chính thức"
+    summary: "Các máy chủ MCP của Cloudflare cho phép trợ lý AI quản lý và kiểm tra Workers, DNS, R2, D1 và cấu hình dịch vụ Cloudflare."
   es:
-    title: Cloudflare MCP Servers
-    summary: Servidores MCP oficiales de Cloudflare que permiten a un asistente de IA gestionar e inspeccionar servicios de Cloudflare mediante herramientas estructuradas.
+    title: Servidores MCP oficiales de Cloudflare
+    summary: Servidores MCP de Cloudflare para que un asistente IA consulte y administre servicios de Cloudflare mediante herramientas dedicadas.
+  ru:
+    title: Официальные MCP-серверы Cloudflare
+    summary: Набор MCP-серверов Cloudflare, позволяющий ИИ-ассистенту проверять и управлять сервисами Cloudflare через инструменты MCP.
+  fr:
+    title: Serveurs MCP officiels Cloudflare
+    summary: Serveurs MCP de Cloudflare permettant à un assistant IA d’inspecter et de gérer les services Cloudflare via des outils dédiés.
+  ja:
+    title: Cloudflare 公式 MCP サーバー群
+    summary: AI アシスタントから Cloudflare の各種サービスを参照・管理できる Cloudflare 公式 MCP サーバー集です。
+  de:
+    title: Offizielle Cloudflare MCP-Server
+    summary: Cloudflares MCP-Server, mit denen ein KI-Assistent Cloudflare-Dienste prüfen und verwalten kann.

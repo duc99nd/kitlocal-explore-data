@@ -15,8 +15,20 @@ editorialUpdatedAt: 2026-11-15
 related: []
 i18n:
   vi:
-    title: "Terraform MCP Server"
-    summary: "MCP server của HashiCorp cho Terraform: cho trợ lý truy cập thông tin provider và module từ Terraform Registry."
+    title: "Máy chủ MCP Terraform của HashiCorp"
+    summary: "Máy chủ MCP của HashiCorp cho phép trợ lý AI tra cứu provider, tài nguyên và module trực tiếp từ Terraform Registry."
   es:
-    title: Terraform MCP Server
-    summary: Servidor MCP oficial de HashiCorp para Terraform que da al asistente acceso a documentación de providers y módulos del Terraform Registry.
+    title: Servidor MCP de Terraform (HashiCorp)
+    summary: Servidor MCP de HashiCorp que da acceso a un asistente IA a proveedores, recursos y módulos del Terraform Registry.
+  ru:
+    title: Terraform MCP-сервер от HashiCorp
+    summary: MCP-сервер HashiCorp для Terraform, предоставляющий ассистенту данные о провайдерах и модулях из Terraform Registry.
+  fr:
+    title: Serveur MCP Terraform de HashiCorp
+    summary: Serveur MCP de HashiCorp donnant à un assistant IA l’accès aux providers et modules officiels du Terraform Registry.
+  ja:
+    title: HashiCorp Terraform MCP サーバー
+    summary: Terraform Registry のプロバイダーやモジュール情報を AI アシスタントから参照できる HashiCorp 公式 MCP サーバーです。
+  de:
+    title: HashiCorp Terraform MCP-Server
+    summary: HashiCorps MCP-Server für Terraform mit direktem Zugriff auf Provider- und Modulinformationen aus der Terraform Registry.

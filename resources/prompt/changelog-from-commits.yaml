@@ -3,8 +3,8 @@ slug: changelog-from-commits
 type: prompt
 title: Draft release notes from a git commit log
 summary: Converts raw git commits or PR titles into structured Keep-a-Changelog release notes grouped by Breaking Changes, Features, Fixes, and Upgrade Notes.
-tags: [changelog, release-notes, git, documentation, semver]
-topics: [documentation, devops]
+tags: [ changelog, release-notes, git, documentation, semver ]
+topics: [ documentation, devops ]
 author: KitLocal
 originalContent: true
 publishedAt: 2026-11-20
@@ -17,7 +17,7 @@ inputs:
   - Output of `git log --oneline <prev>..HEAD` or a list of merged PR titles and summaries.
 variables:
   - { name: version, label: Target release version, kind: text, required: true, placeholder: "e.g. v2.4.0" }
-  - { name: audience, label: Target audience, kind: select, required: true, options: [Library / API developers, End users & product teams, Internal engineering team], defaultValue: "Library / API developers" }
+  - { name: audience, label: Target audience, kind: select, required: true, options: [ Library / API developers, End users & product teams, Internal engineering team ], defaultValue: "Library / API developers" }
   - { name: commits, label: Commit log or PR list, kind: textarea, required: true, placeholder: "Paste git log --oneline or merged PR list" }
 template: |
   Write release notes for **{{version}}** aimed at **{{audience}}** based strictly on the commits below.
@@ -38,9 +38,52 @@ examples:
     values:
       version: "v1.8.0"
       audience: "Library / API developers"
-      commits: "a1b2c3d feat(cli): add --json output flag to validate command\nd4e5f6a fix(parser): handle UTF-8 BOM in config files\n9876543 chore(ci): bump actions/checkout to v4"
+      commits: "a1b2c3d feat(cli): add --json output flag to validate command
+
+        d4e5f6a fix(parser): handle UTF-8 BOM in config files
+
+        9876543 chore(ci): bump actions/checkout to v4"
     note: Highlights the --json flag and UTF-8 BOM fix while filtering out the CI bump.
 i18n:
   vi:
     title: "Soạn ghi chú phát hành (changelog) từ nhật ký git commit"
-    summary: "Chuyển danh sách git commit hoặc PR đã merge thành ghi chú phát hành chuẩn Keep-a-Changelog, phân nhóm Breaking Changes, Added và Fixed."
+    summary: "Chuyển danh sách git commit hoặc tiêu đề PR thành ghi chú phát hành chuẩn Keep-a-Changelog, phân nhóm Breaking Changes, Features, Fixes và Upgrade Notes."
+    body: |-
+      ### Mẹo lọc commit sạch
+      - Xuất danh sách gọn bằng `git log --no-merges --oneline v1.0.0..HEAD` trước khi dán vào mẫu.
+      - Ghi rõ đối tượng đọc (lập trình viên API hay người dùng cuối) để tránh lẫn thay đổi nội bộ vào bản phát hành công khai.
+  es:
+    title: Redactar notas de versión (changelog) desde git log
+    summary: Convierte commits de git o títulos de PR en notas de versión con formato Keep a Changelog, agrupadas en Breaking Changes, Features, Fixes y notas de actualización.
+    body: |-
+      ### Cómo preparar el historial
+      - Genera una lista limpia con `git log --no-merges --oneline v1.0.0..HEAD` antes de pegarla.
+      - Indica si la audiencia son usuarios finales o desarrolladores de API para omitir tareas internas de CI.
+  ru:
+    title: Составить changelog и релиз-ноты из истории git commit
+    summary: Преобразует сырой список коммитов git или заголовков PR в структурированный Keep a Changelog по разделам Breaking Changes, Added, Fixed и Upgrade Notes.
+    body: |-
+      ### Как подготовить список коммитов
+      - Соберите историю командой `git log --no-merges --oneline v1.0.0..HEAD`.
+      - Укажите целевую аудиторию релиза, чтобы внутренние правки CI и рефакторинг не попадали в публичное описание.
+  fr:
+    title: Rédiger des notes de version (changelog) depuis git log
+    summary: Transforme une liste de commits git ou de titres de PR en notes de version au format Keep a Changelog, classées par Breaking Changes, ajouts, correctifs et notes de mise à jour.
+    body: |-
+      ### Préparer un historique propre
+      - Extrayez les commits utiles avec `git log --no-merges --oneline v1.0.0..HEAD`.
+      - Précisez le public cible afin de filtrer les tâches internes de CI et garder uniquement les changements visibles.
+  ja:
+    title: Git コミット履歴からリリースノート (CHANGELOG) を作成
+    summary: Git のコミット一覧や PR タイトルを Keep a Changelog 形式に変換し、破壊的変更・新機能・不具合修正・アップグレード手順に整理します。
+    body: |-
+      ### コミット履歴の整え方
+      - 実行前に `git log --no-merges --oneline v1.0.0..HEAD` でマージコミットを除くと出力が簡潔になります。
+      - 対象読者（API 利用者か一般ユーザーか）を指定すると、CI 調整などの内部変更を適切に除外できます。
+  de:
+    title: Release Notes (Changelog) aus einem Git-Commit-Log erstellen
+    summary: Wandelt rohe Git-Commits oder PR-Titel in strukturierte Keep-a-Changelog-Notizen mit Breaking Changes, Features, Fixes und Upgrade-Hinweisen um.
+    body: |-
+      ### Commit-Liste sauber vorbereiten
+      - Mit `git log --no-merges --oneline v1.0.0..HEAD` lassen sich Merge-Commits vorab herausfiltern.
+      - Gib die Zielgruppe klar an, damit interne CI-Änderungen nicht in öffentlichen Release Notes landen.
