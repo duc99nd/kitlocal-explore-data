@@ -310,5 +310,23 @@
       "creative"
     ],
     "maxSkills": 12
+  },
+  {
+    "repo": "jongos/Longshot",
+    "prefix": "skills/",
+    "topics": [
+      "development",
+      "testing"
+    ],
+    "maxSkills": 1
+  },
+  {
+    "repo": "jongos/Dazzler",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
+      "creative"
+    ],
+    "maxSkills": 1
   }
 ]
