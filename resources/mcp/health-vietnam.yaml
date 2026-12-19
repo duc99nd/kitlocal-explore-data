@@ -1,0 +1,52 @@
+id: mcp-health-vietnam
+slug: health-vietnam
+type: mcp
+title: Health Vietnam Medical Knowledge & Calculators MCP
+summary: Zero-auth Remote Streamable HTTP MCP server providing 8-language evidence-based medical search, a 2-level medical knowledge graph, and 37 stateless clinical calculators.
+serverName: com.healthvietnam/mcp
+requiresAuth: no
+tags:
+  - health
+  - medical
+  - nutrition
+  - calculators
+  - remote-mcp
+topics:
+  - search-web
+  - agent-building
+useCases:
+  - Search evidence-based health articles across 8 live languages with canonical HTML citations.
+  - Run 37 stateless clinical and nutrition calculators (WHO-APAC BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure) over zero-auth Streamable HTTP.
+publisher:
+  name: Health Vietnam
+  url: https://github.com/healthvietnam
+sourceUrl: https://github.com/healthvietnam/healthvietnam.com
+docsUrl: https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp
+license:
+  spdxId: CC-BY-4.0
+  name: Creative Commons Attribution 4.0 International
+  url: https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE
+  source: editorial
+publishedAt: 2026-12-15
+editorialUpdatedAt: 2026-12-15
+related: []
+clientConfigs:
+  - client: MCP Client (Remote HTTP)
+    evidenceUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "health-vietnam": {
+            "url": "https://healthvietnam.com/mcp"
+          }
+        }
+      }
+    note: Hosted zero-auth Streamable HTTP endpoint (read-only, informational reference only).
+i18n:
+  vi:
+    title: Health Vietnam Medical Knowledge & Calculators MCP
+    summary: Remote MCP server Streamable HTTP không cần xác thực cung cấp tìm kiếm y khoa 8 ngôn ngữ, đồ thị tri thức 2 cấp và 37 công cụ tính chỉ số lâm sàng phi trạng thái.
+  es:
+    title: Health Vietnam Medical Knowledge & Calculators MCP
+    summary: Servidor MCP remoto Streamable HTTP sin autenticación para búsqueda médica en 8 idiomas, grafo de conocimiento clínico y 37 calculadoras clínicas sin estado.
