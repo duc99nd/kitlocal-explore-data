@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "Amp"
     summary: "Công cụ lập trình dạng agent cho CLI và trình soạn thảo, hỗ trợ môi trường chạy cô lập, chia sẻ luồng làm việc nhóm và dùng khóa API riêng hoặc gói lưu trữ."
+pricing:
+  model: freemium
+  evidenceUrl: "https://ampcode.com/pricing"
+  checkedAt: "2026-11-20"
+  note: "Free Hobby tier supports self-hosted runners and external model keys; paid tiers add managed cloud workspace minutes and enterprise controls."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

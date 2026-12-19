@@ -51,3 +51,11 @@ i18n:
   vi:
     title: "Chẩn đoán và ổn định bài kiểm thử chập chờn (flaky test)"
     summary: "Phân tích mã test và log lỗi CI để xác định race condition, trạng thái dùng chung, lệch thời gian/múi giờ và viết lại theo hướng tất định."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

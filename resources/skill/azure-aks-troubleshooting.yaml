@@ -10,7 +10,7 @@ repoUrl: "https://github.com/microsoft/skills"
 path: .github/plugins/aks-skills/skills/aks-troubleshooting
 ref: main
 docsUrl: "https://github.com/microsoft/skills/tree/main/.github/plugins/aks-skills/skills/aks-troubleshooting"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/microsoft/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/microsoft/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Gỡ lỗi Azure AKS Kubernetes (Microsoft)"
     summary: "Quy trình gỡ lỗi chỉ đọc theo bằng chứng từ Microsoft cho Azure Kubernetes Service (AKS): pod crash, OOMKilled, Pending và sự cố mạng."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "Grok Build"
     summary: "Môi trường lập trình agent của SpaceXSI / xAI (trước là Cursor của Anysphere) với ứng dụng Agents Window, TUI, cloud agent và hỗ trợ MCP."
+pricing:
+  model: freemium
+  evidenceUrl: "https://grok.com/pricing"
+  checkedAt: "2026-12-03"
+  note: "Free tier with limited agent requests; paid X Subscription tiers (Plus, Premium, Super, Ultra) and API key billing expand usage pools, cloud agents, and third-party model access."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

@@ -76,3 +76,11 @@ i18n:
     title: Thiết kế cấu trúc liên kết nội bộ giữa trang hub và trang chi tiết
     summary: Lập ma trận liên kết nội bộ có ngữ cảnh giữa trang tổng hợp, danh mục
       và trang chi tiết bằng anchor text tự nhiên.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

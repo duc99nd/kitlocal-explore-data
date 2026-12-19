@@ -13,7 +13,7 @@ useCases:
 publisher: { name: CoplayDev, url: "https://github.com/CoplayDev" }
 sourceUrl: "https://github.com/CoplayDev/unity-mcp"
 docsUrl: "https://coplaydev.github.io/unity-mcp/reference/tools/"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/CoplayDev/unity-mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/CoplayDev/unity-mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 related: [ mcp-godot, mcp-blender ]
@@ -25,3 +25,8 @@ i18n:
   es:
     title: Unity MCP Server (CoplayDev)
     summary: Puente MCP con licencia MIT que conecta Claude Code, Codex y Cursor al Unity Editor para inspeccionar escenas, editar scripts C#, gestionar assets y ejecutar pruebas.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

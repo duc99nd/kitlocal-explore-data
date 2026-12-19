@@ -82,3 +82,11 @@ i18n:
     title: "Prompt video dùng trực tiếp: Cảnh quay orbit sản phẩm trên bàn"
     summary: Prompt dùng trực tiếp cho model video (Veo, Kling, Runway) quy định rõ
       góc ống kính, quỹ đạo máy, ánh sáng và chất liệu.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

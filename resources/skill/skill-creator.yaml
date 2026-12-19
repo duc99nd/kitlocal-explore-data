@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/skill-creator
 ref: main
 docsUrl: "https://code.claude.com/docs/en/skills"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/skill-creator/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/skill-creator/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 conditions:
@@ -30,3 +30,7 @@ i18n:
   vi:
     title: "Skill Creator"
     summary: "Hướng dẫn agent tạo, chỉnh sửa và đánh giá Agent Skill, gồm đo hiệu quả skill và tinh chỉnh mô tả để skill được kích hoạt ổn định."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

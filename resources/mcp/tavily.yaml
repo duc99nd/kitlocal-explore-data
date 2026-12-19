@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/tavily-ai/tavily-mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -57,3 +58,9 @@ i18n:
   es:
     title: Tavily MCP Server
     summary: Servidor MCP oficial de Tavily para búsqueda web en tiempo real, extracción de contenido desde URLs, mapeo de sitios y rastreo web adaptado a agentes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

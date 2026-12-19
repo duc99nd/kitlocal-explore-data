@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/modelcontextprotocol/servers/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -55,3 +56,9 @@ i18n:
   es:
     title: PostgreSQL MCP Server
     summary: Servidor MCP de solo lectura para PostgreSQL que permite inspeccionar esquemas, relaciones entre tablas y ejecutar consultas SQL seguras localmente.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

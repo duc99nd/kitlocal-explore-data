@@ -44,3 +44,11 @@ i18n:
   vi:
     title: "Soạn runbook xử lý sự cố trực ca (on-call) cho cảnh báo"
     summary: "Chuyển điều kiện cảnh báo và mô tả dịch vụ thành tài liệu runbook ngắn gọn với bước kiểm tra 5 phút đầu, cây quyết định và quy trình rollback an toàn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -35,3 +35,10 @@ i18n:
   es:
     title: Datadog MCP Server
     summary: Integración MCP oficial de Datadog para investigar trazas APM, logs, monitores, SLOs y métricas de infraestructura dentro de flujos de desarrollo con IA.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

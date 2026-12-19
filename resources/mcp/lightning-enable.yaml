@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Lightning Enable L402 MCP
     summary: Servidor MCP que permite a agentes de IA pagar paywalls L402 y realizar pagos en Lightning Network con controles configurables de presupuesto.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

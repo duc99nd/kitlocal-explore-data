@@ -75,3 +75,11 @@ i18n:
   de:
     title: Sicheren Migrationsplan mit Rollback erstellen
     summary: Erstellt aus der Beschreibung einer riskanten Änderung (Schema, Abhängigkeit oder API) eine geordnete Schrittfolge mit Prüfung und Rollback je Schritt.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

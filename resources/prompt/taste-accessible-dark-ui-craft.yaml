@@ -74,3 +74,11 @@ i18n:
     title: Quy tắc tinh chỉnh UI dark-mode chuẩn trợ năng và chống xê dịch bố cục
     summary: Tránh nút chọn chìm màu trong nền tối, giật layout khi hover đậm chữ,
       giật thanh cuộn khi mở modal và trang trí thừa.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

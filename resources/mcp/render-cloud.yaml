@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: Render Cloud MCP Server
     summary: Servidor MCP oficial de Render para desplegar servicios web, revisar logs y métricas en vivo, consultar bases Render Postgres y administrar variables de entorno.
+pricing:
+  model: unknown
+runtime: unknown

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,8 @@ i18n:
   es:
     title: OKF Git-Native Agent Memory MCP
     summary: Servidor MCP de memoria persistente nativa en Git que guarda el conocimiento del agente junto al repositorio para mantenerlo versionado, revisable y compartible.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

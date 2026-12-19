@@ -10,7 +10,7 @@ repoUrl: "https://github.com/cloudflare/skills"
 path: skills/cloudflare
 ref: main
 docsUrl: "https://github.com/cloudflare/skills/tree/main/skills/cloudflare"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Kiến trúc & Sản phẩm Cloudflare"
     summary: "Lựa chọn đúng sản phẩm Cloudflare cho ứng dụng, API, lưu trữ, bảo mật và AI agent, đồng thời chẩn đoán lỗi proxy 52x, 1xxx và 403."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

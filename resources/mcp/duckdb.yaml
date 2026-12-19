@@ -29,6 +29,7 @@ license:
   name: MIT License
   url: https://github.com/teaguesterling/duckdb_mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -48,3 +49,8 @@ i18n:
   es:
     title: DuckDB MCP Server
     summary: Servidor MCP y ecosistema de extensiones para consultar archivos locales DuckDB, datasets CSV/Parquet y buckets S3 mediante SQL desde asistentes de IA.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

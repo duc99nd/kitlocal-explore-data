@@ -39,3 +39,10 @@ i18n:
   es:
     title: Notion MCP Server
     summary: Servidor MCP oficial alojado por Notion para buscar páginas del espacio de trabajo, leer bases de datos y redactar documentación estructurada.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.notion.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

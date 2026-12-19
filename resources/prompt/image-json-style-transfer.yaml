@@ -102,3 +102,11 @@ i18n:
   vi:
     title: Đặc tả JSON chuyển phong cách ảnh
     summary: Mô tả đặc điểm thị giác có thể dùng lại bằng JSON, đồng thời giữ nhận dạng của chủ thể mới.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

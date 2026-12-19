@@ -80,3 +80,11 @@ i18n:
     title: Lập đề cương bài viết SEO & GEO giàu dữ kiện từ truy vấn mục tiêu
     summary: Tạo đề cương nội dung có câu trả lời trực diện ở đầu mục, bảng so sánh
       rõ ràng và ví dụ thực tế dễ được AI trích dẫn.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

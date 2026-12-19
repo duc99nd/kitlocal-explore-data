@@ -10,7 +10,7 @@ repoUrl: "https://github.com/huggingface/skills"
 path: skills/huggingface-gradio
 ref: main
 docsUrl: "https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Hugging Face Gradio Apps"
     summary: "Mẫu xây dựng giao diện web tương tác bằng Python và Gradio cho bản demo ML, bố cục khối, sự kiện và ứng dụng chat."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

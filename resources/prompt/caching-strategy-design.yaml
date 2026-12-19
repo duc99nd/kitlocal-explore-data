@@ -45,3 +45,11 @@ i18n:
   vi:
     title: "Thiết kế chiến lược cache và xóa cache (invalidation)"
     summary: "Đánh giá đặc thù đọc/ghi và độ trễ chấp nhận để đề xuất tầng cache CDN, ứng dụng, Redis kèm khóa cache, xóa cache và chống stampede."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

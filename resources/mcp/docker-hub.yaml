@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Docker Hub MCP Server
     summary: Servidor MCP oficial de Docker Hub para buscar repositorios de contenedores, inspeccionar etiquetas, consultar Hardened Images y gestionar namespaces.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://archestra.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

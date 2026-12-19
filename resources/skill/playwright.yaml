@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/playwright
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/playwright"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/playwright/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/playwright/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -44,3 +44,7 @@ i18n:
   de:
     title: Playwright Browser-Automatisierung im Terminal Skill
     summary: Terminalgestützter Workflow zum Navigieren auf Seiten, Ausfüllen von Formularen, Erfassen von DOM-Snapshots oder Screenshots und Debuggen echter UI-Abläufe.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

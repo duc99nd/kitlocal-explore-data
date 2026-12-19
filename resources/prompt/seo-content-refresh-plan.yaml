@@ -87,3 +87,11 @@ i18n:
     title: Đánh giá các trang sụt giảm traffic và lập kế hoạch cập nhật nội dung
     summary: Xác định nguyên nhân bài viết giảm hiển thị và đề xuất chỉnh sửa cụ thể
       phần mở bài, bảng dữ liệu và thông tin lỗi thời.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

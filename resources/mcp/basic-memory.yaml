@@ -26,6 +26,7 @@ license:
   spdxId: AGPL-3.0
   name: GNU Affero General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Basic Memory Markdown Graph MCP
     summary: Servidor MCP de memoria local-first que guarda el conocimiento de conversaciones en archivos Markdown legibles y construye un grafo semántico consultable.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -8,7 +8,7 @@ topics: [documentation]
 author: { name: "philogicae" }
 publisher: { name: "prompts.chat", url: "https://github.com/f/prompts.chat" }
 sourceUrl: "https://github.com/f/prompts.chat"
-license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial }
+license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial , openSource: true }
 originalContent: false
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
@@ -37,3 +37,11 @@ i18n:
   vi:
     title: "Trình tạo sơ đồ Graphviz DOT"
     summary: "Tạo sơ đồ có ý nghĩa dưới dạng mã Graphviz DOT trên một dòng, với quan hệ giữa các nút hợp lý."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

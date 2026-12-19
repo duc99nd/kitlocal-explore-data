@@ -10,7 +10,7 @@ repoUrl: "https://github.com/cloudflare/skills"
 path: skills/agents-sdk
 ref: main
 docsUrl: "https://github.com/cloudflare/skills/tree/main/skills/agents-sdk"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Cloudflare Agents SDK"
     summary: "Xây dựng, gỡ lỗi và review AI agent có trạng thái trên Cloudflare Workers với gói agents chính thức, Durable Objects, lịch chạy và công cụ MCP."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

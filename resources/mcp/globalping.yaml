@@ -37,3 +37,10 @@ i18n:
   es:
     title: jsDelivr Globalping Network MCP
     summary: Servidor MCP remoto oficial de jsDelivr Globalping para ejecutar ping, traceroute, dig/DNS, MTR y pruebas HTTP desde sondas distribuidas por todo el mundo.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.globalping.dev/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

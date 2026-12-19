@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/firecrawl/firecrawl-mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -47,3 +48,10 @@ i18n:
   es:
     title: Firecrawl MCP Server
     summary: Servidor MCP oficial de Firecrawl para rastrear sitios de documentación, extraer páginas dinámicas en Markdown limpio y obtener JSON estructurado.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.firecrawl.dev/v2/mcp-oauth"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

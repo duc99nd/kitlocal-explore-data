@@ -38,3 +38,7 @@ i18n:
   de:
     title: "Aider: KI-Pair-Programming im Terminal mit Git"
     summary: Terminal-Tool für KI-Pair-Programming, mit dem du per Chat Code direkt in einem lokalen Git-Repository bearbeitest.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

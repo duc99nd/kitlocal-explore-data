@@ -64,3 +64,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Barrel imports pulling whole libraries:** Import leaf icons/utilities directly or verify tree-shaking in bundle analyzer output.
   - **Serial `await` chains:** Parallelize independent server queries with `Promise.all()` and push non-critical heavy panels behind `next/dynamic`.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

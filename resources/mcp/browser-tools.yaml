@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: BrowserTools Console & Lighthouse MCP
     summary: Servidor MCP muy popular entre desarrolladores que transmite logs de consola de Chrome, errores de red, capturas del DOM y auditorías Lighthouse directo a Cursor e IDEs.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -64,3 +64,11 @@ i18n:
   vi:
     title: "Viết mô tả pull request"
     summary: "Tạo mô tả pull request rõ ràng (cái gì, vì sao, cách kiểm chứng, rủi ro) từ ghi chú thay đổi của bạn, không bịa thêm chi tiết."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

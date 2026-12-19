@@ -87,3 +87,11 @@ i18n:
   vi:
     title: Audiogram Remotion tô sáng từng từ
     summary: Đồng bộ dạng sóng và phụ đề dễ đọc với mốc thời gian từng từ của đoạn podcast.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -64,3 +64,11 @@ i18n:
     title: Thiết kế đường cong độ khó, nhịp sinh quái và bộ tiêu chí playtest game
     summary: Xây dựng đường cong tăng tiến độ khó, cân bằng tài nguyên và chỉ số
       kiểm thử để phát hiện điểm nghẽn gameplay.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

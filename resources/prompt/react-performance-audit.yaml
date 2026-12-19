@@ -47,3 +47,11 @@ i18n:
   vi:
     title: "Kiểm tra hiệu năng render và hook trong React"
     summary: "Rà soát component và hook React để tìm re-render thừa, effect trùng lặp, state dẫn xuất gây render hai lần và import nặng trên client."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

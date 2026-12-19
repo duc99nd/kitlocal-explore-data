@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,6 @@ i18n:
   es:
     title: Aqua Trivy Vulnerability Scanner MCP
     summary: Plugin MCP oficial de Aqua Security Trivy para escanear sistemas de archivos, imágenes de contenedores, SBOM y manifiestos IaC en busca de CVE y fallos de configuración.
+pricing:
+  model: unknown
+runtime: unknown

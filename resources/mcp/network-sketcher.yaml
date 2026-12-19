@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Cisco Network Sketcher MCP
     summary: Herramienta open-source de Cisco para diseño de topologías de red con servidor MCP local para generar diagramas de arquitectura L1/L2/L3 y planes IP.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

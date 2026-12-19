@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/shadcn-ui/ui#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -33,3 +34,7 @@ i18n:
     title: Quy trình dựng thành phần shadcn/ui
     summary: Tra cứu thành phần và chi tiết tích hợp theo cấu hình dự án, sau đó
       ghép thành luồng tương tác mong muốn.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

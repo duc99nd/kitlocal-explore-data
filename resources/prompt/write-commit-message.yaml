@@ -51,3 +51,11 @@ i18n:
   vi:
     title: "Viết commit message"
     summary: "Soạn commit message nêu rõ lý do thay đổi từ tóm tắt diff, theo phong cách repository của bạn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

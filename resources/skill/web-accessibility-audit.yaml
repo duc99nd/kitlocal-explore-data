@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Kiểm tra khả năng tiếp cận web
     summary: Kiểm tra luồng web bằng bàn phím và trình đọc màn hình, sau đó lập danh
       sách lỗi có thể tái hiện.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

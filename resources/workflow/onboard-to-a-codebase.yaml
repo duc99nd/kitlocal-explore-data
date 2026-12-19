@@ -55,3 +55,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Editing before reading call sites:** Trace callers, tests, and config registries first so local fixes do not duplicate existing helpers.
   - **Ignoring test conventions:** Run one scoped test file early to verify your local environment before editing source code.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

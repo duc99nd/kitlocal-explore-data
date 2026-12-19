@@ -26,6 +26,7 @@ license:
   spdxId: AGPL-3.0
   name: GNU Affero General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: CRW Rust Web Crawler MCP
     summary: Alternativa rápida y ligera en Rust a Firecrawl y Tavily que ofrece rastreo web local, scraping y extracción limpia a Markdown mediante MCP.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

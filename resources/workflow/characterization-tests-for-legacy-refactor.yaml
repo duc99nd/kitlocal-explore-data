@@ -56,3 +56,7 @@ i18n:
       ### Lỗi thường gặp & rào chắn
       - **Vừa refactor vừa sửa bug:** Đừng thay đổi hành vi biên trong cùng PR dọn code; hãy khóa hành vi hiện tại trước, refactor xong rồi mới sửa lỗi ở PR riêng.
       - **Mock quá sâu vào hàm nội bộ:** Viết test đi qua giao diện công khai của module để việc tách hàm bên trong không làm gãy test giả tạo.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

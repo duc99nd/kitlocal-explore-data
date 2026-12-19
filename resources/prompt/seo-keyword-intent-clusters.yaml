@@ -104,3 +104,11 @@ i18n:
     title: Phân cụm từ khóa theo ý định tìm kiếm và phễu chuyển đổi
     summary: Nhóm danh sách từ khóa thô thành các cụm chủ đề không trùng lặp, gắn rõ
       từng loại trang đích để tránh tự cạnh tranh từ khóa.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

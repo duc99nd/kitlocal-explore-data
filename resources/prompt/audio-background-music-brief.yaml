@@ -73,3 +73,11 @@ i18n:
     title: Soạn brief nhạc nền liền vòng (loop) và tách lớp nhạc cụ cho app/game
     summary: Quy định BPM, điệu thức, lớp nhạc cụ (stem), điểm nối loop mượt và
       khoảng trống tần số cho giọng đọc/SFX.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

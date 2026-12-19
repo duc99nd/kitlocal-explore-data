@@ -25,6 +25,7 @@ docsUrl: https://github.com/czlonkowski/n8n-mcp
 license:
   spdxId: MIT
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -40,3 +41,8 @@ i18n:
   es:
     title: n8n Workflow Automation MCP
     summary: Servidor MCP líder para n8n que brinda a Claude, ChatGPT y Cursor conocimiento profundo de más de 500 nodos para crear, validar y gestionar flujos de automatización.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: OpenOSINT Security Intelligence MCP
     summary: Suite MCP open-source de OSINT con 21 herramientas de inteligencia en fuentes abiertas para reconocimiento de dominios, Certificate Transparency, WHOIS y amenazas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

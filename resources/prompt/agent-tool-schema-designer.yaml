@@ -64,3 +64,11 @@ i18n:
   vi:
     title: "Thiết kế JSON Schema chặt chẽ cho MCP & Function Calling Tool"
     summary: "Chuyển năng lực backend thành bộ tool JSON Schema chuẩn xác cho AI agent: giới hạn phân trang rõ ràng, annotation an toàn và mã lỗi tự phục hồi."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

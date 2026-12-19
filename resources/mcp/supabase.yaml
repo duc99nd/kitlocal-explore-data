@@ -4,7 +4,7 @@ type: mcp
 title: Supabase MCP Server
 summary: "Supabase's MCP server: lets an AI assistant work with the Supabase platform through tools."
 serverName: com.supabase/mcp
-requiresAuth: unknown
+requiresAuth: yes
 tags:
   - database
   - backend
@@ -22,6 +22,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/supabase/mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -88,3 +89,10 @@ tools:
   - name: search_docs
     access: read
     note: Search official Supabase documentation.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://mcp.supabase.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: registry

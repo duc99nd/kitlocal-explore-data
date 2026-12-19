@@ -63,3 +63,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Overlapping shared files:** Assign explicit file ownership per worktree; defer shared barrel files, lockfiles, and i18n catalogs to a single integration step.
   - **Unverified parallel merges:** Always run full type-check and unit tests after integrating worktree branches.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

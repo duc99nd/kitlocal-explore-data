@@ -18,3 +18,7 @@ i18n:
   vi:
     title: "MCP TypeScript SDK"
     summary: "SDK TypeScript do tổ chức Model Context Protocol duy trì: xây MCP server và client trên Node.js."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -56,3 +57,9 @@ i18n:
   es:
     title: Backblaze B2 Cloud Storage MCP
     summary: Servidor MCP oficial de Backblaze B2 con 40 herramientas enfocadas y seguras para inspeccionar buckets, objetos, reglas de ciclo de vida y almacenamiento compatible con S3.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

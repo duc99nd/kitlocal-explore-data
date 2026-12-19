@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: JetBrains IDE MCP Server
     summary: Servidor MCP oficial de JetBrains que conecta asistentes externos a acciones, inspecciones y terminales de IntelliJ IDEA, WebStorm, PyCharm, GoLand y Rider.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: Rootly Incident Management MCP
     summary: Servidor MCP oficial de Rootly para consultar incidentes activos, turnos de guardia, líneas de tiempo y redactar postmortems SRE en flujos con IA.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.rootly.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -25,6 +25,7 @@ docsUrl: https://github.com/LaurieWired/GhidraMCP
 license:
   spdxId: Apache-2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -54,3 +55,8 @@ i18n:
   es:
     title: GhidraMCP Reverse Engineering Server
     summary: Plugin y servidor MCP líder para Ghidra que permite a asistentes de IA descompilar funciones, renombrar símbolos, inspeccionar referencias cruzadas y analizar binarios.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: YepCode Serverless Code Sandbox MCP
     summary: Servidor MCP oficial de YepCode para ejecutar de forma aislada scripts de JavaScript y Python con paquetes npm/PyPI en sandboxes en la nube.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

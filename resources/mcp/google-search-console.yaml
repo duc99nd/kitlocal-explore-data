@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Google Search Console SEO MCP
     summary: Servidor MCP líder de Google Search Console que ofrece a flujos SEO acceso directo a consultas de búsqueda, impresiones, CTR, posiciones e inspección de URLs.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://www.advancedgsc.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

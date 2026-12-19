@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: Bitcoin & Lightning Network MCP
     summary: Servidor MCP open-source de Bitcoin y Lightning Network para generación de claves, validación de direcciones, decodificación de transacciones y consultas blockchain.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

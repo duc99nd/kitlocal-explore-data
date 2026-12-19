@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: Bitrise Mobile CI/CD MCP Server
     summary: Servidor MCP oficial de Bitrise para lanzar builds móviles, inspeccionar artefactos, revisar flujos de publicación y diagnosticar fallos de CI.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

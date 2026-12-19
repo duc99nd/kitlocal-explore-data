@@ -52,3 +52,11 @@ i18n:
   vi:
     title: "Gia cố bảo mật & tăng tốc file YAML GitHub Actions CI"
     summary: "Rà soát workflow GitHub Actions tìm lỗ hổng shell injection, quyền token quá rộng, action chưa pin SHA, thiếu timeout và tối ưu tốc độ build."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

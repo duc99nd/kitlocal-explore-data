@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -54,3 +55,9 @@ i18n:
   es:
     title: Google MCP Toolbox for Databases
     summary: Servidor MCP open-source oficial de Google para bases de datos con soporte para PostgreSQL, MySQL, BigQuery, AlloyDB, Cloud SQL, Spanner, Neo4j y SQLite.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

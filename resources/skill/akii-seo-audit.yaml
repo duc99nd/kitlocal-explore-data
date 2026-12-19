@@ -25,6 +25,7 @@ license:
   name: MIT License
   url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-02
 editorialUpdatedAt: 2026-12-18
 conditions:
@@ -47,3 +48,7 @@ i18n:
     title: Kiểm tra SEO Akii (plugin Claude Code)
     summary: Chấm điểm khả năng thu thập, lập chỉ mục, metadata, Core Web Vitals,
       dữ liệu có cấu trúc và mức sẵn sàng cho tìm kiếm AI theo chế độ đầy đủ, nhanh hoặc kỹ thuật.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

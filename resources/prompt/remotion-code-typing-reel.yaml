@@ -92,3 +92,11 @@ i18n:
   vi:
     title: Video gõ mã với Remotion
     summary: Hiện mã được tô cú pháp theo số khung hình, với con trỏ có thể tái lập và đủ thời gian đọc.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

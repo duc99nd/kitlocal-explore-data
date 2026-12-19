@@ -98,3 +98,11 @@ i18n:
     title: Chuyển changelog thành video dọc với Remotion
     summary: Chuyển ghi chú phát hành thành video 9:16 có thời lượng cho từng lợi ích, màn kết và props chỉnh
       sửa được.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

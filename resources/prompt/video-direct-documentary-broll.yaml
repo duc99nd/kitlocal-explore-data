@@ -72,3 +72,11 @@ i18n:
     title: "Prompt video dùng trực tiếp: Cảnh quay tư liệu thực tế tại bàn làm việc"
     summary: Prompt chạy thẳng vào model video để tạo cảnh quay B-roll tự nhiên, ánh
       sáng chân thực và chuyển động tiết chế.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -23,3 +23,13 @@ i18n:
   vi:
     title: "Cline"
     summary: "Coding agent tự chủ mã nguồn mở cho IDE, có thể sửa file, chạy lệnh và dùng MCP server khi bạn cho phép."
+pricing:
+  model: freemium
+  evidenceUrl: "https://cline.bot"
+  checkedAt: "2026-12-04"
+  note: "Apache-2.0 open-source IDE/CLI agent free with your own LLM API keys or local models; optional paid ClinePass subscription and Enterprise plans available."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

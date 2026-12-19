@@ -29,6 +29,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/elastic/mcp-server-elasticsearch/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -59,3 +60,9 @@ i18n:
   es:
     title: Elasticsearch MCP Server
     summary: Servidor MCP oficial de Elastic para inspeccionar clústeres Elasticsearch, mappings e índices, y ejecutar búsquedas con ES|QL o Query DSL.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

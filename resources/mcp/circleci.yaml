@@ -30,3 +30,10 @@ i18n:
   es:
     title: CircleCI MCP Server
     summary: Servidor MCP oficial alojado por CircleCI para investigar fallos en pipelines CI/CD, pruebas inestables, logs de compilación y validación de configuraciones desde el editor.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.circleci.com/v1/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -74,3 +74,11 @@ i18n:
     title: "Quy tắc chuẩn UX cho CLI: mã lỗi rõ ràng, không ghi đè dữ liệu khi hỏng"
     summary: Thiết kế CLI kiểm tra đầu vào sớm, ghi tệp nguyên tử qua thư mục tạm,
       báo lỗi kèm cách khắc phục và không ghi đè dữ liệu cũ.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

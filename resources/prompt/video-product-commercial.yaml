@@ -111,3 +111,11 @@ i18n:
   vi:
     title: Cảnh chủ đạo cho video quảng cáo sản phẩm
     summary: Lên vòng quay, cảnh cận chất liệu và cảnh chốt, giữ chi tiết sản phẩm nhất quán.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

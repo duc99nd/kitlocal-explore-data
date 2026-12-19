@@ -102,3 +102,11 @@ i18n:
   vi:
     title: Poster biên tập với chữ dễ đọc
     summary: Xác định nội dung chữ, lưới và độ tương phản cho poster hoặc bìa có câu chữ chính xác.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

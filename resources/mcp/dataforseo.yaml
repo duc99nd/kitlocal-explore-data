@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: DataForSEO Official MCP Server
     summary: Servidor MCP oficial de DataForSEO con acceso a SERPs en vivo de Google/Bing, volumen de búsqueda, CPC, perfiles de backlinks e inteligencia competitiva.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

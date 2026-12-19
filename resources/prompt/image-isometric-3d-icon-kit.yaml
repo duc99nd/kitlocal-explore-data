@@ -92,3 +92,11 @@ i18n:
   vi:
     title: Bộ icon 3D đẳng trắc nhất quán
     summary: Xác định cùng phép chiếu, vật liệu, bảng màu và ánh sáng cho một bộ icon.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

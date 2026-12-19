@@ -55,3 +55,11 @@ i18n:
   vi:
     title: "Review thiết kế REST API"
     summary: "Review endpoint hoặc đoạn OpenAPI về đặt tên, status code, dạng lỗi, phân trang, idempotency và tương thích, xếp theo mức tác động."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

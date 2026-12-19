@@ -30,3 +30,10 @@ i18n:
   es:
     title: Sanity MCP Server
     summary: Servidor MCP oficial de Sanity para consultar Sanity Content Lake con GROQ, inspeccionar esquemas, actualizar borradores y leer documentación de Sanity.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.sanity.io"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

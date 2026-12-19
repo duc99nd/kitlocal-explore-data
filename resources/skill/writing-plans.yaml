@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/writing-plans
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Writing Implementation Plans"
     summary: "Hướng dẫn agent chuyển đặc tả thành kế hoạch triển khai từng bước rõ ràng, có tiêu chí kiểm chứng trước khi sửa mã nguồn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

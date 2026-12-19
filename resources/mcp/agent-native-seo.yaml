@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Agent-Native SEO & Search Console MCP
     summary: Servidor MCP open-source de SEO para agentes que combina datos reales de Search Console, diagnósticos técnicos de rastreo y detección de brechas de contenido.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://seoskill.dev/mcp"
+fieldEvidence:
+  runtime: client-config

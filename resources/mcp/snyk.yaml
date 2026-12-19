@@ -47,3 +47,9 @@ i18n:
   es:
     title: Snyk MCP Server
     summary: Servidor MCP integrado en la CLI de Snyk para escanear dependencias, código fuente, contenedores y manifiestos IaC en busca de vulnerabilidades de seguridad.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

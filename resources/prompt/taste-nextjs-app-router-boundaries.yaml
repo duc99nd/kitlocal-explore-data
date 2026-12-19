@@ -76,3 +76,11 @@ i18n:
     title: Quy tắc kiến trúc ranh giới Server và Client trong Next.js App Router
     summary: Ngăn agent gắn 'use client' tràn lan, truyền dữ liệu nhạy cảm qua ranh
       giới RSC hoặc nhân bản state từ URL.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Mobile MCP (Automatización iOS y Android)
     summary: Servidor MCP multiplataforma para inspeccionar jerarquías de vistas, tocar elementos, escribir texto y automatizar apps nativas iOS y Android en simuladores o dispositivos reales.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: TradingView & Pine Script MCP
     summary: Servidor MCP multiactivo y de desarrollo Pine Script que ayuda a analizar configuraciones técnicas de TradingView y escribir indicadores limpios en Pine Script v6.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

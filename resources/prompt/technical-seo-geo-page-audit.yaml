@@ -58,4 +58,11 @@ i18n:
   vi:
     title: "Kiểm tra SEO kỹ thuật trang & AI Search Visibility (GEO)"
     summary: "Rà soát thẻ meta, canonical/hreflang, JSON-LD, cấu trúc tiêu đề và độ rõ dữ kiện để trang vừa lên top tìm kiếm vừa dễ được AI trích dẫn."
-
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

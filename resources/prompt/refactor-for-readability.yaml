@@ -67,3 +67,11 @@ i18n:
   vi:
     title: "Refactor cho dễ đọc, không đổi hành vi"
     summary: "Đề xuất các bước refactor nhỏ, giữ nguyên hành vi cho một hàm, kèm danh sách test phải còn đạt."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

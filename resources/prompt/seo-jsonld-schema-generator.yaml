@@ -89,3 +89,11 @@ i18n:
     title: Tạo JSON-LD có cấu trúc chuẩn xác cho trang sản phẩm và hướng dẫn
     summary: Sinh mã JSON-LD Schema.org khớp đúng với nội dung hiển thị trên trang,
       tuyệt đối không bịa đặt điểm đánh giá.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

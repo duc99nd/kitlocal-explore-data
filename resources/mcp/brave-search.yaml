@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/brave/brave-search-mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 related:
@@ -57,3 +58,9 @@ i18n:
   es:
     title: Brave Search MCP Server
     summary: Servidor MCP oficial de Brave que conecta asistentes de IA con búsquedas independientes en web, noticias, imágenes, video y resultados locales mediante Brave Search API.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

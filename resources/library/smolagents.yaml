@@ -8,7 +8,10 @@ topics: [agent-building]
 publisher: { name: Hugging Face, url: "https://github.com/huggingface" }
 sourceUrl: "https://github.com/huggingface/smolagents"
 docsUrl: "https://huggingface.co/docs/smolagents"
-license: Apache-2.0
+license:
+  spdxId: Apache-2.0
+  source: editorial
+  openSource: true
 languages: [Python]
 jobs: [Build code-first Python agents compatible with local, Hub and API models]
 packages: [{ registry: pypi, name: smolagents }]
@@ -19,3 +22,7 @@ i18n:
   vi:
     title: "smolagents"
     summary: "Thư viện agent Python nhỏ gọn từ Hugging Face, cho phép agent sinh hành động dưới dạng mã Python trong môi trường cô lập và gắn công cụ MCP."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

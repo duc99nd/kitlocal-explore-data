@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/mcp-builder
 ref: main
 docsUrl: "https://code.claude.com/docs/en/skills"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 conditions:
@@ -45,3 +45,7 @@ i18n:
   de:
     title: MCP-Server-Entwicklung Skill (MCP Builder)
     summary: Leitfaden zum Entwickeln hochwertiger MCP-Server in Python (FastMCP) oder Node/TypeScript, damit LLMs externe APIs über klar definierte Tools nutzen.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

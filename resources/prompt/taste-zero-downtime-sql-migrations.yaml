@@ -70,3 +70,11 @@ i18n:
       expand-contract
     summary: Tránh đổi tên cột trực tiếp, khóa bảng toàn phần hoặc tạo index chặn
       ghi khi deploy bản cập nhật đang chạy.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

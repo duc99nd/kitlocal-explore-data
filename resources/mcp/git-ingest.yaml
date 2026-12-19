@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: Git Ingest Repository Reader MCP
     summary: Servidor MCP que ingesta árboles de directorios y archivos fuente de cualquier repositorio público de GitHub para estudiar arquitecturas externas rápidamente.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

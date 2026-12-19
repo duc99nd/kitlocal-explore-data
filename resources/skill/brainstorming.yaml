@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/brainstorming
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -47,3 +47,7 @@ i18n:
   de:
     title: Design-Brainstorming Skill vor der Implementierung
     summary: Vorbereitender Design-Workflow zum Klären von Anforderungen, Abwägen von Trade-offs und Festlegen einer klaren Architektur vor dem Programmieren.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -34,3 +34,7 @@ i18n:
     title: Định hướng hình ảnh AI
     summary: Soạn yêu cầu tạo ảnh tách chủ thể, bố cục và ánh sáng để chỉnh từng lựa
       chọn sáng tạo riêng.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

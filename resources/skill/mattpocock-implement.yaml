@@ -10,7 +10,7 @@ repoUrl: "https://github.com/mattpocock/skills"
 path: skills/engineering/implement
 ref: main
 docsUrl: "https://github.com/mattpocock/skills/tree/main/skills/engineering/implement"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/mattpocock/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/mattpocock/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-07
 editorialUpdatedAt: 2026-12-07
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Matt Pocock Implement Skill"
     summary: "Agent skill của Matt Pocock (mattpocock/skills) giúp triển khai công việc có hệ thống từ bản đặc tả (spec) hoặc danh sách ticket."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

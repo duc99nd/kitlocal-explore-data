@@ -9,7 +9,7 @@ publisher: { name: OpenHands, url: "https://github.com/OpenHands" }
 sourceUrl: "https://github.com/OpenHands/OpenHands"
 websiteUrl: "https://www.openhands.dev"
 docsUrl: "https://docs.openhands.dev"
-license: { spdxId: MIT, name: "MIT License (core platform & SDK)", url: "https://github.com/OpenHands/OpenHands/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License (core platform & SDK)", url: "https://github.com/OpenHands/OpenHands/blob/main/LICENSE", source: editorial , openSource: true }
 jobs:
   - Sandboxed autonomous software engineering tasks, issue resolution, and headless agent pipelines
 platforms: [Web, CLI, Docker, Linux, macOS]
@@ -26,3 +26,7 @@ i18n:
   vi:
     title: "OpenHands"
     summary: "Nền tảng và SDK agent kỹ thuật phần mềm tự chủ mã nguồn mở (trước là OpenDevin), có thể sửa mã, chạy kiểm thử trong sandbox và tạo pull request."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

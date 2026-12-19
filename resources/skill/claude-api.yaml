@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/claude-api
 ref: main
 docsUrl: "https://github.com/anthropics/skills/tree/main/skills/claude-api"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/claude-api/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/claude-api/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Claude API & Anthropic SDK"
     summary: "Tài liệu chính thức từ Anthropic về mã model Claude, bảng giá, streaming, tool use, prompt caching, MCP, extended thinking và nâng cấp SDK."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

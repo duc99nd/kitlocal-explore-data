@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -58,3 +59,9 @@ i18n:
   es:
     title: X (Twitter) Search & Post MCP
     summary: Servidor MCP para las APIs de X (Twitter) orientado a buscar publicaciones recientes, monitorear menciones de marca y publicar hilos.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

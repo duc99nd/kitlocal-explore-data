@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "Grafana Labs", url: "https://github.com/grafana" }
 sourceUrl: "https://github.com/grafana/mcp-grafana"
 docsUrl: "https://grafana.com/docs/"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/grafana/mcp-grafana/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/grafana/mcp-grafana/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-datadog, mcp-sentry ]
@@ -42,3 +42,9 @@ i18n:
   es:
     title: Grafana MCP Server
     summary: Servidor MCP oficial de Grafana para consultar métricas de Prometheus, logs de Loki, paneles, alertas y líneas de tiempo de incidentes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

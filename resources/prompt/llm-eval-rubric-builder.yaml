@@ -71,3 +71,11 @@ i18n:
   vi:
     title: "Xây dựng bộ tiêu chí đánh giá LLM (Eval Rubric) & tập dữ liệu chuẩn"
     summary: "Chuyển mục tiêu chất lượng AI mơ hồ thành tiêu chí pass/fail rõ ràng, prompt LLM-as-a-judge và bộ test golden kèm ca biên."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

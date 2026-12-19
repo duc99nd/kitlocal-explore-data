@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: Xcode MCP Server
     summary: Servidor MCP para espacios de trabajo Xcode en macOS que permite compilar targets, ejecutar suites Swift/XCTest, inspeccionar esquemas y leer diagnósticos del compilador.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

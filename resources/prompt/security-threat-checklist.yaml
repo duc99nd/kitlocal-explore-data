@@ -46,3 +46,11 @@ i18n:
   vi:
     title: "Đánh giá mối đe dọa bảo mật cho thiết kế tính năng"
     summary: "Phân tích ranh giới tin cậy, tình huống lạm dụng và biện pháp phòng vệ cụ thể cho một thiết kế tính năng trước khi triển khai."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

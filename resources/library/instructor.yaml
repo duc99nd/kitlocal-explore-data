@@ -9,7 +9,10 @@ publisher: { name: 567-labs, url: "https://github.com/567-labs" }
 sourceUrl: "https://github.com/567-labs/instructor"
 docsUrl: "https://python.useinstructor.com"
 websiteUrl: "https://python.useinstructor.com"
-license: MIT
+license:
+  spdxId: MIT
+  source: editorial
+  openSource: true
 languages: [Python, TypeScript]
 jobs: [Extract schema-validated structured JSON objects with automatic retries]
 packages:
@@ -22,3 +25,7 @@ i18n:
   vi:
     title: "Instructor"
     summary: "Thư viện gọn nhẹ giúp trích xuất đầu ra có cấu trúc và kiểm tra kiểu dữ liệu từ LLM bằng Pydantic (Python) hoặc Zod (TypeScript)."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

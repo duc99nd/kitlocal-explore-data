@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "AWS Labs", url: "https://github.com/awslabs" }
 sourceUrl: "https://github.com/awslabs/mcp"
 docsUrl: "https://awslabs.github.io/mcp/"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/awslabs/mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/awslabs/mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-amazon-eks, mcp-terraform ]
@@ -31,3 +31,9 @@ i18n:
   es:
     title: AWS Labs MCP Servers
     summary: Suite modular oficial de servidores MCP mantenida por AWS Labs para búsqueda en documentación de AWS, guías de arquitectura y herramientas de infraestructura cloud.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

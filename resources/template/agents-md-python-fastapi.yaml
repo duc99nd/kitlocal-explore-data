@@ -55,3 +55,7 @@ i18n:
   vi:
     title: "AGENTS.md cho dịch vụ Python & FastAPI"
     summary: "AGENTS.md khởi đầu cho dự án Python và FastAPI hiện đại: lệnh uv/Poetry, ranh giới bất đồng bộ, chuẩn kiểm dữ liệu Pydantic v2 và quy tắc kiểm thử."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

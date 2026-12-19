@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Airtable Bases & Records MCP
     summary: Popular servidor MCP de Airtable para inspeccionar esquemas, buscar registros y ejecutar operaciones CRUD estructuradas en bases y tablas de Airtable.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

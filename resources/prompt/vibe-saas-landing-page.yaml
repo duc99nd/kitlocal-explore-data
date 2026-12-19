@@ -102,3 +102,11 @@ i18n:
     title: Khung landing page SaaS
     summary: Phác landing page có cấu trúc ngữ nghĩa, dẫn một nhóm người dùng từ lợi ích sản phẩm đến hành
       động tiếp theo.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

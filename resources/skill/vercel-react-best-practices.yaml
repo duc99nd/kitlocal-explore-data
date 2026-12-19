@@ -10,7 +10,7 @@ repoUrl: "https://github.com/vercel-labs/agent-skills"
 path: skills/react-best-practices
 ref: main
 docsUrl: "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Vercel React Best Practices"
     summary: "Hướng dẫn tối ưu hiệu năng khi viết và review mã React/Next.js, tập trung cô lập bundle, ranh giới Server/Client và loại bỏ thác chờ tuần tự."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

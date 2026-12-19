@@ -100,3 +100,11 @@ i18n:
   vi:
     title: Thoại và biểu cảm gương mặt
     summary: Soạn chỉ dẫn diễn xuất và âm thanh theo thời gian cho nhân vật tự tạo có một câu thoại ngắn.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

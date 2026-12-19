@@ -13,7 +13,7 @@ useCases:
 publisher: { name: Webflow, url: "https://github.com/webflow" }
 sourceUrl: "https://github.com/webflow/mcp-server"
 docsUrl: "https://github.com/webflow/mcp-server"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/webflow/mcp-server/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/webflow/mcp-server/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-figma, mcp-sanity ]
@@ -41,3 +41,9 @@ i18n:
   es:
     title: Webflow MCP Server
     summary: Servidor MCP oficial de Webflow para inspeccionar sitios, gestionar colecciones CMS, actualizar elementos de contenido y operar las APIs de Webflow Designer.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

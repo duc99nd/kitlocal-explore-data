@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: TradingMCP Multi-Market Analysis
     summary: Popular servidor MCP open-source de análisis de mercados con cotizaciones bursátiles en vivo, cadenas de opciones, indicadores smart-money y filtrado multiactivo.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.tradingmcp.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

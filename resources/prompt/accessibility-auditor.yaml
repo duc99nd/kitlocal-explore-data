@@ -8,7 +8,7 @@ topics: [web-frontend, code-review]
 author: { name: "rajudandigam" }
 publisher: { name: "prompts.chat", url: "https://github.com/f/prompts.chat" }
 sourceUrl: "https://github.com/f/prompts.chat"
-license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial }
+license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial , openSource: true }
 originalContent: false
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
@@ -43,3 +43,11 @@ i18n:
   vi:
     title: "Đóng vai chuyên gia kiểm tra khả năng truy cập (a11y)"
     summary: "Rà soát một trang theo WCAG 2.2 và Section 508, tập trung vào bàn phím, trình đọc màn hình và độ tương phản màu."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

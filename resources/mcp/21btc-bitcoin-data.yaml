@@ -44,3 +44,9 @@ i18n:
   es:
     title: 21btc.cc Bitcoin On-Chain & ETF MCP
     summary: Servidor MCP remoto de datos de Bitcoin con precio BTC en vivo, flujos de ETF spot, tesorerías corporativas, comisiones del mempool, derivados y métricas on-chain.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://21btc.cc/mcp"
+fieldEvidence:
+  runtime: registry

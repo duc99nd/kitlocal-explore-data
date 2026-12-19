@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: Spotify Playback & Playlists MCP
     summary: Servidor MCP open-source de Spotify que permite buscar pistas, revisar historial de reproducción, crear listas y controlar la reproducción musical.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

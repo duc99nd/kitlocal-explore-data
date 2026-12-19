@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Heurist Mesh Web3 Intelligence MCP
     summary: Servidor MCP oficial de Heurist Mesh que conecta agentes con herramientas Web3 especializadas para auditoría de tokens, seguimiento de ballenas y analítica blockchain.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://glama.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -64,3 +64,7 @@ i18n:
       ```bash
       curl -sS -i --max-time 10 https://api.example.com/healthz
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

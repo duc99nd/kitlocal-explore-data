@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: VictoriaMetrics Time-Series MCP
     summary: Servidor MCP oficial de VictoriaMetrics para ejecutar consultas MetricsQL/PromQL, revisar alertas activas y analizar métricas de infraestructura de alta cardinalidad.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

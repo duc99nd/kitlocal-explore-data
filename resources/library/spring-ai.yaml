@@ -18,3 +18,7 @@ i18n:
   vi:
     title: "Spring AI"
     summary: "Framework ứng dụng của Spring cho kỹ thuật AI: tích hợp chat model, embedding, vector store và gọi tool vào ứng dụng Spring Boot."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

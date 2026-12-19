@@ -76,3 +76,11 @@ i18n:
   vi:
     title: "Review ranh giới server/client trong Next.js"
     summary: "Kiểm tra component App Router: \"use client\" đặt sai chỗ, mã server-only bị lộ sang client, rủi ro hydration và bundle client nặng không cần thiết."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

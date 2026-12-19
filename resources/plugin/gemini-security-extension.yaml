@@ -22,6 +22,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/gemini-cli-extensions/security/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -57,3 +58,7 @@ i18n:
   vi:
     title: Extension Bảo mật cho Gemini CLI
     summary: Extension chính thức cho Gemini CLI gồm 3 skill bảo mật, 3 lệnh tùy chỉnh và 2 MCP server để quét SAST, tra cứu lỗ hổng phụ thuộc qua OSV và kiểm tra secret.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

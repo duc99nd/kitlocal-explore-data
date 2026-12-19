@@ -10,7 +10,7 @@ repoUrl: "https://github.com/expo/skills"
 path: plugins/expo/skills/eas-hosting
 ref: main
 docsUrl: "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Triển khai web với Expo EAS Hosting"
     summary: "Triển khai web bundle Expo và Expo Router API routes lên EAS Hosting cùng PR preview URL, biến môi trường bí mật và tên miền tùy chỉnh."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

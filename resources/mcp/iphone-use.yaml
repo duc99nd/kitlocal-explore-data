@@ -37,3 +37,8 @@ i18n:
   es:
     title: iPhone Use iOS Automation MCP
     summary: Servidor MCP eficiente en tokens para controlar dispositivos y simuladores iOS desde Claude Code y Codex mediante instantáneas compactas del estado de la UI.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

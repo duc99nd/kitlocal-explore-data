@@ -13,7 +13,7 @@ useCases:
 publisher: { name: PostHog, url: "https://github.com/PostHog" }
 sourceUrl: "https://github.com/PostHog/mcp"
 docsUrl: "https://posthog.com/docs/model-context-protocol"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/PostHog/mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/PostHog/mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-sentry ]
@@ -31,3 +31,10 @@ i18n:
   es:
     title: PostHog MCP Server
     summary: Servidor MCP oficial de PostHog para consultar analítica de producto, feature flags, experimentos, rastreo de errores y consultas HogQL desde herramientas de IA.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.posthog.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

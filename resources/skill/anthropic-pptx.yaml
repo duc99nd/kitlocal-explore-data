@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/pptx
 ref: main
 docsUrl: "https://github.com/anthropics/skills/tree/main/skills/pptx"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/pptx/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/pptx/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Tạo & chỉnh sửa PowerPoint (.pptx) từ Anthropic"
     summary: "Kỹ năng chính thức của Anthropic để tạo, chỉnh sửa và kiểm tra trực quan bài thuyết trình PowerPoint `.pptx`, bố cục slide, ghi chú và theme."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

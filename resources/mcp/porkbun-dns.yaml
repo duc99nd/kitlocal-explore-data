@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,10 @@ i18n:
   es:
     title: Porkbun Domains & DNS MCP
     summary: Servidor MCP oficial de la API v3 de Porkbun para verificar disponibilidad de dominios, gestionar registros DNS (A, AAAA, CNAME, TXT, MX) y obtener certificados SSL.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.porkbun.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

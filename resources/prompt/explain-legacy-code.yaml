@@ -63,3 +63,11 @@ i18n:
   vi:
     title: "Giải thích đoạn code lạ"
     summary: "Đi qua đoạn code bạn không viết: nó làm gì, dữ liệu đi đâu, giả định ngầm và phần nào rủi ro khi sửa; đồng thời nói rõ điều chưa xác định được."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

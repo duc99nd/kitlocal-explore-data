@@ -37,3 +37,8 @@ i18n:
   es:
     title: Lightning Labs Agent MCP
     summary: Kit y servidor MCP oficial de Lightning Labs para operar nodos LND, gestionar canales Lightning y ejecutar pagos Bitcoin máquina-a-máquina L402.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

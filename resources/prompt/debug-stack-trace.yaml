@@ -78,3 +78,11 @@ i18n:
   de:
     title: Stack Trace mit priorisierten Hypothesen diagnostizieren
     summary: Verwandelt einen Stack Trace plus kurzen Kontext in geordnete Ursachenhypothesen, erste Prüfungen je Hypothese und fehlende Belege zur Eingrenzung.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

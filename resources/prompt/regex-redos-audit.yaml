@@ -42,3 +42,11 @@ i18n:
   vi:
     title: "Giải thích biểu thức chính quy (Regex) và kiểm tra lỗi ReDoS"
     summary: "Phân tích từng thành phần của regex, kiểm tra nguy cơ backtracking gây treo (ReDoS), lập bảng ca biên và đề xuất bản viết lại an toàn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

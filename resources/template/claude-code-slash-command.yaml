@@ -42,3 +42,7 @@ i18n:
   vi:
     title: "Lệnh slash review PR cho Claude Code (.claude/commands/review-pr.md)"
     summary: "Mẫu lệnh slash dùng lại ở cấp dự án cho Claude Code, giới hạn phạm vi kiểm tra git diff, cổng xác minh và định dạng báo cáo ngắn gọn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

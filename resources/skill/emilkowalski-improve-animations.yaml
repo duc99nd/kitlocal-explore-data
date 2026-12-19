@@ -11,7 +11,7 @@ repoUrl: "https://github.com/emilkowalski/skills"
 path: skills/improve-animations
 ref: main
 docsUrl: "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/emilkowalski/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/emilkowalski/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-07
 editorialUpdatedAt: 2026-12-07
 conditions:
@@ -33,3 +33,7 @@ i18n:
   vi:
     title: "Kiểm toán chuyển động Improve Animations (Emil Kowalski)"
     summary: "Skill cố vấn motion chỉ đọc của Emil Kowalski giúp rà soát mã nguồn animation và xuất kế hoạch sửa lỗi ưu tiên, độc lập cho agent khác thực thi."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

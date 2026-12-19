@@ -49,3 +49,9 @@ i18n:
   es:
     title: WebScraping.AI MCP Server
     summary: Servidor MCP oficial de WebScraping.AI para scraping con renderizado JavaScript, extracción por selectores CSS y preguntas sobre páginas web en vivo.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

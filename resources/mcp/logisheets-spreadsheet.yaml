@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: LogiSheets Formula Engine MCP
     summary: Motor determinista de cálculo de hojas de cálculo en Rust con servidor MCP para evaluar fórmulas reales, dependencias entre celdas y modelos financieros.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

@@ -9,7 +9,7 @@ publisher: { name: "Kilo Org", url: "https://github.com/Kilo-Org" }
 sourceUrl: "https://github.com/Kilo-Org/kilocode"
 websiteUrl: "https://kilo.ai"
 docsUrl: "https://kilo.ai/docs"
-license: { spdxId: MIT, name: "MIT License (client)", url: "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License (client)", url: "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE", source: editorial , openSource: true }
 jobs:
   - Open-source IDE and CLI coding agent supporting hundreds of cloud models, BYOK, and local runtimes
 platforms: [VS Code, JetBrains, CLI]
@@ -26,3 +26,7 @@ i18n:
   vi:
     title: "Kilo Code"
     summary: "Coding agent mã nguồn mở cho VS Code, JetBrains và CLI, hỗ trợ chọn nhiều mô hình, hoàn thành mã trực tiếp, khung diff và mô hình cục bộ."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

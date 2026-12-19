@@ -32,3 +32,6 @@ i18n:
   es:
     title: Google Scholar Research MCP
     summary: Servidor MCP para buscar artículos académicos en Google Scholar, consultar perfiles de autores, conteos de citas y metadatos de publicaciones.
+pricing:
+  model: unknown
+runtime: unknown

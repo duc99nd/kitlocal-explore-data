@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,10 @@ i18n:
   es:
     title: Upstash Serverless Redis MCP
     summary: Servidor MCP oficial de Upstash para aprovisionar bases Redis serverless, inspeccionar claves, monitorear rendimiento y gestionar respaldos.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.upstash.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

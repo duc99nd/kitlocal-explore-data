@@ -86,3 +86,11 @@ i18n:
   vi:
     title: Kể chuyện bằng biểu đồ động Remotion
     summary: Biến chuỗi số liệu thành biểu đồ với thang đo trung thực, nhãn ổn định và chú thích đúng thời điểm.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

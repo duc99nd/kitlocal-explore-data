@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: OpenSERP Self-Hosted Search MCP
     summary: API de búsqueda autoalojada y servidor MCP que agrega resultados SERP de Google, Bing, Yandex y Baidu para agentes de IA y flujos de SEO.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

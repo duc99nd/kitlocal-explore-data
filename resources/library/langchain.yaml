@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "LangChain"
     summary: "Framework để xây ứng dụng và agent dùng LLM, có tích hợp mô hình, tool và retriever."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

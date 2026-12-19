@@ -50,3 +50,8 @@ i18n:
   es:
     title: Unreal Engine 5 MCP Server
     summary: Integración MCP open-source para Unreal Engine 5 que permite a Cursor, Windsurf y Claude controlar actores, blueprints, materiales, iluminación y escenas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

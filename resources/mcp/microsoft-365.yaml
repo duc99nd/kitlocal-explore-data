@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Microsoft 365 Graph MCP Server
     summary: Servidor MCP open-source que conecta asistentes de IA a Microsoft 365 vía Microsoft Graph para Outlook, Calendario, OneDrive, SharePoint, Excel y Teams.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

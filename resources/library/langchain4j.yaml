@@ -18,3 +18,7 @@ i18n:
   vi:
     title: "LangChain4j"
     summary: "Thư viện Java để xây ứng dụng dùng LLM: tích hợp mô hình, bộ nhớ hội thoại, RAG và tool."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

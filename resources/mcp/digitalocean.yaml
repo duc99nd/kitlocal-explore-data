@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: DigitalOcean MCP Server
     summary: Servidor MCP oficial de DigitalOcean para gestionar despliegues de App Platform, Droplets, bases de datos e infraestructura cloud.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.digitalocean.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

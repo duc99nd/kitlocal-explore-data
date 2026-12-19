@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/browserbase/mcp-server-browserbase/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -58,3 +59,9 @@ i18n:
   es:
     title: Browserbase MCP Server
     summary: Servidor MCP oficial de Browserbase que ofrece navegadores headless en la nube, capturas de pantalla y extracción de contenido web para agentes de IA.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Tatum Multi-Chain Blockchain MCP
     summary: Servidor MCP oficial de Tatum que ofrece acceso RPC unificado, consulta de saldos y datos blockchain en más de 100 redes, incluyendo Bitcoin y Ethereum.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

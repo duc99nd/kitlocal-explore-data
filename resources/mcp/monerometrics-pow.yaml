@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: MoneroMetrics PoW & Mining Observatory MCP
     summary: Observatorio MCP de red Proof-of-Work consciente de reorganizaciones que rastrea reorgs de Monero, bloques huérfanos, distribución de hashrate y estadísticas de pools.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

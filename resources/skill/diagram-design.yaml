@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/SKILL.md
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -33,3 +34,7 @@ i18n:
     title: Thiết kế sơ đồ trực quan
     summary: Tạo phần giải thích bằng hình từ sơ đồ hệ thống hoặc chuỗi sự kiện, với
       phân cấp nhãn và đường nối nhất quán.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

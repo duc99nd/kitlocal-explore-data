@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/alchaincyf/huashu-motion#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -33,3 +34,7 @@ i18n:
     title: Đồ họa chuyển động với Huashu Motion
     summary: Phát triển đồ họa chuyển động có thể chỉnh sửa từ yêu cầu sáng tạo và
       góp ý theo từng khung hình.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

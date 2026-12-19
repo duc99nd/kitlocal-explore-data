@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Kiểm tra SEO bằng Search Console và GA4
     summary: Dùng dữ liệu tìm kiếm và phân tích trực tiếp để rà soát độ phủ lập chỉ
       mục, tỷ lệ nhấp thấp và trang đang suy giảm.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

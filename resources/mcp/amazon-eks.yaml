@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "AWS Labs", url: "https://github.com/awslabs" }
 sourceUrl: "https://github.com/awslabs/mcp/tree/main/src/eks-mcp-server"
 docsUrl: "https://github.com/awslabs/mcp/blob/main/src/eks-mcp-server/README.md"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/awslabs/mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/awslabs/mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 related: [ mcp-aws, mcp-docker ]
@@ -31,3 +31,9 @@ i18n:
   es:
     title: Amazon EKS MCP Server
     summary: "Servidor MCP de AWS Labs para clústeres Amazon EKS y Kubernetes: inspecciona el estado del clúster, logs de pods, servicios y genera manifiestos de despliegue."
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

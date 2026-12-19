@@ -62,3 +62,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Frame-rate-dependent math:** Drive every animation from `useCurrentFrame()` and `fps` rather than CSS transitions or `setTimeout`.
   - **Unreadable mobile captions:** Keep safe margins around 9:16 vertical exports so platform chrome does not cover subtitles.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

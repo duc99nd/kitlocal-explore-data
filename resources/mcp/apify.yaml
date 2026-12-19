@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Apify Web Scraping & Actors MCP
     summary: Servidor MCP oficial de Apify que da acceso a miles de Actors en la nube para scraping web, catálogos e-commerce, mapas y redes sociales.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.apify.com/"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

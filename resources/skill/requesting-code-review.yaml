@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/requesting-code-review
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Requesting Code Review"
     summary: "Skill hướng dẫn agent tự kiểm tra trước khi review, tóm tắt mục đích diff và chuẩn bị yêu cầu review rõ ràng trước khi merge."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -84,3 +84,7 @@ body: |-
       languages: [typescript]
       severity: ERROR
   ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

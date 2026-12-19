@@ -40,3 +40,7 @@ i18n:
   vi:
     title: "Bản đồ kiến trúc hệ thống & ranh giới module"
     summary: "Khung ARCHITECTURE.md mô tả điểm vào, tầng nghiệp vụ, ranh giới tin cậy và các chiều import bị cấm giữa các module."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

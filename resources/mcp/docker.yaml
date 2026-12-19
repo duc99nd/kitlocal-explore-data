@@ -13,7 +13,7 @@ useCases:
 publisher: { name: Docker, url: "https://github.com/docker" }
 sourceUrl: "https://github.com/docker/mcp-gateway"
 docsUrl: "https://github.com/docker/mcp-gateway"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/docker/mcp-gateway/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/docker/mcp-gateway/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-amazon-eks, mcp-terraform ]
@@ -43,3 +43,9 @@ i18n:
   de:
     title: Docker MCP Gateway für containerisierte MCP-Server
     summary: Offizielles Docker-Gateway zum Betreiben von MCP-Servern in Containern mit isolierten Secrets, Netzwerkregeln und zentralem Client-Routing.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

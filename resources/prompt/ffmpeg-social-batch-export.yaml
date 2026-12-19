@@ -104,3 +104,11 @@ i18n:
   vi:
     title: Lập quy trình xuất video mạng xã hội bằng FFmpeg
     summary: Lên phương án cắt dọc từng tệp, ghi phụ đề trực tiếp và chuẩn hóa âm lượng cho MP4 và WebM.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

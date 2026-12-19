@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,10 @@ i18n:
   es:
     title: Jina AI Reader & Search MCP
     summary: Servidor MCP remoto oficial de Jina AI con conversión de URL a Markdown, búsqueda web en tiempo real, consulta de papers académicos y reranking.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.jina.ai/v1"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

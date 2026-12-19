@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Desktop Commander Terminal & FS MCP
     summary: Servidor MCP local muy popular que dota a Claude Desktop y clientes MCP de sesiones interactivas de terminal, control de procesos, búsqueda ripgrep y edición por diffs.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

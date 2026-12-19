@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -35,3 +36,8 @@ i18n:
   es:
     title: Pinecone Assistant RAG MCP
     summary: Servidor MCP oficial de Pinecone Assistant que conecta agentes con asistentes RAG gestionados devolviendo fragmentos documentales verificados con citas.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

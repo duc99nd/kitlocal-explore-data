@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: VoiceMode Conversational Voice MCP
     summary: Popular servidor MCP de conversación por voz que agrega interacción manos libres de baja latencia con reconocimiento y síntesis de voz a Claude Code y clientes MCP.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

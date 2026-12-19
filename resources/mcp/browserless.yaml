@@ -44,3 +44,10 @@ i18n:
   es:
     title: Browserless Cloud Browser MCP
     summary: Servidor MCP oficial de Browserless para ejecutar sesiones gestionadas de Chrome headless en la nube, generar PDFs, capturas y scraping a escala.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.browserless.io/mcp?token=your-token-here"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

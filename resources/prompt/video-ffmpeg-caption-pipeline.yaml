@@ -83,3 +83,11 @@ i18n:
     title: Xây quy trình FFmpeg ghép phụ đề, chuẩn hóa âm thanh và xuất đa khung hình
     summary: Sinh lệnh FFmpeg chuẩn xác để cân bằng âm lượng LUFS, ghép phụ đề sắc
       nét và xuất bản 16:9 lẫn 9:16.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

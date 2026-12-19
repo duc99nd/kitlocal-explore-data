@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: CentralMind Database Gateway MCP
     summary: Gateway MCP universal de bases de datos optimizado para agentes con descubrimiento automático de esquemas, anonimización PII y soporte para Postgres, MySQL, ClickHouse y Snowflake.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://cursor.com/deeplink/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

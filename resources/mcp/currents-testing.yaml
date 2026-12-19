@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Currents Playwright & Cypress Analytics MCP
     summary: Servidor MCP oficial de Currents que expone fallos de pruebas en CI, firmas de tests flaky, capturas y trazas de error de suites Playwright y Cypress.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

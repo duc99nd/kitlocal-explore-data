@@ -56,3 +56,11 @@ i18n:
   vi:
     title: "Phản biện & tinh chỉnh UI React/Tailwind về thẩm mỹ và trợ năng"
     summary: "Rà soát component UI về phân cấp thị giác, lỗi tương phản Light/Dark, focus-visible, tràn ngang mobile 375px và trả về bản TSX gọn gàng."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -33,3 +33,7 @@ i18n:
   de:
     title: "AI SDK: TypeScript-Toolkit für KI-Apps und Agenten"
     summary: TypeScript-Bibliothek zum Entwickeln von KI-Anwendungen und Agenten über eine einheitliche API für verschiedene Modellanbieter.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

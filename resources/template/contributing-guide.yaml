@@ -38,3 +38,7 @@ i18n:
   vi:
     title: "Mẫu CONTRIBUTING.md"
     summary: "Hướng dẫn đóng góp ngắn gồm cài đặt, nhánh, kiểm thử, kiểu commit và kỳ vọng review để bạn điều chỉnh cho dự án."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

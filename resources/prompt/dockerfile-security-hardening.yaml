@@ -46,3 +46,11 @@ i18n:
   vi:
     title: "Gia cố bảo mật và tối ưu kích thước Dockerfile"
     summary: "Kiểm tra Dockerfile về quyền root, base image chưa ghim phiên bản, rò rỉ secret qua layer, build đa tầng và thứ tự cache."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

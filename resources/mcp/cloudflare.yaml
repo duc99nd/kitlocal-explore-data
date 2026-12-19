@@ -4,12 +4,12 @@ type: mcp
 title: "Cloudflare MCP Servers"
 summary: "Cloudflare's MCP servers: let an AI assistant manage and inspect Cloudflare services through tools."
 serverName: com.cloudflare.mcp/mcp
-requiresAuth: unknown
+requiresAuth: yes
 tags: [ cloud, devops, cloudflare ]
 topics: [ devops, agent-building ]
 publisher: { name: "Cloudflare", url: "https://github.com/cloudflare" }
 docsUrl: "https://github.com/cloudflare/mcp-server-cloudflare"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/mcp-server-cloudflare/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/mcp-server-cloudflare/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -32,3 +32,10 @@ i18n:
   de:
     title: Offizielle Cloudflare MCP-Server
     summary: Cloudflares MCP-Server, mit denen ein KI-Assistent Cloudflare-Dienste prüfen und verwalten kann.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://docs.mcp.cloudflare.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: registry

@@ -68,3 +68,7 @@ i18n:
         -H "Content-Type: application/json" \
         -d '{"ticketId":"TCK-1042","summary":"Checkout webhook returned 502"}'
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

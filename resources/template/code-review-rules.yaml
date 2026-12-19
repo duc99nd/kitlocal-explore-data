@@ -39,3 +39,7 @@ i18n:
   vi:
     title: "Quy tắc review code cho người và agent"
     summary: "Checklist review đặt vào repository để reviewer và coding agent áp dụng cùng một chuẩn: đúng đắn, kiểm thử, bảo mật và vệ sinh thay đổi."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

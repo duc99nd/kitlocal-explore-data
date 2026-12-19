@@ -38,3 +38,13 @@ i18n:
   de:
     title: "Claude Code: KI-Coding-Agent im Terminal"
     summary: Anthropics agentisches Entwicklerwerkzeug, das direkt im Terminal und in deiner lokalen Codebasis arbeitet.
+pricing:
+  model: paid
+  evidenceUrl: "https://claude.com/pricing"
+  checkedAt: "2026-12-04"
+  note: "Included with paid Claude Pro, Max, Team, and Enterprise subscriptions (not on the Free tier) or billed pay-per-token via a Claude Console API key."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

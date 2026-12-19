@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/gh-fix-ci
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "GitHub Actions CI Fixer"
     summary: "Hướng dẫn agent dùng GitHub CLI đọc log các check GitHub Actions bị lỗi trên PR, tóm tắt nguyên nhân gốc và đề xuất cách sửa."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

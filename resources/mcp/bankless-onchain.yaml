@@ -49,3 +49,9 @@ i18n:
   es:
     title: Bankless Onchain MCP Server
     summary: Servidor MCP oficial de Bankless Onchain API para consultar estado de contratos inteligentes, ABIs verificados, logs de eventos e historial en redes EVM.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

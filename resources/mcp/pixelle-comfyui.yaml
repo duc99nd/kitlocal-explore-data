@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,6 @@ i18n:
   es:
     title: Pixelle ComfyUI Multimodal MCP
     summary: Servidor MCP multimodal open-source que convierte flujos de generación de imagen, video y audio de ComfyUI en herramientas MCP invocables.
+pricing:
+  model: unknown
+runtime: unknown

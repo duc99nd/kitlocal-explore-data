@@ -9,7 +9,7 @@ publisher: { name: "Zed Industries", url: "https://zed.dev" }
 sourceUrl: "https://github.com/zed-industries/zed"
 websiteUrl: "https://zed.dev"
 docsUrl: "https://zed.dev/docs/ai/overview"
-license: { spdxId: GPL-3.0-or-later, name: "GPL-3.0-or-later (editor) / Apache-2.0 (GPUI)", url: "https://github.com/zed-industries/zed/blob/main/LICENSE-GPL", source: editorial }
+license: { spdxId: GPL-3.0-or-later, name: "GPL-3.0-or-later (editor) / Apache-2.0 (GPUI)", url: "https://github.com/zed-industries/zed/blob/main/LICENSE-GPL", source: editorial , openSource: true }
 jobs:
   - Low-latency code editing with integrated AI workflows, MCP servers, and local or bring-your-own-key models
 platforms: [macOS, Linux, Windows]
@@ -26,3 +26,13 @@ i18n:
   vi:
     title: "Zed"
     summary: "Trình soạn thảo mã nguồn mở viết bằng Rust hiệu năng cao, tích hợp sẵn trợ lý AI, dự đoán chỉnh sửa, MCP và chạy mô hình cục bộ hoặc BYOK."
+pricing:
+  model: freemium
+  evidenceUrl: "https://zed.dev/pricing"
+  checkedAt: "2026-11-20"
+  note: "Open-source editor is free with local models or user API keys; optional paid plans provide Zed-hosted model credits."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

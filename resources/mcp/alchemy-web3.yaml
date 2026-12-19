@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: Alchemy Blockchain MCP Server
     summary: Servidor MCP oficial de Alchemy que conecta agentes de IA a RPC multicadena, precios de tokens, portafolios, metadatos NFT e historial de transferencias.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.alchemy.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

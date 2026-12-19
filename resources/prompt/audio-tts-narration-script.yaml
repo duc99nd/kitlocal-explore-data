@@ -76,3 +76,11 @@ i18n:
     title: Biên tập kịch bản thuyết minh TTS rõ nhịp ngắt và phát âm chuẩn
     summary: Chuyển văn bản kỹ thuật sang lời thoại đọc tự nhiên cho ElevenLabs hoặc
       TTS, xử lý chuẩn từ viết tắt và nhịp ngắt.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

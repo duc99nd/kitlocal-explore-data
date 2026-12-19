@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "Tabnine"
     summary: "Nền tảng trí tuệ mã nguồn AI cho doanh nghiệp được Tricentis mua lại tháng 7/2026, tích hợp Enterprise Context Engine vào nền tảng kiểm thử agentic của Tricentis."
+pricing:
+  model: paid
+  evidenceUrl: "https://www.tricentis.com/contact-us"
+  checkedAt: "2026-12-03"
+  note: "Acquired by Tricentis in July 2026; standalone individual onboarding is discontinued and enterprise access is sales-led via Tricentis."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

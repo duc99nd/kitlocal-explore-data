@@ -39,3 +39,10 @@ i18n:
   es:
     title: Linear MCP Server
     summary: Servidor MCP oficial alojado por Linear para buscar, crear y actualizar issues, proyectos y ciclos desde asistentes de IA con autenticación OAuth.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.linear.app/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

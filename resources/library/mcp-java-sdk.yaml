@@ -18,3 +18,7 @@ i18n:
   vi:
     title: "MCP Java SDK"
     summary: "SDK Java cho Model Context Protocol: xây MCP client và server trên JVM."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

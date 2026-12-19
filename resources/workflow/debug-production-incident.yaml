@@ -53,3 +53,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Guessing root cause under pressure:** Rank hypotheses against timestamped logs and recent deploys before rolling config changes.
   - **Postmortems with blame or fake numbers:** Record only verified timestamps and assign action items as `prevent` / `detect` / `mitigate`.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

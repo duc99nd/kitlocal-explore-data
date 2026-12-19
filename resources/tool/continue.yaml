@@ -22,3 +22,7 @@ i18n:
   vi:
     title: "Continue"
     summary: "Trợ lý code AI mã nguồn mở cho IDE: trò chuyện, chỉnh sửa và tự động hóa với mô hình do bạn chọn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

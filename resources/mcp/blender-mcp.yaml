@@ -12,7 +12,7 @@ useCases:
 publisher: { name: ahujasid, url: "https://github.com/ahujasid" }
 sourceUrl: "https://github.com/ahujasid/mcp-for-blender"
 docsUrl: "https://github.com/ahujasid/mcp-for-blender#readme"
-license: { spdxId: GPL-3.0, name: "GNU General Public License v3.0", url: "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE", source: editorial }
+license: { spdxId: GPL-3.0, name: "GNU General Public License v3.0", url: "https://github.com/ahujasid/mcp-for-blender/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 related: [ mcp-unity, mcp-godot ]
@@ -24,3 +24,8 @@ i18n:
   es:
     title: Blender MCP (Referencia de solo enlace)
     summary: Integración MCP externa bajo GPL-3.0 que conecta clientes MCP a Blender para scripting de escenas 3D vía bpy. Listado solo como enlace por su licencia GPL-3.0 y ejecución Python.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

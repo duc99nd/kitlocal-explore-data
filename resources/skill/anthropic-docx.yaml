@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/docx
 ref: main
 docsUrl: "https://github.com/anthropics/skills/tree/main/skills/docx"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/docx/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Tạo & chỉnh sửa Word (.docx) từ Anthropic"
     summary: "Kỹ năng chính thức của Anthropic để tạo, đọc và chỉnh sửa tệp Word `.docx` và template kèm tracked changes, bình luận và định dạng chuẩn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

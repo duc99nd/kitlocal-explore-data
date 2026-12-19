@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: Chroma Vector Database MCP
     summary: Servidor MCP oficial de Chroma que ofrece búsqueda vectorial semántica, filtrado de texto completo y colecciones persistentes respaldadas por ChromaDB.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

@@ -11,7 +11,7 @@ repoUrl: "https://github.com/emilkowalski/skills"
 path: skills/apple-design
 ref: main
 docsUrl: "https://github.com/emilkowalski/skills/tree/main/skills/apple-design"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/emilkowalski/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/emilkowalski/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-07
 editorialUpdatedAt: 2026-12-07
 conditions:
@@ -33,3 +33,7 @@ i18n:
   vi:
     title: "Thiết kế giao diện Apple cho Web (Emil Kowalski)"
     summary: "Skill thiết kế giao diện web của Emil Kowalski về chuyển động lò xo mượt mà, cử chỉ, chuyển cảnh ngắt quãng, chiều sâu, typography quang học và reduced-motion."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

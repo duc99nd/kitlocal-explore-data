@@ -47,3 +47,7 @@ i18n:
   vi:
     title: "Cấu hình khởi đầu mcp.json cấp dự án"
     summary: "Tệp cấu hình MCP cấp workspace kết nối stdio server cục bộ an toàn với biến giữ chỗ rõ ràng thay vì ghi cứng khóa bí mật."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

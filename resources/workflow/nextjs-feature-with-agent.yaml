@@ -67,3 +67,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Top-level `"use client"` creep:** Keep page and layout shells as Server Components and isolate `"use client"` strictly to interactive leaf islands.
   - **Sync params assumptions:** In Next.js 15/16 App Router, always `await params` and `await searchParams` inside server pages.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

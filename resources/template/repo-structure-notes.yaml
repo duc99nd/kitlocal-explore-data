@@ -31,3 +31,7 @@ i18n:
   vi:
     title: "Ghi chú cấu trúc repository"
     summary: "Khung STRUCTURE.md mô tả mã nằm ở đâu và ai phụ trách, giúp người mới và coding agent định hướng nhanh."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

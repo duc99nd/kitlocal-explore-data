@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: Sentry MobileBuildMCP (Xcode y Android)
     summary: Servidor MCP y CLI mantenido por Sentry para compilar, controlar simuladores/emuladores, inspeccionar logs y automatizar UI en iOS y Android.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

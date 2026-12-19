@@ -104,3 +104,11 @@ i18n:
   vi:
     title: Vòng lặp nền chuyển động liền mạch
     summary: Thiết kế vòng lặp ngắn có khung đầu và cuối khớp nhau, chừa vùng thoáng đặt chữ.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,8 @@ i18n:
   es:
     title: CockroachDB MCP Server
     summary: Servidor MCP para CockroachDB que permite inspeccionar esquemas, ejecutar consultas SQL y consultar metadatos del clúster en lenguaje natural.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

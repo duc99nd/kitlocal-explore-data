@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,6 @@ i18n:
   es:
     title: Hop SSH & TUI MCP Server
     summary: Gestor rápido de conexiones SSH con panel TUI y servidor MCP integrado para ejecutar comandos gobernados en flotas de servidores etiquetados.
+pricing:
+  model: unknown
+runtime: unknown

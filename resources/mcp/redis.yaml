@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/redis/mcp-redis/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -47,3 +48,9 @@ i18n:
   es:
     title: Redis MCP Server
     summary: Servidor MCP para inspeccionar y gestionar estructuras de datos en Redis (strings, hashes, listas, streams, JSON e índices vectoriales) en lenguaje natural.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

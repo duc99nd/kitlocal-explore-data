@@ -23,6 +23,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -57,3 +58,7 @@ i18n:
   vi:
     title: Claude Feature Dev (Phát triển Tính năng)
     summary: Plugin phát triển tính năng có hướng dẫn chính thức từ Anthropic, gồm 3 subagent và 1 lệnh cho khám phá codebase, thiết kế kiến trúc và rà soát triển khai.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

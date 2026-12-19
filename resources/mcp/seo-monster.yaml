@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -51,3 +52,9 @@ i18n:
   es:
     title: SEOMonster Local SEO Suite MCP
     summary: Servidor MCP local de SEO con tus propias credenciales que unifica telemetría orgánica, auditorías de sitios e indicadores de rendimiento sin intermediarios SaaS.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: BackPow PoW Mining Oracle MCP
     summary: Servidor MCP oficial de oráculo de minería Proof-of-Work para calcular probabilidades de solo mining, costo de producción de Bitcoin, hashrate de red y economía de ASIC.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://mcp.backpow.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

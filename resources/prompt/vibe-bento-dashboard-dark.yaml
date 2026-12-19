@@ -89,3 +89,11 @@ i18n:
     title: Dashboard bento nền tối dễ tiếp cận
     summary: Lên dashboard dày thông tin với độ tương phản phù hợp, thứ tự đọc rõ ràng và skeleton đúng kích
       thước.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

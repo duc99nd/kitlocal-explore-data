@@ -77,3 +77,11 @@ i18n:
       (Canvas / Phaser)
     summary: Xây dựng vòng lặp game 60Hz ổn định trên Canvas/Phaser tách biệt bước
       cập nhật vật lý, nội suy khung hình và xử lý input.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

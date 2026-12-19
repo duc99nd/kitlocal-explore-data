@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Kubernetes & OpenShift MCP Server
     summary: Servidor MCP rápido en Go para clústeres Kubernetes y OpenShift compatible con pods, logs, eventos, despliegues, charts Helm y kubeconfigs multiclúster.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

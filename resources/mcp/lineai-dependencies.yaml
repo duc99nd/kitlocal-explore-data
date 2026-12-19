@@ -25,6 +25,7 @@ license:
   spdxId: MPL-2.0
   name: Mozilla Public License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -60,3 +61,9 @@ i18n:
   es:
     title: Lineai Software Dependency MCP
     summary: Servidor MCP oficial de Lineai que aporta grafos de dependencias, análisis de riesgo en actualizaciones y metadatos de salud de paquetes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

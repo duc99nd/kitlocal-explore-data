@@ -4,12 +4,12 @@ type: mcp
 title: Context7
 summary: An MCP server that fetches current library documentation and code examples into an assistant's context, so answers match the version you use.
 serverName: io.github.upstash/context7
-requiresAuth: unknown
+requiresAuth: yes
 tags: [ documentation, libraries, context ]
 topics: [ documentation, agent-building ]
 publisher: { name: Upstash, url: "https://github.com/upstash" }
 docsUrl: "https://github.com/upstash/context7"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/upstash/context7/blob/master/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/upstash/context7/blob/master/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -47,3 +47,10 @@ tools:
   - name: query-docs
     access: read
     note: Retrieve versioned library documentation by ID.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://mcp.context7.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: registry

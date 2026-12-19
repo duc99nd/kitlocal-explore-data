@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/gh-address-comments
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/gh-address-comments/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/gh-address-comments/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "Address GitHub PR Comments"
     summary: "Quy trình dùng GitHub CLI lấy danh sách góp ý review trên PR đang mở của nhánh hiện tại và xử lý từng mục có hệ thống."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

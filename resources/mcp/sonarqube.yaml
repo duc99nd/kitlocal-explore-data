@@ -51,3 +51,9 @@ i18n:
   es:
     title: SonarQube Code Quality & Security MCP
     summary: Servidor MCP oficial de SonarQube que conecta agentes de programación con quality gates, hotspots SAST, code smells y métricas de cobertura de pruebas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

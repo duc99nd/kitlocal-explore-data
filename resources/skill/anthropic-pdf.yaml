@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/pdf
 ref: main
 docsUrl: "https://github.com/anthropics/skills/tree/main/skills/pdf"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/pdf/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/pdf/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Xử lý & điền biểu mẫu PDF (Anthropic)"
     summary: "Bộ kỹ năng chính thức từ Anthropic để trích xuất văn bản/bảng PDF, gộp hoặc tách tài liệu, điền form PDF và tạo tệp PDF chuẩn bố cục."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

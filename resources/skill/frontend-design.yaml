@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/frontend-design
 ref: main
 docsUrl: "https://code.claude.com/docs/en/skills"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 conditions:
@@ -69,3 +69,7 @@ i18n:
       ### Wann sich dieser Skill lohnt
       - Beim Aufbau einer neuen Oberfläche oder beim Überarbeiten einer UI, die noch zu sehr nach Standardvorlage wirkt.
       - Prüfe `SKILL.md` und begleitende Dateien, bevor du den Ordner nach `.claude/skills/frontend-design/` kopierst.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

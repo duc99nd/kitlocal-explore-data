@@ -23,3 +23,13 @@ i18n:
   vi:
     title: "Codex CLI"
     summary: "Coding agent mã nguồn mở của OpenAI, chạy trong terminal của bạn."
+pricing:
+  model: freemium
+  evidenceUrl: "https://chatgpt.com/pricing"
+  checkedAt: "2026-12-04"
+  note: "Open-source CLI included across ChatGPT plans (limited Free access, Plus, Pro, Business/Enterprise) or billed pay-as-you-go with an OpenAI API key."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

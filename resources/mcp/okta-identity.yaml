@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Okta Identity & IAM MCP Server
     summary: Servidor MCP oficial autoalojado de Okta para auditar usuarios, pertenencia a grupos, asignaciones de apps SSO y políticas de identidad.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

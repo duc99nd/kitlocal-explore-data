@@ -32,3 +32,8 @@ i18n:
   es:
     title: LNbits Bitcoin Lightning MCP
     summary: Servidor MCP oficial de LNbits para gestionar carteras Lightning autoalojadas, enlaces LNURL y facturas en satoshis desde asistentes de IA.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

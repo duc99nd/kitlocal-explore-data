@@ -10,7 +10,7 @@ repoUrl: "https://github.com/huggingface/skills"
 path: skills/huggingface-spaces
 ref: main
 docsUrl: "https://github.com/huggingface/skills/tree/main/skills/huggingface-spaces"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Triển khai ứng dụng trên Hugging Face Spaces"
     summary: "Xây dựng, triển khai và gỡ lỗi ứng dụng ML trên Hugging Face Spaces với Gradio, Docker hoặc Static SDK, ZeroGPU, secrets và cấu hình phần cứng."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

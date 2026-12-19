@@ -45,3 +45,9 @@ i18n:
   es:
     title: Anyquery Universal SQL MCP
     summary: Motor SQL y servidor MCP que permite a los agentes consultar más de 60 apps y archivos (GitHub, Notion, Airtable, CSV, Parquet, SQLite) con SQL estándar.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://archestra.ai/mcp"
+fieldEvidence:
+  runtime: client-config

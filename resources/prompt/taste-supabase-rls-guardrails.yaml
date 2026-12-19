@@ -85,3 +85,11 @@ i18n:
     title: Quy tắc chuẩn mực bảo mật Supabase RLS và thiết kế schema Postgres
     summary: Bộ quy tắc chuẩn giúp agent không bỏ sót RLS, tối ưu hiệu năng policy
       auth.uid() và luôn đánh index khóa ngoại.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

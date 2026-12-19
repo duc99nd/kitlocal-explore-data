@@ -27,6 +27,7 @@ license:
   name: MIT License
   url: https://github.com/neondatabase/mcp-server-neon/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -46,3 +47,10 @@ i18n:
   es:
     title: Neon MCP Server
     summary: Servidor MCP oficial alojado por Neon para gestionar bases Postgres serverless, inspeccionar esquemas, ejecutar SQL y crear ramas de bases de datos.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.neon.tech/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

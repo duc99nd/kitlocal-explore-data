@@ -62,3 +62,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Checkbox-only audits:** Trace actual untrusted data flows from HTTP/file input to sink rather than listing generic OWASP headlines.
   - **Unbounded outbound requests:** Ensure server-side URL fetchers validate resolved IPs against private/loopback CIDRs and cap response bytes.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -10,7 +10,7 @@ repoUrl: "https://github.com/google-labs-code/stitch-skills"
 path: plugins/stitch-utilities/skills/taste-design
 ref: main
 docsUrl: "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/taste-design"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/google-labs-code/stitch-skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/google-labs-code/stitch-skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -35,3 +35,7 @@ i18n:
   vi:
     title: "Hệ thống thiết kế Taste Design (Google Stitch)"
     summary: "Kỹ năng thiết kế ngữ nghĩa từ Google Labs Stitch để tạo tệp `DESIGN.md` chuẩn typography, bảng màu, khoảng cách và tránh giao diện đại trà."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

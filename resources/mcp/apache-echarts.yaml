@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Apache ECharts Visualization MCP
     summary: Servidor MCP open-source de Apache ECharts que genera gráficos interactivos, paneles y visualizaciones estadísticas personalizables desde datos estructurados.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

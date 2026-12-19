@@ -10,7 +10,7 @@ repoUrl: "https://github.com/stripe/ai"
 path: providers/agent-plugins/plugin/skills/stripe-docs
 ref: main
 docsUrl: "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-docs"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-07
 editorialUpdatedAt: 2026-12-07
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Tra cứu tài liệu & API Stripe (Stripe Docs)"
     summary: "Skill chính thức từ Stripe giúp tìm kiếm, đọc và tải tài liệu docs.stripe.com cùng tài liệu tham chiếu API ngay trong coding agent."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

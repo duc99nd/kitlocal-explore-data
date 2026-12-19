@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: Turso LibSQL Cloud MCP
     summary: Integración MCP oficial de Turso Cloud para conectar agentes de código con bases edge SQLite/libSQL, esquemas y tokens de organización.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.turso.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

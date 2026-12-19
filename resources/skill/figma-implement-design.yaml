@@ -31,3 +31,7 @@ i18n:
   vi:
     title: "Figma Implement Design"
     summary: "Quy trình chuyển thiết kế từ liên kết Figma thành mã nguồn frontend sát thông số bố cục, token màu sắc và component thực tế."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

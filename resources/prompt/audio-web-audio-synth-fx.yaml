@@ -64,3 +64,11 @@ i18n:
     title: Tổng hợp hiệu ứng âm thanh không cần file ngoài bằng Web Audio API
     summary: Tạo hiệu ứng âm thanh procedural bằng Web Audio API ngay trên trình
       duyệt, không tốn dung lượng tải MP3/WAV.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

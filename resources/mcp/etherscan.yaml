@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: Etherscan Blockchain Explorer MCP
     summary: Servidor MCP para las APIs de Etherscan con saldos de ETH, transferencias ERC-20, ABIs de contratos verificados y estimaciones en vivo de gas en Ethereum.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: Chrome Extension MCP Server
     summary: Servidor MCP basado en extensión de Chrome para reutilizar tus pestañas autenticadas reales, inspeccionar DOM/red, capturar pantalla y buscar marcadores.
+pricing:
+  model: unknown
+runtime: unknown

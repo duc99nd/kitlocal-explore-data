@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -40,3 +41,9 @@ i18n:
   es:
     title: Human-in-the-Loop Browser MCP
     summary: Servidor MCP de automatización del navegador diseñado para pausar y pedir intervención humana ante 2FA, inicios de sesión o confirmaciones de compra.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

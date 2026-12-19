@@ -32,3 +32,6 @@ i18n:
   es:
     title: macOS iMessage Query MCP
     summary: Servidor FastMCP de lectura segura para macOS que permite a asistentes buscar conversaciones locales de iMessage, adjuntos e hilos de contactos.
+pricing:
+  model: unknown
+runtime: unknown

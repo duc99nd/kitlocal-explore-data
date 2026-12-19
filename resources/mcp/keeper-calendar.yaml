@@ -26,6 +26,7 @@ license:
   spdxId: AGPL-3.0
   name: GNU Affero General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Keeper.sh Universal Calendar MCP
     summary: Herramienta y servidor MCP de sincronización universal que unifica Google Calendar, Outlook, iCloud y calendarios CalDAV en una sola interfaz.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://www.keeper.sh/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

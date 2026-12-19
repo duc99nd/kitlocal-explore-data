@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Resend Transactional Email MCP
     summary: Servidor MCP oficial de Resend para enviar correos transaccionales, programar envíos masivos, gestionar audiencias y verificar dominios remitentes.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.resend.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

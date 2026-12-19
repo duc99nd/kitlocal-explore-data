@@ -42,3 +42,11 @@ i18n:
   vi:
     title: "Loại bỏ any và ép kiểu không an toàn trong TypeScript"
     summary: "Tái cấu trúc mã TypeScript để thay `any`, toán tử `!` và `as` không kiểm tra bằng `unknown`, type guard và discriminated union an toàn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

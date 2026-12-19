@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/emilkowalski/skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Hiệu năng chuyển động trên web
     summary: Chẩn đoán hiện tượng rớt khung hình và chọn kỹ thuật chuyển động phù
       hợp với ngân sách hiệu năng của tương tác.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

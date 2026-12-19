@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -55,3 +56,9 @@ i18n:
   es:
     title: MotherDuck & DuckDB Official MCP
     summary: Servidor MCP oficial de MotherDuck para consultar warehouses analíticos MotherDuck en la nube y datasets locales DuckDB, Parquet o CSV con SQL.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

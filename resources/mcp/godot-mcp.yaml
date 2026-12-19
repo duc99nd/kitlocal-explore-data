@@ -13,7 +13,7 @@ useCases:
 publisher: { name: Coding-Solo, url: "https://github.com/Coding-Solo" }
 sourceUrl: "https://github.com/Coding-Solo/godot-mcp"
 docsUrl: "https://github.com/Coding-Solo/godot-mcp#readme"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/Coding-Solo/godot-mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/Coding-Solo/godot-mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 compatibility:
@@ -51,3 +51,9 @@ i18n:
   es:
     title: Godot MCP Server (Coding-Solo)
     summary: Servidor MCP con licencia MIT que permite a agentes abrir el editor de Godot, ejecutar proyectos, capturar logs de depuración y crear o editar escenas .tscn y nodos.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

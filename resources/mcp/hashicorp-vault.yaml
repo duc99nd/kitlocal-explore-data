@@ -26,6 +26,7 @@ license:
   spdxId: MPL-2.0
   name: Mozilla Public License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: HashiCorp Vault Secrets MCP
     summary: Servidor MCP oficial de HashiCorp Vault para gestionar motores de secretos, montajes, políticas y rutas de secretos gobernadas en flujos de desarrollo.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

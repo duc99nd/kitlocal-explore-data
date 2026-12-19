@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: MCPVault Safe Obsidian MCP
     summary: Servidor MCP ligero sin plugins para acceso seguro directo al sistema de archivos de bóvedas Obsidian con límites estrictos de ruta y edición de frontmatter.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

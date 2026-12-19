@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "JetBrains Air"
     summary: "Hệ thống phát triển phần mềm dạng agent của JetBrains (kế nhiệm JetBrains AI), điều phối Junie và các agent chuẩn ACP trong IDE, cloud và di động."
+pricing:
+  model: freemium
+  evidenceUrl: "https://www.jetbrains.com/help/air/plans-and-pricing.html"
+  checkedAt: "2026-12-03"
+  note: "Free Basic tier and BYO model/ACP support; paid Business and Enterprise plans plus AI credits add team governance, analytics, and hosted compute."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

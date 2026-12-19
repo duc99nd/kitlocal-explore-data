@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Hugging Face Official MCP Server
     summary: Servidor MCP oficial de Hugging Face para buscar modelos abiertos, datasets, Spaces y artículos diarios de ML, además de invocar herramientas en Gradio Spaces.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

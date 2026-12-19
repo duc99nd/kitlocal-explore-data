@@ -39,3 +39,10 @@ i18n:
   es:
     title: HubSpot MCP Server
     summary: Servidor MCP oficial alojado por HubSpot que conecta asistentes de IA con contactos, empresas, negocios, tickets e interacciones del CRM.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.hubspot.com"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

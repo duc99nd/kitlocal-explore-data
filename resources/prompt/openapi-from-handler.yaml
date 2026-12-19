@@ -45,3 +45,11 @@ i18n:
   vi:
     title: "Sinh đặc tả OpenAPI 3.1 từ mã nguồn route handler"
     summary: "Trích xuất tài liệu OpenAPI 3.1 YAML chuẩn từ mã nguồn handler và lược đồ dữ liệu, đồng thời liệt kê rõ những chi tiết cần kiểm chứng lại."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

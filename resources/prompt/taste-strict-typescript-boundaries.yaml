@@ -71,3 +71,11 @@ i18n:
     title: Quy tắc TypeScript chặt chẽ tại biên dữ liệu không dùng any hay ép kiểu
     summary: Hướng dẫn agent kiểm định dữ liệu `unknown` từ JSON/URL/storage bằng
       narrowing và discriminated union thay vì ép kiểu.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

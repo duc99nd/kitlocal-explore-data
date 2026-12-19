@@ -63,3 +63,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Changelog hallucinations:** Base every release bullet strictly on merged PR titles/diffs; never invent unverified features or migration steps.
   - **Silent breaking bumps:** Check removed exports, changed CLI exit codes, and stricter defaults before choosing minor vs major SemVer.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

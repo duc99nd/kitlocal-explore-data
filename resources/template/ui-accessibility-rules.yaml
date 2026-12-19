@@ -38,3 +38,7 @@ i18n:
   vi:
     title: "Quy tắc trợ năng & giao diện đáp ứng cho Frontend"
     summary: "Bộ quy tắc chất lượng giao diện dùng lại gồm độ tương phản WCAG AA, điều hướng bàn phím, thẻ ngữ nghĩa và chống tràn ngang trên di động."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

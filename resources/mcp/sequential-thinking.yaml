@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "Model Context Protocol", url: "https://github.com/modelcontextprotocol" }
 sourceUrl: "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
 docsUrl: "https://github.com/modelcontextprotocol/servers"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-memory ]
@@ -43,3 +43,9 @@ i18n:
   de:
     title: Sequential Thinking MCP-Server (schrittweise Analyse)
     summary: Offizieller MCP-Referenzserver zur strukturierten Schritt-für-Schritt-Zerlegung von Problemen inklusive Verzweigung und Revision.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -10,7 +10,7 @@ repoUrl: "https://github.com/huggingface/skills"
 path: skills/transformers-js
 ref: main
 docsUrl: "https://github.com/huggingface/skills/tree/main/skills/transformers-js"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Chạy ML trên trình duyệt với Transformers.js"
     summary: "Chạy mô hình ONNX và WebGPU của Hugging Face trực tiếp bằng JavaScript/TypeScript cho NLP, thị giác, giọng nói và embedding ngay tại trình duyệt."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

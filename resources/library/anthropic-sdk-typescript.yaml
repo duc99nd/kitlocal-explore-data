@@ -8,7 +8,10 @@ topics: [web-frontend, agent-building]
 publisher: { name: Anthropic, url: "https://github.com/anthropics" }
 sourceUrl: "https://github.com/anthropics/anthropic-sdk-typescript"
 docsUrl: "https://docs.anthropic.com/en/api/client-sdks"
-license: MIT
+license:
+  spdxId: MIT
+  source: editorial
+  openSource: true
 languages: [TypeScript, JavaScript]
 platforms: [Node.js, Bun, Deno, Edge]
 jobs: [Integrate Claude Messages, streaming, tool use and prompt caching in TypeScript]
@@ -20,3 +23,7 @@ i18n:
   vi:
     title: "Anthropic TypeScript SDK"
     summary: "SDK TypeScript chính thức cho các mô hình Claude, hỗ trợ Messages streaming, gọi công cụ, prompt caching và xử lý theo lô."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -26,6 +26,7 @@ license:
   spdxId: AGPL-3.0
   name: GNU Affero General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: SolidPing Uptime Monitoring MCP
     summary: Plataforma moderna y autoalojada de monitoreo de disponibilidad con API REST y servidor MCP para chequeos HTTP multirregión, alertas SSL y líneas de tiempo.
+pricing:
+  model: unknown
+runtime: unknown

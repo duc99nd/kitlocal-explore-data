@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/security-threat-model
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "Repository Threat Modeling"
     summary: "Quy trình mô hình hóa mối đe dọa AppSec bám sát mã nguồn: liệt kê ranh giới tin cậy, tài sản nhạy cảm, hướng tấn công và biện pháp giảm thiểu."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

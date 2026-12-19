@@ -41,3 +41,7 @@ i18n:
   vi:
     title: "CLAUDE.md khởi đầu cho hướng dẫn dự án"
     summary: "Tệp hướng dẫn dự án ngắn gọn để bạn chỉnh cho Claude Code: dự án làm gì, cách chạy, quy ước và ranh giới."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

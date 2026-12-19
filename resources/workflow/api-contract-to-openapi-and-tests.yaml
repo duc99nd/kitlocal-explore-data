@@ -65,3 +65,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Spec drift:** Treat OpenAPI 3.1 as a build-tested contract generated or validated against actual route DTOs rather than hand-edited docs.
   - **Undocumented error envelopes:** Document 400, 401, 404, 429, and 500 payloads consistently across every path.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

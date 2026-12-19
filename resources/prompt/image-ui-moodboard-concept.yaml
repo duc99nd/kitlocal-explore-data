@@ -102,3 +102,11 @@ i18n:
   vi:
     title: Moodboard giao diện và định hướng mỹ thuật
     summary: Dựng định hướng thiết kế từ màu sắc, chữ, chất liệu và vài ô tham chiếu giao diện.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

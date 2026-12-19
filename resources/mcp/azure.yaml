@@ -13,7 +13,7 @@ useCases:
 publisher: { name: Microsoft, url: "https://github.com/microsoft" }
 sourceUrl: "https://github.com/microsoft/mcp"
 docsUrl: "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server/docs"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/microsoft/mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/microsoft/mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-aws, mcp-playwright ]
@@ -38,3 +38,9 @@ i18n:
   es:
     title: Azure MCP Server
     summary: Servidor MCP oficial de Microsoft que conecta asistentes de código con Azure Resource Manager, almacenamiento, bases de datos, monitoreo y servicios cloud.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

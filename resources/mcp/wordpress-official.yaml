@@ -26,6 +26,7 @@ license:
   spdxId: GPL-2.0
   name: GNU General Public License v2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: WordPress Official MCP Adapter
     summary: Adaptador MCP oficial de WordPress que enlaza la WordPress Abilities API con clientes MCP para gestionar contenido, medios y sitios de forma gobernada.
+pricing:
+  model: unknown
+runtime: unknown

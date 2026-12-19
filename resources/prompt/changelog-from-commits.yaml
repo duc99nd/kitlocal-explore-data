@@ -87,3 +87,11 @@ i18n:
       ### Commit-Liste sauber vorbereiten
       - Mit `git log --no-merges --oneline v1.0.0..HEAD` lassen sich Merge-Commits vorab herausfiltern.
       - Gib die Zielgruppe klar an, damit interne CI-Änderungen nicht in öffentlichen Release Notes landen.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -48,3 +48,7 @@ i18n:
   vi:
     title: "AGENTS.md cho monorepo TypeScript"
     summary: "Hướng dẫn theo workspace cho monorepo dùng Turborepo, pnpm hoặc Bun: lệnh kiểm tra theo gói, ranh giới import và quy ước gói dùng chung."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -19,3 +19,9 @@ i18n:
   es:
     title: Figma MCP Server
     summary: Servidor MCP oficial de Figma que lleva el contexto de diseño de Figma al asistente de IA para ayudar a implementar interfaces con precisión.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.figma.com/mcp"
+fieldEvidence:
+  runtime: registry

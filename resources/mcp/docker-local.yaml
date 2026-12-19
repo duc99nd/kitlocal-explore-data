@@ -26,6 +26,7 @@ license:
   spdxId: GPL-3.0
   name: GNU General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: Docker Containers & Compose MCP
     summary: Servidor MCP local para Docker que permite listar contenedores, revisar logs y gestionar stacks de Docker Compose, imágenes, volúmenes y redes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

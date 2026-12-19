@@ -44,3 +44,11 @@ i18n:
   vi:
     title: "Gia cố bảo mật và độ tin cậy cho Kubernetes manifest"
     summary: "Rà soát YAML Kubernetes về securityContext, giới hạn tài nguyên, readiness/liveness probe, tắt máy êm và độ sẵn sàng khi rollout."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

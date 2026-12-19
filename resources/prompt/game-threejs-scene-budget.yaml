@@ -76,3 +76,11 @@ i18n:
     title: "Lập ngân sách render Three.js / WebGL: draw call, ánh sáng và instancing"
     summary: Đặt ngưỡng ngân sách draw call, tam giác, đổ bóng và bộ nhớ texture để
       game 3D trên trình duyệt chạy mượt 60fps.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

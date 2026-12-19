@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Markdownify Universal Converter MCP
     summary: Servidor MCP open-source que convierte archivos PDF, imágenes, audio, documentos Office, páginas web y videos de YouTube en Markdown limpio.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

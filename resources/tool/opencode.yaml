@@ -9,7 +9,7 @@ publisher: { name: Anomaly, url: "https://github.com/anomalyco" }
 sourceUrl: "https://github.com/anomalyco/opencode"
 websiteUrl: "https://opencode.ai"
 docsUrl: "https://opencode.ai/docs"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/anomalyco/opencode/blob/dev/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/anomalyco/opencode/blob/dev/LICENSE", source: editorial , openSource: true }
 jobs:
   - Model-agnostic terminal and desktop coding agent with bring-your-own-key or local inference
 platforms: [macOS, Linux, Windows, CLI]
@@ -26,3 +26,7 @@ i18n:
   vi:
     title: "OpenCode"
     summary: "Coding agent mã nguồn mở không phụ thuộc mô hình cho terminal, desktop và IDE, hỗ trợ hơn 75 nhà cung cấp LLM, mô hình cục bộ và MCP."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

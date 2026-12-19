@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "Devin Desktop"
     summary: "IDE desktop tích hợp AI và Agent Command Center của Cognition (trước là Windsurf), chạy Devin Local, cloud agent, hỗ trợ ACP và MCP."
+pricing:
+  model: freemium
+  evidenceUrl: "https://devin.ai/pricing"
+  checkedAt: "2026-12-03"
+  note: "Free tier with unlimited tab completions, inline edits, and light agent quota; paid Pro, Max, Teams, and Enterprise tiers expand frontier model and Devin Cloud quotas."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

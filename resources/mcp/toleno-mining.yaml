@@ -49,3 +49,9 @@ i18n:
   es:
     title: Toleno Mining MCP Server
     summary: Servidor MCP para gestionar cuentas de minería en Toleno Network, estado de workers y telemetría de recompensas desde Claude y clientes MCP.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

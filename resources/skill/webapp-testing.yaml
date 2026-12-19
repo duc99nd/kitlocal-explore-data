@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/webapp-testing
 ref: main
 docsUrl: "https://code.claude.com/docs/en/skills"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 conditions:
@@ -30,3 +30,7 @@ i18n:
   vi:
     title: "Web App Testing"
     summary: "Bộ công cụ kiểm thử web app chạy cục bộ bằng Playwright: kiểm tra hành vi frontend, gỡ lỗi UI, chụp màn hình và đọc log của trình duyệt."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

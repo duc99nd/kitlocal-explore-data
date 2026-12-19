@@ -26,6 +26,7 @@ license:
   spdxId: GPL-3.0
   name: GNU General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: Forma Headless 3D Engine MCP
     summary: Motor de modelado 3D headless en Rust puro de 1.2 MB creado para agentes de IA, con servidor MCP para mallas procedimentales, escenas y renderizado.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

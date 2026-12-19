@@ -41,3 +41,7 @@ i18n:
   vi:
     title: "Hook tự động format cho Claude Code (.claude/settings.json)"
     summary: "Mẫu cấu hình hook PostToolUse trong .claude/settings.json giúp tự động chạy Prettier hoặc bộ định dạng mã sau khi Claude Code gọi Edit hoặc Write."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

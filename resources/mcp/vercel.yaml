@@ -29,3 +29,10 @@ i18n:
   es:
     title: Vercel MCP Server
     summary: Servidor MCP oficial alojado por Vercel para inspeccionar despliegues, logs de compilación, proyectos, dominios y documentación oficial de Vercel.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.vercel.com"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

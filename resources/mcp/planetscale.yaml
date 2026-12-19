@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/planetscale/mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -54,3 +55,9 @@ i18n:
   es:
     title: PlanetScale MCP Server
     summary: Servidor MCP oficial de PlanetScale para inspeccionar bases de datos MySQL/Vitess, ramas, deploy requests y diagnósticos de esquema en solo lectura.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

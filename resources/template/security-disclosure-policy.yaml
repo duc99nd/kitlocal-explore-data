@@ -39,3 +39,7 @@ i18n:
   vi:
     title: "Chính sách công bố lỗ hổng bảo mật SECURITY.md"
     summary: "Mẫu SECURITY.md rõ ràng quy định phiên bản được hỗ trợ, kênh báo cáo riêng tư, thời gian phản hồi cam kết và quy trình phối hợp vá lỗi."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

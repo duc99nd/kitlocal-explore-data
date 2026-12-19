@@ -21,6 +21,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/gemini-cli-extensions/code-review/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -55,3 +56,7 @@ i18n:
   vi:
     title: Extension Review Code cho Gemini CLI
     summary: Extension chính thức cho Gemini CLI gồm 1 skill review và 2 lệnh kiểm tra git diff/PR tại chỗ mà không gắn hook hay gửi telemetry.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

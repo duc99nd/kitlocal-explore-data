@@ -26,6 +26,7 @@ license:
   spdxId: GPL-3.0
   name: GNU General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: Burp Suite Official MCP Server
     summary: Extensión MCP oficial de PortSwigger para Burp Suite que conecta asistentes de IA con el historial HTTP de Proxy, Repeater y pruebas AppSec autorizadas.
+pricing:
+  model: unknown
+runtime: unknown

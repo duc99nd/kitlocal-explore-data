@@ -8,7 +8,7 @@ topics: [documentation]
 author: { name: "lucagonzalez" }
 publisher: { name: "prompts.chat", url: "https://github.com/f/prompts.chat" }
 sourceUrl: "https://github.com/f/prompts.chat"
-license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial }
+license: { spdxId: CC0-1.0, name: "CC0 1.0 Universal", url: "https://creativecommons.org/publicdomain/zero/1.0/", source: editorial , openSource: true }
 originalContent: false
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
@@ -40,3 +40,11 @@ i18n:
   vi:
     title: "Đóng vai người viết tài liệu kỹ thuật"
     summary: "Biến các bước cơ bản của một tính năng thành bài hướng dẫn hấp dẫn, đánh dấu vị trí cần ảnh chụp màn hình."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

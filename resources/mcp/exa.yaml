@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/exa-labs/exa-mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -47,3 +48,10 @@ i18n:
   es:
     title: Exa MCP Server
     summary: Servidor MCP oficial de Exa que brinda búsqueda web semántica, recuperación de contexto de código y extracción en vivo de páginas para asistentes de programación.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.exa.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

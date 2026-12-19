@@ -55,3 +55,7 @@ i18n:
   vi:
     title: "AGENTS.md cho dịch vụ Spring Boot"
     summary: "AGENTS.md khởi đầu cho dịch vụ Spring Boot: lệnh build/test, quy tắc phân tầng và transaction, cùng các quy tắc an toàn cho agent."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

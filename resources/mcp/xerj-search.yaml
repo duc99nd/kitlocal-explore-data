@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Xerj Local AI Search Engine MCP
     summary: Motor de búsqueda IA en un solo binario Rust con servidor MCP que indexa localmente repositorios, documentación, páginas web y PDFs con búsqueda híbrida.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

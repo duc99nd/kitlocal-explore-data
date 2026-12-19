@@ -9,7 +9,7 @@ publisher: { name: Warp, url: "https://www.warp.dev" }
 sourceUrl: "https://github.com/warpdotdev/warp"
 websiteUrl: "https://www.warp.dev"
 docsUrl: "https://docs.warp.dev"
-license: { spdxId: AGPL-3.0-or-later, name: "AGPL-3.0 (client) / MIT (UI crates)", url: "https://github.com/warpdotdev/warp", source: editorial }
+license: { spdxId: AGPL-3.0-or-later, name: "AGPL-3.0 (client) / MIT (UI crates)", url: "https://github.com/warpdotdev/warp", source: editorial , openSource: true }
 jobs:
   - Terminal workflow acceleration, shell command generation, and agentic debugging in a modern shell
 platforms: [macOS, Linux, Windows]
@@ -26,3 +26,13 @@ i18n:
   vi:
     title: "Warp"
     summary: "Terminal tăng tốc GPU tích hợp chế độ agent hỗ trợ sinh lệnh shell từ ngôn ngữ tự nhiên, gỡ lỗi nhiều bước và chỉnh sửa mã nguồn."
+pricing:
+  model: freemium
+  evidenceUrl: "https://www.warp.dev/pricing"
+  checkedAt: "2026-11-20"
+  note: "Free tier includes the terminal and BYOK agent CLI; paid tiers bundle hosted AI credits and team administration."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Kraken Crypto Exchange MCP
     summary: CLI y servidor MCP oficial de Kraken para consultar mercados cripto spot, futuros y activos tokenizados, libros de órdenes y saldos de cuenta.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

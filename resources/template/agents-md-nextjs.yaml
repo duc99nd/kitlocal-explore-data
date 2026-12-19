@@ -72,3 +72,7 @@ i18n:
   de:
     title: AGENTS.md-Vorlage für Next.js App Router Projekte
     summary: Startvorlage für AGENTS.md mit Build- und Testbefehlen, Grenzen und Sicherheitsregeln für Coding-Agenten in einer Next.js-App-Router-Codebasis.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

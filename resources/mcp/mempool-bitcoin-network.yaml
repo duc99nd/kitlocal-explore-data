@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Mempool Bitcoin Network & Hashrate MCP
     summary: Servidor MCP en vivo de la red Bitcoin para consultar estimaciones de comisiones del mempool, altura de bloque, congestión, ajustes de dificultad y hashrate minero.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mempool-bitcoin-network-mcp.lipmichal.workers.dev/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

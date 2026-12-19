@@ -86,3 +86,7 @@ i18n:
       ```cron
       0 6 * * 1
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -104,3 +104,7 @@ body: |-
   WHERE state <> 'idle'
   ORDER BY query_start ASC;
   ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

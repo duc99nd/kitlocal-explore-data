@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: Kokoro Local Text-to-Speech MCP
     summary: Servidor MCP local de síntesis de voz neuronal impulsado por Kokoro-82M para generar narración rápida y natural en MP3/WAV sin costos de TTS en la nube.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

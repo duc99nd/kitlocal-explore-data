@@ -39,3 +39,7 @@ i18n:
   vi:
     title: "Báo cáo sự cố"
     summary: "Khung báo cáo sự cố không đổ lỗi gồm tác động, dòng thời gian, yếu tố góp phần và đầu việc có người phụ trách."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

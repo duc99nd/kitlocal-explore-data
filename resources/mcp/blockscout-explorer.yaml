@@ -37,3 +37,10 @@ i18n:
   es:
     title: Blockscout Multi-Chain Explorer MCP
     summary: Servidor MCP open-source oficial de Blockscout que expone código fuente verificado de contratos, trazas de transacciones, logs y analítica de direcciones EVM.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.blockscout.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

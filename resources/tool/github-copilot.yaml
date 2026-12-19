@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "GitHub Copilot"
     summary: "Trợ lý và agent lập trình AI tích hợp trong VS Code, JetBrains, Neovim, Xcode, CLI và GitHub pull request, hỗ trợ MCP."
+pricing:
+  model: freemium
+  evidenceUrl: "https://github.com/features/copilot/plans"
+  checkedAt: "2026-11-20"
+  note: "Free tier with monthly allowance; paid Pro, Pro+, Business, and Enterprise plans expand model credits and organization controls."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

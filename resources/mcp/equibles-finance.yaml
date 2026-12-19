@@ -26,6 +26,7 @@ license:
   spdxId: AGPL-3.0
   name: GNU Affero General Public License v3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,8 @@ i18n:
   es:
     title: Equibles Self-Hosted Financial MCP
     summary: Servidor MCP financiero open-source y autoalojado para agentes de IA que necesitan fundamentales bursátiles, ratios financieros y datos de mercado.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

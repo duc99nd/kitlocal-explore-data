@@ -22,6 +22,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -56,3 +57,7 @@ i18n:
   vi:
     title: Bộ phát triển Plugin Claude
     summary: Bộ công cụ chính thức của Anthropic để tạo plugin Claude Code, gồm 7 skill, 3 subagent và 1 lệnh về manifest, hook và cấu trúc skill mà không cài hook chạy nền hay telemetry.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -10,7 +10,7 @@ repoUrl: "https://github.com/expo/skills"
 path: plugins/expo/skills/eas-update
 ref: main
 docsUrl: "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-update"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Expo EAS Update (Cập nhật OTA)"
     summary: "Cấu hình và gỡ lỗi Expo EAS Update cho cập nhật JS/asset qua mạng (OTA), nhánh, kênh phát hành, runtime version và kiểm thử bản build."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

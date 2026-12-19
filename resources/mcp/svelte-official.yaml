@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Svelte Official MCP Server
     summary: Servidor MCP oficial de Svelte y SvelteKit con documentación actualizada de Svelte 5, patrones de runes y corrección automática de código Svelte.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.svelte.dev/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

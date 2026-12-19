@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/cloudflare-deploy
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/cloudflare-deploy/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/cloudflare-deploy/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "Cloudflare Deploy"
     summary: "Hướng dẫn agent cấu hình và triển khai ứng dụng web, API lên Cloudflare Workers, Pages và các dịch vụ biên đi kèm."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

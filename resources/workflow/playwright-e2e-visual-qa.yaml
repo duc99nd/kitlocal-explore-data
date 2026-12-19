@@ -62,3 +62,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Flaky arbitrary sleeps:** Avoid `waitForTimeout()`; assert visible accessible roles, labels, and URL/state transitions instead.
   - **Silent console errors:** Attach `page.on("pageerror")` and console error assertions to every critical E2E spec.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -25,6 +25,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: TiDB Distributed SQL MCP
     summary: Servidor MCP para bases de datos distribuidas TiDB compatibles con MySQL, con exploración de esquemas y ejecución SQL en TiDB Cloud y clústeres propios.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

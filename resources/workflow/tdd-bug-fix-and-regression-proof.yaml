@@ -62,3 +62,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Writing tests after the fix passes:** Always observe the new regression test fail on the unpatched code first so you know it actually exercises the bug.
   - **Over-mocking the buggy layer:** Assert real function outputs or DOM behavior instead of mocking away the broken logic.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

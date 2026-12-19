@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,8 @@ i18n:
   es:
     title: CTF Security Toolkit MCP (126 herramientas)
     summary: Servidor MCP open-source para Capture-The-Flag que reúne 126 herramientas de criptografía, análisis binario, codificación y laboratorios de seguridad web.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

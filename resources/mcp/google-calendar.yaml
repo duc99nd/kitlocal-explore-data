@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Google Calendar MCP Server
     summary: Servidor MCP enfocado en Google Calendar para consultar disponibilidad, crear eventos recurrentes, gestionar asistentes y coordinar múltiples calendarios.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

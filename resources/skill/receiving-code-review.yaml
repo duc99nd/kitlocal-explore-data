@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/receiving-code-review
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Receiving Code Review"
     summary: "Skill hướng dẫn đánh giá phản hồi code review trên cơ sở kỹ thuật, kiểm chứng thay đổi với hệ thống hiện có thay vì áp dụng mù quáng."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

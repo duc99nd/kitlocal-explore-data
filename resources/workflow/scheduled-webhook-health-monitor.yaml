@@ -81,3 +81,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Unbounded cURL hangs in CI:** Always pass `--max-time` and `--fail-with-body` so dead endpoints fail fast instead of burning runner minutes.
   - **Noisy transient alerts:** Require consecutive failures or short retries before paging on-call engineers.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

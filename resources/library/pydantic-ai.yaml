@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "Pydantic AI"
     summary: "Framework agent Python của nhóm Pydantic để xây ứng dụng LLM an toàn kiểu dữ liệu."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

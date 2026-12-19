@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,8 @@ i18n:
   es:
     title: Financial Datasets Stock Market MCP
     summary: Servidor MCP oficial de Financial Datasets con acceso limpio a estados de resultados, balances, flujos de caja, reportes de la SEC y precios bursátiles.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

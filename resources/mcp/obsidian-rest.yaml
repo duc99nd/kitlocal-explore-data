@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -59,3 +60,9 @@ i18n:
   es:
     title: Obsidian Local REST MCP
     summary: Popular servidor MCP que conecta asistentes con bóvedas locales de Obsidian mediante el plugin Local REST API para leer, buscar y editar notas Markdown.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

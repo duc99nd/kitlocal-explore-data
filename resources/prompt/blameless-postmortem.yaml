@@ -79,3 +79,11 @@ i18n:
   vi:
     title: "Soạn postmortem sự cố không đổ lỗi"
     summary: "Dựng bản nháp postmortem từ timeline và dữ kiện sự cố: tác động, diễn biến, yếu tố góp phần, điểm tốt và hành động tiếp theo (owner để bạn gán)."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

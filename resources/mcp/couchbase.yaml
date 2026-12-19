@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -57,3 +58,9 @@ i18n:
   es:
     title: Couchbase NoSQL MCP Server
     summary: Servidor MCP oficial de Couchbase para ejecutar consultas SQL++, inspeccionar buckets, scopes y colecciones y gestionar documentos JSON.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

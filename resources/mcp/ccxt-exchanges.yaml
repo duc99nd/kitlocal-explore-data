@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: CCXT Multi-Exchange Crypto MCP
     summary: Servidor MCP CCXT de alto rendimiento que conecta agentes de IA con más de 100 exchanges cripto para tickers unificados, libros de órdenes, velas OHLCV y portafolios.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

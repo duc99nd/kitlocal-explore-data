@@ -25,6 +25,7 @@ license:
   spdxId: MPL-2.0
   name: Mozilla Public License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: MCP Browser Agent
     summary: Servidor MCP de automatización web que integra Claude Desktop y clientes MCP con navegación interactiva, clics en DOM y capturas de pantalla.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

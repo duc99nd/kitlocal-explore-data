@@ -60,3 +60,11 @@ i18n:
   vi:
     title: "Đánh giá pipeline RAG: Chunking, Truy hồi (Retrieval) & Trích dẫn"
     summary: "Chẩn đoán lý do hệ thống RAG bỏ sót dữ kiện hoặc bịa nguồn, đưa giải pháp cụ thể cho tách chunk theo cấu trúc, hybrid search và reranking."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

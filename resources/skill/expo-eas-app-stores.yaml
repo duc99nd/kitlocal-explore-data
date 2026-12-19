@@ -10,7 +10,7 @@ repoUrl: "https://github.com/expo/skills"
 path: plugins/expo/skills/eas-app-stores
 ref: main
 docsUrl: "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-app-stores"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Build & phát hành App Store bằng Expo EAS"
     summary: "Build và gửi ứng dụng iOS/Android bằng Expo EAS lên TestFlight, App Store và Google Play, bao gồm cấu hình ký số và quy trình phát hành."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

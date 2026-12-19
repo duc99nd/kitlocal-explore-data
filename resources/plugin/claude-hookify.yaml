@@ -22,6 +22,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -60,3 +61,7 @@ i18n:
   vi:
     title: Claude Hookify (Quy tắc Hook)
     summary: Plugin chính thức của Anthropic giúp tạo và quản lý các quy tắc kiểm soát PreToolUse, PostToolUse, Stop và UserPromptSubmit trong Claude Code mà không cần viết tay script hook.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

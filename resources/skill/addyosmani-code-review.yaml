@@ -11,7 +11,7 @@ repoUrl: "https://github.com/addyosmani/agent-skills"
 path: skills/code-review-and-quality
 ref: main
 docsUrl: "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/addyosmani/agent-skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/addyosmani/agent-skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-07
 editorialUpdatedAt: 2026-12-07
 conditions:
@@ -33,3 +33,7 @@ i18n:
   vi:
     title: "Review mã nguồn đa chiều (Addy Osmani)"
     summary: "Skill review code đa chiều của Addy Osmani giúp đánh giá pull request, diff dán trực tiếp và mã do người hoặc agent viết trước khi merge."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

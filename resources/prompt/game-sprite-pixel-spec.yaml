@@ -73,3 +73,11 @@ i18n:
     title: Đặc tả sprite sheet pixel-art và lưới khung hình hoạt ảnh đồng bộ
     summary: Quy định chính xác kích thước ô lưới, bảng màu, điểm neo và số khung
       hình từng trạng thái cho game 2D pixel-art.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

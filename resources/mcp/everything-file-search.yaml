@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Voidtools Everything Instant Search MCP
     summary: Servidor MCP de búsqueda instantánea en Windows impulsado por voidtools Everything SDK para localizar archivos entre millones de rutas en milisegundos.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

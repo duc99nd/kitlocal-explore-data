@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "OpenAI Agents SDK (Python)"
     summary: "Framework Python gọn nhẹ của OpenAI để xây quy trình nhiều agent."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

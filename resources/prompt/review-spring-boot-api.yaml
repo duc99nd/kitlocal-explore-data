@@ -59,3 +59,11 @@ i18n:
   vi:
     title: "Review một REST API Spring Boot"
     summary: "Prompt review có cấu trúc cho controller và service Spring Boot: kiểm tra thiết kế API, validation, xử lý lỗi, bảo mật và hiệu năng, trả về phát hiện xếp theo mức độ nghiêm trọng."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

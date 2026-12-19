@@ -39,3 +39,7 @@ i18n:
   vi:
     title: "Cấu hình OpenAI Codex (.codex/config.toml)"
     summary: "Tệp khởi đầu .codex/config.toml thiết lập chính sách phê duyệt lệnh, sandbox, profile review chỉ đọc và MCP server stdio cho Codex CLI."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

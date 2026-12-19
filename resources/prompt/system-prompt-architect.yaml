@@ -77,3 +77,11 @@ i18n:
   vi:
     title: "Kiến trúc System Prompt chuẩn production kèm hàng rào bảo vệ"
     summary: "Thiết kế system prompt rõ ranh giới vai trò, chống prompt injection, kỷ luật gọi tool và chuẩn hóa định dạng đầu ra cho agent thực chiến."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

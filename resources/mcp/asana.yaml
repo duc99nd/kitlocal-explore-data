@@ -41,3 +41,10 @@ i18n:
   es:
     title: Asana MCP Server
     summary: "Servidor MCP oficial alojado por Asana que brinda a los asistentes acceso estructurado al Work Graph: tareas, proyectos, secciones y portafolios."
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.asana.com/v2/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

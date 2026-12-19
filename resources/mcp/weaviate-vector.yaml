@@ -45,3 +45,9 @@ i18n:
   es:
     title: Weaviate Vector Database MCP
     summary: Servidor MCP oficial de Weaviate que conecta clientes de IA a colecciones Weaviate para búsqueda semántica híbrida, recuperación de objetos y RAG multi-tenant.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://docs.weaviate.io/weaviate/configuration/mcp"
+fieldEvidence:
+  runtime: client-config

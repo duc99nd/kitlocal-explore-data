@@ -49,3 +49,9 @@ i18n:
   es:
     title: Binance Exchange MCP Server
     summary: "Servidor MCP para datos de mercado de Binance: tickers spot y futuros, libros de órdenes y flujos de cuenta de trading autenticados."
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

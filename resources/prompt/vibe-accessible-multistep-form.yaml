@@ -89,3 +89,11 @@ i18n:
   vi:
     title: Thiết kế biểu mẫu nhiều bước dễ tiếp cận
     summary: Xác định bước nhập, kiểm tra dữ liệu, tiêu điểm và cách xử lý lỗi ở máy khách lẫn máy chủ.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

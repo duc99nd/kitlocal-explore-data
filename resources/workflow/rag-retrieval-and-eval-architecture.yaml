@@ -74,3 +74,7 @@ i18n:
         "evalThresholds": { "recallAt5": 0.85, "citationFaithfulness": 0.92 }
       }
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

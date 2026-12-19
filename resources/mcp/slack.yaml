@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/modelcontextprotocol/servers/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -58,3 +59,9 @@ i18n:
   es:
     title: Slack MCP Server
     summary: Integración MCP para leer canales de Slack, contexto de hilos e historial del espacio de trabajo para resumir conversaciones o redactar respuestas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

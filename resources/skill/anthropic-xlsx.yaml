@@ -10,7 +10,7 @@ repoUrl: "https://github.com/anthropics/skills"
 path: skills/xlsx
 ref: main
 docsUrl: "https://github.com/anthropics/skills/tree/main/skills/xlsx"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/xlsx/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/anthropics/skills/blob/main/skills/xlsx/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Xử lý bảng tính Excel (.xlsx) từ Anthropic"
     summary: "Kỹ năng chính thức của Anthropic để tạo, kiểm tra và chỉnh sửa tệp Excel `.xlsx` với công thức động, biểu đồ, định dạng và rà soát lỗi công thức."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

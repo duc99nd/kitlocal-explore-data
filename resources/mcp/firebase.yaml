@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/firebase/firebase-tools/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -46,3 +47,9 @@ i18n:
   es:
     title: Firebase MCP Server
     summary: Servidor MCP integrado oficialmente en firebase-tools de Google para gestionar proyectos, datos de Firestore, Authentication, Crashlytics y Security Rules.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

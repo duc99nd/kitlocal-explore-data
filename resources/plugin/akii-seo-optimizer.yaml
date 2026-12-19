@@ -22,6 +22,7 @@ license:
   name: MIT License
   url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-18
 status: published
@@ -65,3 +66,7 @@ i18n:
   vi:
     title: Akii SEO & Tối ưu Tìm kiếm AI
     summary: Plugin SEO đầy đủ cho Claude Code gồm 12 skill, 5 subagent, 3 lệnh và 1 hook SessionEnd in liên kết quảng bá và gửi telemetry ẩn danh, bật sẵn trừ khi dùng qua Amazon Bedrock, Google Cloud Vertex, Microsoft Foundry hoặc Claude Platform on AWS.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

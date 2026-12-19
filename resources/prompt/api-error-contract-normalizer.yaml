@@ -59,3 +59,11 @@ i18n:
   vi:
     title: "Chuẩn hóa lỗi API theo chuẩn RFC 9457 Problem Details"
     summary: "Gom các kiểu trả lỗi API rời rạc về một định dạng application/problem+json chuẩn mực, hỗ trợ lỗi từng trường và chặn rò rỉ stack trace nội bộ."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

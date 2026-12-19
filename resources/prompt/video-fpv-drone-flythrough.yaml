@@ -106,3 +106,11 @@ i18n:
   vi:
     title: Cảnh FPV bay xuyên không gian trong một cú máy
     summary: Mô tả đường máy liền mạch qua không gian, có điểm xuyên cảnh và thay đổi tốc độ rõ ràng.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

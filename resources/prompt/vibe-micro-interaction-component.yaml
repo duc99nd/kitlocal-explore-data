@@ -90,3 +90,11 @@ i18n:
     title: Thành phần tương tác hỗ trợ giảm chuyển động
     summary: Thiết kế tương tác nhỏ dùng được bằng bàn phím, giữ tiêu điểm và có phản hồi tĩnh khi giảm
       chuyển động.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

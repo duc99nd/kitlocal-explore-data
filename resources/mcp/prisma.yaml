@@ -42,3 +42,10 @@ i18n:
   es:
     title: Prisma MCP Server
     summary: Servidor MCP oficial de Prisma para trabajar con bases de datos Prisma Postgres, migraciones de esquema, respaldos y proyectos de Prisma Platform.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.prisma.io/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

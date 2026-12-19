@@ -80,3 +80,7 @@ body: |-
     "requiredStates": ["loading", "empty", "error", "overflow-scroll"]
   }
   ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

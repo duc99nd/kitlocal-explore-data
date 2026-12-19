@@ -22,3 +22,13 @@ i18n:
   vi:
     title: "Crush"
     summary: "Coding agent AI trong terminal của Charm, có giao diện chỉn chu và hỗ trợ nhiều mô hình."
+pricing:
+  model: freemium
+  evidenceUrl: "https://github.com/charmbracelet/crush"
+  checkedAt: "2026-12-04"
+  note: "Source-available (FSL-1.1-MIT) CLI free to run locally with your own model API keys or routers, with optional hosted cloud options."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

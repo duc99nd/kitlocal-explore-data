@@ -10,7 +10,7 @@ repoUrl: "https://github.com/stripe/ai"
 path: providers/agent-plugins/plugin/skills/stripe-apps
 ref: main
 docsUrl: "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-apps"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Stripe Apps & Tiện ích Dashboard"
     summary: "Xây dựng, cấu hình và review tiện ích mở rộng giao diện Stripe Dashboard bằng `@stripe/ui-extension-sdk`, `stripe-app.yaml` và Stripe CLI."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

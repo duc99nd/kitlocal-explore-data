@@ -24,6 +24,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -100,3 +101,8 @@ tools:
   - name: evaluate_script
     access: exec
     note: Execute a JavaScript function inside the selected page.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry

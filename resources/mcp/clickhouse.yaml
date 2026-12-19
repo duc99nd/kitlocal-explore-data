@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/ClickHouse/mcp-clickhouse/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 related:
@@ -59,3 +60,9 @@ i18n:
   es:
     title: ClickHouse MCP Server
     summary: Servidor MCP oficial de ClickHouse para inspeccionar bases de datos y esquemas de tablas y ejecutar consultas analíticas SELECT de solo lectura.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

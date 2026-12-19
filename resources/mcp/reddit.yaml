@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,6 @@ i18n:
   es:
     title: Reddit Discussions & Research MCP
     summary: Servidor MCP para obtener publicaciones en tendencia de subreddits, árboles completos de comentarios y sentimiento comunitario para investigación de producto.
+pricing:
+  model: unknown
+runtime: unknown

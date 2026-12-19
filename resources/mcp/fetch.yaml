@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/modelcontextprotocol/servers/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -51,3 +52,9 @@ tools:
   - name: fetch
     access: read
     note: "Fetch a public URL and extract content as markdown (readOnlyHint: true)."
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

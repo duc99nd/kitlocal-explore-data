@@ -69,3 +69,11 @@ i18n:
     title: Thiết lập tiêu chuẩn chống nội dung mỏng cho trang danh mục tự động
     summary: Đặt ngưỡng kiểm định chất lượng nội dung tối thiểu trước khi cho phép
       trang bộ sưu tập hoặc trang thẻ được lập chỉ mục.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

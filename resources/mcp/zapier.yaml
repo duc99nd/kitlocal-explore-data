@@ -47,3 +47,10 @@ i18n:
   es:
     title: Zapier MCP Server
     summary: Gateway MCP oficial alojado por Zapier que expone acciones configuradas en miles de apps SaaS sin compartir claves API individuales con el modelo.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.zapier.com/api/v1/connect"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

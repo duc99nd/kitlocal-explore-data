@@ -72,3 +72,11 @@ i18n:
     title: Thiết kế bảng hiệu ứng âm thanh (SFX) và phản hồi UI đồng bộ cho game
     summary: Lập danh sách âm thanh chiến đấu, UI và môi trường kèm dải tần, độ dài
       tối đa, số biến thể tránh nhàm tai và mức ưu tiên.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -23,6 +23,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/anthropics/claude-plugins-official/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-03
 editorialUpdatedAt: 2026-12-03
 status: published
@@ -57,3 +58,7 @@ i18n:
   vi:
     title: Bộ Review PR cho Claude Code
     summary: Gói review mã chính thức của Anthropic gồm 6 subagent chuyên biệt và 1 lệnh review về xử lý lỗi, thiết kế kiểu dữ liệu, độ phủ kiểm thử, comment và đơn giản hóa mã.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

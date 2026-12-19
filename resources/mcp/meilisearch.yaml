@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,6 @@ i18n:
   es:
     title: Meilisearch MCP Server
     summary: Servidor MCP oficial de Meilisearch para gestionar índices de búsqueda, ajustar reglas de ranking, consultar documentos e inspeccionar tareas de indexación.
+pricing:
+  model: unknown
+runtime: unknown

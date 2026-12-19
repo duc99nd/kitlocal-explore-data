@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,8 @@ i18n:
   es:
     title: Google Ads Official MCP Server
     summary: Servidor MCP oficial de Google Ads para ejecutar consultas GAQL de solo lectura sobre campañas, grupos de anuncios, palabras clave y métricas de conversión.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

@@ -31,3 +31,7 @@ i18n:
   vi:
     title: "Mẫu pull request"
     summary: "Mẫu pull request hỏi rõ mục đích, phạm vi, cách kiểm chứng và rủi ro để buổi review bắt đầu với đúng ngữ cảnh."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

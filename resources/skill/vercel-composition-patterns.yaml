@@ -10,7 +10,7 @@ repoUrl: "https://github.com/vercel-labs/agent-skills"
 path: skills/composition-patterns
 ref: main
 docsUrl: "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Vercel Composition Patterns"
     summary: "Hướng dẫn thiết kế API component React linh hoạt bằng compound components, context provider và mẫu React 19 thay cho hàng loạt prop boolean."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

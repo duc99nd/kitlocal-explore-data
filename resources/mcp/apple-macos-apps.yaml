@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Apple macOS Native Apps MCP
     summary: Suite MCP local para macOS que conecta asistentes de IA de forma nativa con Apple Notes, Recordatorios, Calendario, Mail, Mensajes y Contactos.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

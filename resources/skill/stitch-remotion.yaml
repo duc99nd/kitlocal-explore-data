@@ -21,6 +21,7 @@ license:
   name: Apache-2.0
   url: https://github.com/google-labs-code/stitch-skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Dựng video giới thiệu bằng Remotion
     summary: Dựng video giới thiệu từ chuỗi màn hình UI, có bảng chỉ dẫn cắt cảnh,
       chuyển điểm nhấn và thêm phụ đề.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

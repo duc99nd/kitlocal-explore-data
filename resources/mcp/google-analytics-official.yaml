@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Google Analytics 4 Official MCP
     summary: Servidor MCP oficial de Google Analytics que conecta asistentes de IA con propiedades GA4, informes en tiempo real, dimensiones personalizadas y embudos.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

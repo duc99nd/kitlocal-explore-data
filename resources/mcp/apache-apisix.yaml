@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,8 @@ i18n:
   es:
     title: Apache APISIX Gateway MCP
     summary: Servidor MCP oficial de Apache APISIX para conectar asistentes de IA con rutas de API gateway, upstreams, plugins de rate limiting y certificados SSL.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

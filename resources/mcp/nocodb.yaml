@@ -49,3 +49,9 @@ i18n:
   es:
     title: NocoDB Open-Source Airtable MCP
     summary: Servidor MCP para espacios NocoDB autoalojados que permite leer, crear, actualizar y filtrar registros en tablas relacionales.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

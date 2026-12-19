@@ -48,3 +48,9 @@ i18n:
   es:
     title: ClickUp Workspace MCP Server
     summary: Servidor MCP open-source de ClickUp que conecta agentes de código con espacios, carpetas, listas, tareas, comentarios y registro de tiempo.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

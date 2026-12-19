@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "Model Context Protocol", url: "https://github.com/modelcontextprotocol" }
 sourceUrl: "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
 docsUrl: "https://github.com/modelcontextprotocol/servers"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-git ]
@@ -103,3 +103,9 @@ tools:
   - name: list_allowed_directories
     access: read
     note: List directories this server is allowed to access.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

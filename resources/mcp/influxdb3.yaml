@@ -45,3 +45,10 @@ i18n:
   es:
     title: InfluxDB 3 Time-Series MCP
     summary: Servidor MCP oficial de InfluxData para InfluxDB 3 que permite consultar series temporales, inspeccionar buckets y analizar datos de IoT o métricas.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://archestra.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

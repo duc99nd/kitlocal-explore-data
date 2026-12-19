@@ -63,3 +63,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Long transactions holding DB connections:** Avoid network or external HTTP calls inside `@Transactional` service methods.
   - **Entity exposure in controllers:** Map JPA entities to explicit request/response DTOs with Bean Validation annotations.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

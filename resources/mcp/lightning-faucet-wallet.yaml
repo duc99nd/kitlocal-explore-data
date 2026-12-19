@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Lightning Faucet Bitcoin Wallet MCP
     summary: Servidor MCP que otorga a los agentes una cartera Bitcoin Lightning acotada para enviar, recibir y verificar micropagos con límites de gasto.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://lightningfaucet.com/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

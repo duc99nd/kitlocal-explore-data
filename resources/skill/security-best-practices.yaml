@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/security-best-practices
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/security-best-practices/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/security-best-practices/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "Security Best Practices Review"
     summary: "Quy trình rà soát bảo mật theo ngôn ngữ và framework cho Python, JavaScript/TypeScript và Go theo nguyên tắc an toàn mặc định."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

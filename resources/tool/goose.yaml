@@ -9,7 +9,7 @@ publisher: { name: "Agentic AI Foundation (Goose)", url: "https://github.com/aai
 sourceUrl: "https://github.com/aaif-goose/goose"
 websiteUrl: "https://goose-docs.ai/"
 docsUrl: "https://goose-docs.ai/docs/quickstart/"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/aaif-goose/goose/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/aaif-goose/goose/blob/main/LICENSE", source: editorial , openSource: true }
 jobs:
   - Extensible local coding and automation agent powered by MCP servers and user-chosen models
 platforms: [macOS, Linux, Windows, CLI]
@@ -26,3 +26,7 @@ i18n:
   vi:
     title: "Goose"
     summary: "Agent AI cục bộ mã nguồn mở cho CLI và desktop, tự động hóa lập trình, kiểm thử và tác vụ kỹ thuật qua tiện ích mở rộng MCP và nhiều nhà cung cấp LLM."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

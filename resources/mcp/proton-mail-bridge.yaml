@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: Proton Mail Local Bridge MCP
     summary: Servidor MCP y CLI local-first para Proton Mail que se comunica mediante Proton Bridge para que la búsqueda y redacción cifrada no salga de tu máquina.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

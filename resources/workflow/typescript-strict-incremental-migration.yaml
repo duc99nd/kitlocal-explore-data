@@ -82,3 +82,7 @@ i18n:
         "include": ["src/lib/boundaries/**/*.ts", "src/app/api/**/*.ts"]
       }
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

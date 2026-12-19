@@ -89,3 +89,11 @@ i18n:
   vi:
     title: Bảng góc nhìn và biểu cảm nhân vật
     summary: Xác định đặc điểm giữ nguyên ở góc trước, bên, ba phần tư và các ô biểu cảm.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -40,3 +40,7 @@ i18n:
   vi:
     title: "Cấu hình subagent review code chỉ đọc"
     summary: "Mẫu cấu hình subagent chuyên kiểm tra diff về tính đúng đắn, bảo mật và độ phủ test mà không tự ý sửa đổi mã nguồn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

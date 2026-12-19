@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/test-driven-development
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Test-Driven Development"
     summary: "Quy trình red-green-refactor cho agent: luôn viết bài kiểm thử thất bại trước khi cài đặt tính năng hay sửa lỗi."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -10,7 +10,7 @@ repoUrl: "https://github.com/cloudflare/skills"
 path: skills/durable-objects
 ref: main
 docsUrl: "https://github.com/cloudflare/skills/tree/main/skills/durable-objects"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Cloudflare Durable Objects"
     summary: "Xây dựng, gỡ lỗi và rà soát Cloudflare Durable Objects cho trạng thái nhất quán mạnh, WebSockets, lưu trữ SQLite, alarm và điều phối tại biên."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

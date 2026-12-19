@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/pinecone-io/pinecone-mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -56,3 +57,9 @@ i18n:
   es:
     title: Pinecone MCP Server
     summary: Servidor MCP oficial de Pinecone para consultar documentación, inspeccionar índices vectoriales, insertar registros y ejecutar búsquedas por similitud.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

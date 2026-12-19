@@ -64,3 +64,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Hardcoded hex values:** Map Figma fills to existing semantic CSS variables (`bg-surface`, `text-text-primary`) rather than raw hex literals.
   - **Desktop-only mockups:** Explicitly verify 375px–390px mobile wrapping and keyboard focus order alongside the desktop frame.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,6 @@ i18n:
   es:
     title: GitMCP Remote Docs Server
     summary: Servidor MCP remoto gratuito y open-source que convierte cualquier repositorio de GitHub o sitio GitHub Pages en documentación actualizada libre de alucinaciones.
+pricing:
+  model: unknown
+runtime: unknown

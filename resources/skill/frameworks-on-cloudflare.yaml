@@ -10,7 +10,7 @@ repoUrl: "https://github.com/cloudflare/skills"
 path: skills/frameworks-on-cloudflare
 ref: main
 docsUrl: "https://github.com/cloudflare/skills/tree/main/skills/frameworks-on-cloudflare"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/cloudflare/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Web Frameworks trên Cloudflare"
     summary: "Xây dựng, chuyển đổi và triển khai Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono và SPA lên Cloudflare Workers chuẩn cấu hình."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

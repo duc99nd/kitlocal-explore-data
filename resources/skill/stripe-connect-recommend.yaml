@@ -10,7 +10,7 @@ repoUrl: "https://github.com/stripe/ai"
 path: providers/agent-plugins/plugin/skills/connect-recommend
 ref: main
 docsUrl: "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/connect-recommend"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/stripe/ai/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Kiến trúc Stripe Connect cho Marketplace"
     summary: "Chọn đúng loại tài khoản Stripe Connect, luồng thu phí (Direct, Destination, Separate), onboarding và chi trả cho nền tảng marketplace/SaaS."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

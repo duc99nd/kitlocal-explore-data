@@ -77,3 +77,11 @@ i18n:
     title: Chuyển kịch bản thành storyboard chia nhịp thời gian và bảng cảnh quay
     summary: Phân rã kịch bản thành danh sách cảnh quay theo giây, ghi chú chuyển
       cảnh, nhịp âm thanh và tài nguyên dự phòng.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

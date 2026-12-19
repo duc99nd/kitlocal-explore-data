@@ -86,3 +86,7 @@ body: |-
     }
   }
   ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

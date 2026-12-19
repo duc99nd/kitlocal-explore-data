@@ -21,6 +21,7 @@ license:
   name: MIT License
   url: https://github.com/stripe/ai/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -43,3 +44,9 @@ i18n:
   de:
     title: Offizieller Stripe MCP-Server
     summary: Stripes MCP-Server mit Tools zum Arbeiten mit Kunden, Produkten und Zahlungen in Stripe.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.stripe.com/"
+fieldEvidence:
+  runtime: registry

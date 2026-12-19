@@ -10,7 +10,7 @@ repoUrl: "https://github.com/supabase/agent-skills"
 path: skills/supabase-postgres-best-practices
 ref: main
 docsUrl: "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/supabase/agent-skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/supabase/agent-skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Thực hành chuẩn Postgres từ Supabase"
     summary: "Quy tắc thiết kế schema PostgreSQL, đánh chỉ mục, bảo mật RLS, migration, pgvector, connection pooling và tối ưu truy vấn do Supabase duy trì."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

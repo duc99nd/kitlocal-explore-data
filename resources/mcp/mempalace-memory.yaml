@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: MemPalace Open AI Memory MCP
     summary: Sistema open-source de memoria para IA de alto rendimiento y servidor MCP que ofrece memoria estructurada local-first a largo plazo entre sesiones y agentes.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mempalaceofficial.com/reference/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

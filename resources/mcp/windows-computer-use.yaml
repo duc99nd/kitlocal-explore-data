@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Windows-MCP Computer Use Server
     summary: Servidor MCP líder de automatización de escritorio Windows que permite inspeccionar árboles de UI, controlar apps nativas, ejecutar PowerShell y automatizar tareas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

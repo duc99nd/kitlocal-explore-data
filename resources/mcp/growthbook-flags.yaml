@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: GrowthBook Feature Flags & A/B MCP
     summary: Servidor MCP oficial de GrowthBook para crear feature flags, inspeccionar resultados de experimentos A/B, revisar entornos y generar hooks tipados de SDK.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

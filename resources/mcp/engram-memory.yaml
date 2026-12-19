@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Engram Agent-Agnostic Memory MCP
     summary: Servidor MCP rápido en un solo binario Go respaldado por SQLite FTS5 que comparte memoria persistente entre Claude Code, OpenCode, Gemini CLI, Codex y VS Code.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

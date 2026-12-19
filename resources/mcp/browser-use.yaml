@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: Browser Use Agent MCP
     summary: Infraestructura líder open-source de automatización de navegadores con modo servidor MCP nativo para navegar sitios, completar formularios y ejecutar tareas web.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://api.browser-use.com/v3/mcp"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

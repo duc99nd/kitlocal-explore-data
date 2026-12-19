@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: AntV 25+ Visual Charts MCP
     summary: "Servidor MCP oficial de visualización de AntV capaz de generar más de 25 tipos de gráficos: líneas, barras, Sankey, treemap, radar, embudo, mapas mentales y mapas geográficos."
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

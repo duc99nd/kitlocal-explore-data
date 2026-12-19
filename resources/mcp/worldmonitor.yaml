@@ -25,6 +25,7 @@ docsUrl: https://github.com/koala73/worldmonitor
 license:
   spdxId: AGPL-3.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: WorldMonitor Global Intelligence MCP
     summary: Panel open-source de inteligencia global en tiempo real, API REST y servidor MCP que agrega fuentes geopolíticas, de infraestructura, mercados e interrupciones.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://worldmonitor.app/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

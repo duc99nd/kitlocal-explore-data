@@ -52,3 +52,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Bloated SKILL.md:** Keep the root `SKILL.md` focused on triggers, workflow steps, and guardrails; offload long templates or reference specs into subfiles.
   - **Missing negative tests:** Verify the skill does not hijack unrelated prompts with overlapping keywords.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

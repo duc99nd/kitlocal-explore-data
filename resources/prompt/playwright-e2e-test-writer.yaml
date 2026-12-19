@@ -67,3 +67,11 @@ i18n:
   vi:
     title: "Viết Playwright E2E test bền vững bằng bộ chọn chuẩn trợ năng"
     summary: "Sinh file test Playwright TypeScript ổn định với locator getByRole/getByLabel, web-first assertions, bắt lỗi console và kiểm tra responsive."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

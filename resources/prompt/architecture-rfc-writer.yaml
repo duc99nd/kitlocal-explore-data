@@ -61,3 +61,11 @@ i18n:
   vi:
     title: "Soạn thảo tài liệu RFC & Thiết kế kỹ thuật súc tích"
     summary: "Cấu trúc bản đề xuất kỹ thuật gồm bối cảnh, mục tiêu & phi-mục-tiêu, bảng so sánh phương án thay thế, kịch bản lỗi và kế hoạch triển khai theo pha."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

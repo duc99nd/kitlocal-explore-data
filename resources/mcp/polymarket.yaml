@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: Polymarket Prediction Markets MCP
     summary: Servidor MCP para los mercados de predicción de Polymarket que permite explorar mercados activos, analizar probabilidades implícitas, libros de órdenes y posiciones.
+pricing:
+  model: unknown
+runtime: unknown

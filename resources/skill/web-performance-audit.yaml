@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/addyosmani/web-quality-skills/blob/main/skills/performance/SKILL.md
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -33,3 +34,7 @@ i18n:
     title: Kiểm tra hiệu năng web
     summary: Dùng số đo tải trang và tương tác để ưu tiên các thay đổi có thể cải
       thiện một trang tải chậm.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

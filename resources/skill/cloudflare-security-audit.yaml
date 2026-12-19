@@ -10,7 +10,7 @@ repoUrl: "https://github.com/cloudflare/security-audit-skill"
 path: skills/security-audit
 ref: main
 docsUrl: "https://github.com/cloudflare/security-audit-skill/tree/main/skills/security-audit"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/cloudflare/security-audit-skill/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/cloudflare/security-audit-skill/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Cloudflare Security Audit"
     summary: "Hướng dẫn bảo mật và rà soát lỗ hổng có hệ thống cho codebase, API, dịch vụ, công cụ CLI và daemon theo các bước kiểm tra tập trung rủi ro."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

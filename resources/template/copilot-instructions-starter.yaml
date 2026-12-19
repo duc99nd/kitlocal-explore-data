@@ -39,3 +39,7 @@ i18n:
   vi:
     title: "Hướng dẫn GitHub Copilot cấp repo (.github/copilot-instructions.md)"
     summary: "Mẫu .github/copilot-instructions.md toàn repo giúp GitHub Copilot Coding Agent và chat trên IDE nắm rõ cấu trúc, lệnh kiểm tra và ranh giới bảo mật."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

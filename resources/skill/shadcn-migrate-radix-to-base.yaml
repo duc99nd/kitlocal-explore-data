@@ -10,7 +10,7 @@ repoUrl: "https://github.com/shadcn-ui/ui"
 path: skills/migrate-radix-to-base
 ref: main
 docsUrl: "https://github.com/shadcn-ui/ui/tree/main/skills/migrate-radix-to-base"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Chuyển đổi shadcn/ui từ Radix sang Base UI"
     summary: "Kỹ năng chính thức từ shadcn/ui giúp chuyển đổi component React và primitive từ Radix UI sang Base UI gọn gàng, giữ nguyên khả năng tiếp cận."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

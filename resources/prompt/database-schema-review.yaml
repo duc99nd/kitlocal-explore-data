@@ -46,3 +46,11 @@ i18n:
   vi:
     title: "Review lược đồ cơ sở dữ liệu và độ an toàn zero-downtime khi migrate"
     summary: "Kiểm tra script migration SQL về nguy cơ khóa bảng, xung đột khi rolling deploy, thiếu chỉ mục khóa ngoại và đề xuất lộ trình expand-and-contract."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

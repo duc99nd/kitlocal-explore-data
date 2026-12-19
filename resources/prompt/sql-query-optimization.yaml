@@ -55,3 +55,11 @@ i18n:
   vi:
     title: "Tối ưu truy vấn SQL và đề xuất chỉ mục"
     summary: "Phân tích truy vấn SQL cùng lược đồ bảng hoặc EXPLAIN để tìm quét toàn bảng, thiếu chỉ mục tổng hợp, rủi ro khóa và đề xuất viết lại an toàn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

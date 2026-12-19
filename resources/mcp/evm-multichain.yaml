@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: EVM Multi-Chain MCP Server
     summary: Servidor MCP EVM multicadena compatible con más de 30 redes Ethereum para leer contratos inteligentes, nombres ENS, saldos ERC-20/NFT y transacciones.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

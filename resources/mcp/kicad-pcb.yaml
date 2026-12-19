@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: KiCAD PCB & Electronics MCP
     summary: Servidor MCP para KiCAD EDA que permite inspeccionar esquemáticos, ubicar footprints, enrutar capas de PCB, ejecutar reglas DRC y exportar archivos de fabricación.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

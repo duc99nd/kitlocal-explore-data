@@ -26,6 +26,7 @@ license:
   spdxId: BSD-3-Clause
   name: BSD 3-Clause "New" or "Revised" License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,10 @@ i18n:
   es:
     title: Jupyter Notebook MCP Server
     summary: Servidor MCP en tiempo real para Jupyter que permite inspeccionar, editar y ejecutar celdas de código o Markdown dentro de notebooks JupyterLab activos.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://jupyter-mcp-server.datalayer.tech/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

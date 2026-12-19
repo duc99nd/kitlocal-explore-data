@@ -35,3 +35,7 @@ i18n:
   vi:
     title: "Architecture decision record (ADR)"
     summary: "ADR gọn ghi lại bối cảnh, các phương án đã xét, quyết định và hệ quả để người đọc sau biết vì sao."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

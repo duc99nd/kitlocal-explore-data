@@ -45,3 +45,11 @@ i18n:
   vi:
     title: "Kiểm tra thay đổi gây vỡ tương thích (breaking change) của API"
     summary: "So sánh diff lược đồ hoặc hợp đồng API để phát hiện thay đổi làm hỏng client cũ, đánh giá SemVer và đề xuất lộ trình nâng cấp không gián đoạn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

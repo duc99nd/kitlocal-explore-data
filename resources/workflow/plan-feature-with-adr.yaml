@@ -62,3 +62,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Skipping rejected alternatives:** Recording *why* an option was rejected prevents future teammates or agents from re-proposing the same dead end.
   - **Vague acceptance criteria:** Tie every milestone to an exact command, route, or automated test assertion.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

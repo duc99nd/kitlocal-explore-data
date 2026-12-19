@@ -13,7 +13,7 @@ useCases:
 publisher: { name: "Model Context Protocol", url: "https://github.com/modelcontextprotocol" }
 sourceUrl: "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
 docsUrl: "https://github.com/modelcontextprotocol/servers"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related: [ mcp-sequential-thinking ]
@@ -72,3 +72,9 @@ tools:
   - name: open_nodes
     access: read
     note: Retrieve specific nodes by name.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

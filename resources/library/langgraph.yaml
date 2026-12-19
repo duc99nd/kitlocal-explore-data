@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "LangGraph"
     summary: "Framework điều phối mức thấp để xây agent có trạng thái, chạy lâu dưới dạng đồ thị."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

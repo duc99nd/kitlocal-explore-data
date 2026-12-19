@@ -42,3 +42,7 @@ i18n:
   vi:
     title: "GEMINI.md khởi đầu cho ngữ cảnh dự án"
     summary: "Tệp hướng dẫn GEMINI.md ngắn gọn cho Gemini CLI mô tả lệnh kiểm tra dự án, ranh giới kiến trúc và yêu cầu xác minh."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

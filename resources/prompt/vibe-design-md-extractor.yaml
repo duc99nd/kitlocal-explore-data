@@ -119,3 +119,11 @@ i18n:
   vi:
     title: Trích xuất DESIGN.md từ tài liệu tham chiếu
     summary: Đặt tên token từ chi tiết thiết kế quan sát được và đánh dấu các tương tác còn thiếu bằng chứng.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -25,6 +25,7 @@ docsUrl: https://github.com/DayuanJiang/next-ai-draw-io
 license:
   spdxId: Apache-2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -50,3 +51,8 @@ i18n:
   es:
     title: Next AI Draw.io Diagram MCP
     summary: Herramienta muy popular de diagramación con IA y servidor MCP para crear, editar y exportar diagramas de arquitectura, flujos y topologías cloud en draw.io.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

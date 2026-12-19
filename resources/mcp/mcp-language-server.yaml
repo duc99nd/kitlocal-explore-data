@@ -26,6 +26,7 @@ license:
   spdxId: BSD-3-Clause
   name: BSD 3-Clause "New" or "Revised" License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: MCP Language Server (Puente LSP)
     summary: Puente MCP ligero en Go hacia servidores de lenguaje nativos (gopls, pyright, typescript-language-server, rust-analyzer) para definiciones, referencias y diagnósticos.
+pricing:
+  model: unknown
+runtime: unknown

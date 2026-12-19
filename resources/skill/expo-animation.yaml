@@ -10,7 +10,7 @@ repoUrl: "https://github.com/expo/skills"
 path: plugins/expo/skills/expo-animation
 ref: main
 docsUrl: "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-animation"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/expo/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Animation cho Expo & React Native"
     summary: "Thiết kế chuyển động mượt mà cho React Native và Expo bằng cách chọn đúng primitive chạy trên UI thread, tương tác cử chỉ và vật lý spring."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

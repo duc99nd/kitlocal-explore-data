@@ -85,3 +85,11 @@ i18n:
   vi:
     title: Hiệu ứng mở logo bằng SVG hoặc Lottie
     summary: Tạo hiệu ứng cho biểu trưng tự thiết kế với nhịp ngắn và trạng thái tĩnh khi giảm chuyển động.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

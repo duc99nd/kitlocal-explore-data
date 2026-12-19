@@ -67,3 +67,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Missing preview env parity:** Confirm preview deployments use isolated staging secrets rather than production credentials or empty fallbacks.
   - **Untested edge runtime limits:** Check bundle size and Node-only API usage before targeting edge isolates.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

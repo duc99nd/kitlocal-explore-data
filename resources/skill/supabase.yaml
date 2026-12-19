@@ -10,7 +10,7 @@ repoUrl: "https://github.com/supabase/agent-skills"
 path: skills/supabase
 ref: main
 docsUrl: "https://github.com/supabase/agent-skills/tree/main/skills/supabase"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/supabase/agent-skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/supabase/agent-skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -47,3 +47,7 @@ i18n:
   de:
     title: Offizieller Supabase Agent Skill
     summary: Offizieller Supabase-Leitfaden für Datenbank, Auth, RLS, Edge Functions, Storage, Realtime, SSR-Integration, CLI-Migrationen und Live-Log-Analyse.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

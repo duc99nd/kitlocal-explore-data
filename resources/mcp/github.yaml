@@ -9,7 +9,7 @@ tags: [ github, repositories, issues, pull-requests ]
 topics: [ agent-building, code-review ]
 publisher: { name: GitHub, url: "https://github.com/github" }
 docsUrl: "https://github.com/github/github-mcp-server"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/github/github-mcp-server/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/github/github-mcp-server/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: [ prompt-pr-description ]
@@ -80,3 +80,10 @@ tools:
   - name: merge_pull_request
     access: write
     note: Merge an open pull request.
+pricing:
+  model: unknown
+runtime: hybrid
+remoteEndpoint: "https://api.githubcopilot.com/mcp/"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: editorial

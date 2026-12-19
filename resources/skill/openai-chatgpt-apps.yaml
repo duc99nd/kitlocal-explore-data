@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/chatgpt-apps
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "ChatGPT Apps SDK & Widget MCP"
     summary: "Xây dựng, khởi tạo và gỡ lỗi ứng dụng ChatGPT Apps SDK kết hợp MCP server với giao diện widget tương tác và lược đồ công cụ chuẩn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

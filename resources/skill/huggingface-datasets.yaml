@@ -10,7 +10,7 @@ repoUrl: "https://github.com/huggingface/skills"
 path: skills/huggingface-datasets
 ref: main
 docsUrl: "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/huggingface/skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Hugging Face Dataset Viewer API"
     summary: "Quy trình tra cứu metadata, phân trang dữ liệu, lọc dòng, xem thống kê và lấy liên kết Parquet qua Dataset Viewer API của Hugging Face."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

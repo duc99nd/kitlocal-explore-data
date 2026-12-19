@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: GitLab MCP Server
     summary: Servidor MCP completo de GitLab con más de 280 herramientas para merge requests, revisiones de código, issues, pipelines CI/CD, wikis e instancias autoalojadas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

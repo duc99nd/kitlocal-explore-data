@@ -80,3 +80,11 @@ i18n:
     title: Chẩn đoán lỗi canonical, hreflang và bẫy crawl trong robots.txt
     summary: Rà soát tham số lọc URL, liên kết đa ngôn ngữ hreflang và sitemap để
       tránh lãng phí ngân sách crawl.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

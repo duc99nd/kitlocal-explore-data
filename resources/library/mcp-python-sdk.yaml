@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "MCP Python SDK"
     summary: "SDK Python do tổ chức Model Context Protocol duy trì: xây MCP server và client bằng Python."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

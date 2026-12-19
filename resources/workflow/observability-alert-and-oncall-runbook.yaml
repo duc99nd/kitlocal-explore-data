@@ -86,3 +86,7 @@ i18n:
                 summary: "Checkout 5xx error burn rate exceeds 2% over 5m"
                 runbook_url: "https://internal.example.com/runbooks/checkout-5xx"
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

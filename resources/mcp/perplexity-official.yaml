@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -40,3 +41,10 @@ i18n:
   es:
     title: Perplexity Sonar Search MCP
     summary: Servidor MCP oficial de Perplexity que conecta clientes de IA con búsqueda web en tiempo real Sonar, respuestas fundamentadas con citas e investigación profunda.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://api.perplexity.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

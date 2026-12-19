@@ -28,6 +28,7 @@ license:
   name: MIT License
   url: https://github.com/auth0/auth0-mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-12-05
 editorialUpdatedAt: 2026-12-05
 related:
@@ -46,3 +47,9 @@ i18n:
   es:
     title: Auth0 MCP Server
     summary: Servidor MCP oficial de Auth0 para inspeccionar y gestionar localmente aplicaciones, resource servers, Actions, logs y configuración del tenant.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

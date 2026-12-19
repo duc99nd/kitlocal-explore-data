@@ -27,6 +27,7 @@ license:
   name: MIT License
   url: https://github.com/twilio-labs/mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Twilio MCP Server
     summary: Servidor MCP oficial de Twilio Labs que conecta agentes a las APIs de Twilio, incluyendo Messaging, Voice, Verify y especificaciones OpenAPI.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

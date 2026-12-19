@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obra/superpowers"
 path: skills/verification-before-completion
 ref: main
 docsUrl: "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obra/superpowers/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Verification Before Completion"
     summary: "Kỷ luật xác minh bằng bằng chứng thực tế trước khi agent tuyên bố hoàn thành: luôn chạy kiểm thử, build và kiểm tra kết quả thật."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

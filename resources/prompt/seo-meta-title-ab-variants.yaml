@@ -77,3 +77,11 @@ i18n:
     title: Viết biến thể thẻ Title và Meta Description chuẩn SEO không giật tít
     summary: Tạo 5 phương án tiêu đề và mô tả ngắn gọn trong giới hạn ký tự, nêu bật
       thông số thật thay vì câu chữ chung chung.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

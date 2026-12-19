@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Octagon Public & Prediction Markets MCP
     summary: Servidor MCP oficial de Octagon AI para consultar reportes de la SEC, transcripciones de resultados, operaciones en mercados privados y mercados de predicción.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

@@ -64,3 +64,11 @@ i18n:
   vi:
     title: "Tối ưu truy vấn SQL từ kết quả EXPLAIN ANALYZE"
     summary: "Chẩn đoán Seq Scan, sai ước lượng số dòng và tràn bộ nhớ sort từ kế hoạch thực thi thật, đề xuất tạo index an toàn và viết lại truy vấn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

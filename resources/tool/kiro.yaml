@@ -24,3 +24,13 @@ i18n:
   vi:
     title: "Kiro"
     summary: "IDE và CLI lập trình agent theo đặc tả (spec-driven) của AWS (kế nhiệm tiện ích IDE Amazon Q Developer), hỗ trợ steering file, hook, ACP và MCP."
+pricing:
+  model: freemium
+  evidenceUrl: "https://kiro.dev/pricing/"
+  checkedAt: "2026-12-03"
+  note: "Free tier with monthly credit allowance; paid Pro, Pro+, Pro Max, and Power plans expand monthly agentic credits (supersedes legacy Amazon Q Developer IDE Pro plans)."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

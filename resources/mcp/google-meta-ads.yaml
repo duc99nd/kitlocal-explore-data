@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,10 @@ i18n:
   es:
     title: Google Ads, Meta Ads & GA4 MCP
     summary: Popular servidor MCP de analítica de marketing que unifica Google Ads, Meta Ads (Facebook/Instagram) y Google Analytics 4 para auditar rendimiento y ROAS.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://connector.get-ryze.ai/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

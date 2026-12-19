@@ -10,7 +10,7 @@ repoUrl: "https://github.com/vercel-labs/agent-skills"
 path: skills/web-design-guidelines
 ref: main
 docsUrl: "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel-labs/agent-skills/blob/main/README.md#license", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Web Design Guidelines"
     summary: "Danh sách kiểm tra giao diện web về khả năng tiếp cận (a11y), điều hướng bàn phím, trạng thái focus và độ bền bố cục."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

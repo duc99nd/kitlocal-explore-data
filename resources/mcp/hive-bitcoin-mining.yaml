@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,9 @@ i18n:
   es:
     title: Hive Mining Telemetry & Swap MCP
     summary: Servidor MCP de telemetría operativa de minería y bróker de swaps atómicos BTC-a-USDC vía Boltz para monitorear rigs y automatizar liquidaciones de tesorería.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://hive-mcp-gateway.onrender.com/mining/mcp"
+fieldEvidence:
+  runtime: registry

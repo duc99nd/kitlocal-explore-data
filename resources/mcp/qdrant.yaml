@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/qdrant/mcp-server-qdrant/blob/master/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -58,3 +59,8 @@ i18n:
   es:
     title: Qdrant MCP Server
     summary: Servidor MCP oficial de Qdrant que añade memoria vectorial semántica y recuperación por similitud sobre colecciones Qdrant con modelos de embeddings configurables.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

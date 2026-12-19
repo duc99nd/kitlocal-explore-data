@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -48,3 +49,9 @@ i18n:
   es:
     title: Engrim Cross-Model Episodic Memory MCP
     summary: Servidor MCP local-first de memoria episódica multimodelo para recordar decisiones, rastros de depuración y preferencias en cualquier cliente LLM.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://glama.ai/mcp"
+fieldEvidence:
+  runtime: client-config

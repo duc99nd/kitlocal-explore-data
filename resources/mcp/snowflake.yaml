@@ -28,6 +28,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/Snowflake-Labs/mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -47,3 +48,9 @@ i18n:
   es:
     title: Snowflake MCP Server
     summary: Servidor MCP oficial de Snowflake Labs que conecta agentes a warehouses Snowflake, Cortex Search, Cortex Analyst y consultas SQL regidas por roles.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

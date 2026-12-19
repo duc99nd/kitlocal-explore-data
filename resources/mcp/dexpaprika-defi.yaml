@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: DexPaprika DEX & DeFi Analytics MCP
     summary: Servidor MCP oficial de CoinPaprika DexPaprika con precios en tiempo real de tokens en DEX, pools de liquidez y volumen de swaps multicadena.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

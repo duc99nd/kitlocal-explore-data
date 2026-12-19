@@ -44,3 +44,11 @@ i18n:
   vi:
     title: "Review lược đồ GraphQL và rủi ro ở resolver"
     summary: "Kiểm tra GraphQL SDL về bẫy nullability, truy vấn N+1, phân trang, cấu trúc Payload mutation và giới hạn độ sâu truy vấn."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -70,4 +70,11 @@ i18n:
   vi:
     title: "Tái cấu trúc TypeScript sang kiểu chặt chẽ không dùng any / !"
     summary: "Loại bỏ any, ép kiểu mù và dấu chấm than (!) bằng type guard từ unknown, discriminated union và kiểm tra exhaustive cho ranh giới dữ liệu."
-
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

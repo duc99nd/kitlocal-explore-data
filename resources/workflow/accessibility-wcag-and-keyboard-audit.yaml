@@ -72,3 +72,7 @@ i18n:
         "requiredChecks": ["keyboard-tab-order", "dialog-escape-restore", "reduced-motion", "dark-light-parity"]
       }
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,9 @@ i18n:
   es:
     title: Metoro Kubernetes eBPF Observability MCP
     summary: Servidor MCP oficial de Metoro que expone métricas de Kubernetes capturadas con eBPF, trazas distribuidas y logs de contenedores para respuesta a incidentes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

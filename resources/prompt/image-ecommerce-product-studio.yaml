@@ -102,3 +102,11 @@ i18n:
   vi:
     title: Yêu cầu ảnh studio cho thương mại điện tử
     summary: Soạn yêu cầu ảnh sản phẩm với góc máy, vật liệu, phản xạ và vùng an toàn khi cắt.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -21,6 +21,7 @@ license:
   name: Apache-2.0
   url: https://github.com/anthropics/claude-plugins-official#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Đề xuất tự động hóa cho Claude Code
     summary: Rà soát công việc lặp lại trong repo và chọn skill, hook hoặc trình kết
       nối Claude Code phù hợp.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

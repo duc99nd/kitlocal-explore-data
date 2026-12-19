@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: HexStrike AI Pentest & Security MCP
     summary: Popular servidor MCP de seguridad ofensiva y defensiva que integra reconocimiento automatizado, verificación de vulnerabilidades y pentesting autorizado para agentes.
+pricing:
+  model: unknown
+runtime: unknown

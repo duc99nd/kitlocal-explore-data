@@ -10,7 +10,7 @@ repoUrl: "https://github.com/obsidianmd/obsidian-skills"
 path: plugins/obsidian/skills/obsidian-cli
 ref: main
 docsUrl: "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-cli"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obsidianmd/obsidian-skills/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/obsidianmd/obsidian-skills/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-12-06
 editorialUpdatedAt: 2026-12-06
 conditions:
@@ -32,3 +32,7 @@ i18n:
   vi:
     title: "Tự động hóa kho ghi chú bằng Obsidian CLI"
     summary: "Kỹ năng chính thức từ Obsidian để đọc, tìm kiếm, tạo và quản lý ghi chú, tác vụ, thuộc tính vault và phát triển plugin qua Obsidian CLI."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

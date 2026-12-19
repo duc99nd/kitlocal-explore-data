@@ -88,3 +88,7 @@ i18n:
         "data": { "customerId": "cus_demo_123", "amountCents": 4900, "currency": "USD" }
       }
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

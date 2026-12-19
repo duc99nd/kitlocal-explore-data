@@ -9,7 +9,7 @@ tags: [ nextjs, devtools, react ]
 topics: [ web-frontend, debugging ]
 publisher: { name: Vercel, url: "https://github.com/vercel" }
 docsUrl: "https://nextjs.org/docs/app/guides/mcp"
-license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel/next-devtools-mcp/blob/main/LICENSE", source: editorial }
+license: { spdxId: MIT, name: "MIT License", url: "https://github.com/vercel/next-devtools-mcp/blob/main/LICENSE", source: editorial , openSource: true }
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: [ prompt-nextjs-boundary-review ]
@@ -53,3 +53,8 @@ tools:
   - name: browser_eval
     access: unknown
     note: Delegate browser automation verification via agent-browser.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry

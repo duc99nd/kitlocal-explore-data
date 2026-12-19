@@ -25,6 +25,7 @@ docsUrl: https://github.com/GLips/Figma-Context-MCP
 license:
   spdxId: MIT
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Framelink Figma Context MCP
     summary: Servidor MCP comunitario estándar de contexto Figma que limpia el ruido de la API de Figma y entrega layout, espaciado, tipografía y tokens claros a agentes de código.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

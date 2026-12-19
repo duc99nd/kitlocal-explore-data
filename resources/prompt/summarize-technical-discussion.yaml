@@ -52,3 +52,11 @@ i18n:
   vi:
     title: "Tóm tắt một cuộc thảo luận kỹ thuật"
     summary: "Cô đọng thread thiết kế hoặc ghi chú họp thành quyết định, câu hỏi mở và đầu việc có người phụ trách, không thêm quyết định chưa ai đưa ra."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

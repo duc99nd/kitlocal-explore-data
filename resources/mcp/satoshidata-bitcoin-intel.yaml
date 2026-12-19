@@ -4,7 +4,7 @@ type: mcp
 title: SatoshiData Bitcoin Intelligence MCP
 summary: Hosted remote Bitcoin entity and wallet intelligence MCP server exposing keyless on-chain attribution, address clustering, and risk-exposure evidence.
 serverName: ai.satoshidata/wallet-intelligence
-requiresAuth: unknown
+requiresAuth: yes
 tags:
   - bitcoin
   - onchain
@@ -44,3 +44,10 @@ i18n:
   es:
     title: SatoshiData Bitcoin Intelligence MCP
     summary: Servidor MCP remoto de inteligencia de entidades y carteras Bitcoin con atribución on-chain sin clave API, agrupamiento de direcciones y análisis de exposición al riesgo.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://satoshidata.ai/mcp/v1/"
+fieldEvidence:
+  runtime: registry
+  requiresAuth: registry

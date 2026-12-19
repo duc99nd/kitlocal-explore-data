@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,9 @@ i18n:
   es:
     title: BLA Blue-Team Defense MCP
     summary: Kit de herramientas MCP open-source para equipos Blue Team que permite investigar alertas, analizar logs y automatizar el triaje defensivo de amenazas.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

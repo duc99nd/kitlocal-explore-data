@@ -21,6 +21,7 @@ license:
   name: Apache-2.0
   url: https://github.com/google-labs-code/stitch-skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Dashboard React từ thiết kế Stitch
     summary: Chuyển thiết kế dashboard sang React và Vite với thành phần tái sử
       dụng, token ngữ nghĩa và trạng thái dữ liệu rõ ràng.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

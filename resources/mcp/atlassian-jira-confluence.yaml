@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -59,3 +60,9 @@ i18n:
   es:
     title: Atlassian Jira & Confluence Open MCP
     summary: Servidor MCP open-source muy utilizado compatible con Atlassian Cloud y despliegues autoalojados de Jira y Confluence Data Center/Server.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

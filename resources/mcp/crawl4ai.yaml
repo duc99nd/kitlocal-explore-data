@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,10 @@ i18n:
   es:
     title: Crawl4AI Web Extraction MCP
     summary: Framework open-source líder en rastreo y extracción web para LLMs con soporte MCP para convertir páginas dinámicas en Markdown limpio y JSON estructurado.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://api.crawl4ai.com/mcp"
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

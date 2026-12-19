@@ -27,6 +27,7 @@ license:
   name: MIT License
   url: https://github.com/Shopify/shopify-ai-toolkit/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -46,3 +47,9 @@ i18n:
   es:
     title: Shopify Dev MCP
     summary: Servidor MCP oficial de Shopify para desarrolladores con consulta en vivo de esquemas GraphQL Admin/Storefront, documentación API y guías de scaffolding.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

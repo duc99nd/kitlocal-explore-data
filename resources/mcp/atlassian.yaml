@@ -22,6 +22,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/atlassian/atlassian-mcp-server/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related: []
@@ -32,3 +33,9 @@ i18n:
   es:
     title: Atlassian MCP Server
     summary: Servidor MCP oficial de Atlassian que conecta un asistente de IA con Jira, Confluence y otros productos del ecosistema Atlassian.
+pricing:
+  model: unknown
+runtime: remote
+remoteEndpoint: "https://mcp.atlassian.com/v2/mcp"
+fieldEvidence:
+  runtime: registry

@@ -114,3 +114,11 @@ i18n:
   vi:
     title: Storyboard phim ngắn bốn cảnh
     summary: Soạn storyboard JSON bốn cảnh có bảng giữ nhất quán, lý do cắt cảnh và chỉ dẫn âm thanh.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Bitcoin Node & Mempool MCP
     summary: Servidor MCP de Bitcoin con 50 herramientas compatible con nodos locales Bitcoin Core o APIs públicas para bloques, UTXOs, PSBTs, estadísticas del mempool y scripts.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

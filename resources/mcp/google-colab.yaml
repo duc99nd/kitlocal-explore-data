@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -36,3 +37,6 @@ i18n:
   es:
     title: Google Colab Official MCP
     summary: Servidor MCP oficial de Google Colab que permite a agentes conectarse a entornos de ejecución Colab, correr celdas de notebooks e inspeccionar salidas en GPU.
+pricing:
+  model: unknown
+runtime: unknown

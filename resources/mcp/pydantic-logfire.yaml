@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -49,3 +50,6 @@ i18n:
   es:
     title: Pydantic Logfire Telemetry MCP
     summary: Servidor MCP oficial de Pydantic Logfire que ofrece acceso directo a trazas OpenTelemetry, excepciones y consultas SQL sobre telemetría de producción.
+pricing:
+  model: unknown
+runtime: unknown

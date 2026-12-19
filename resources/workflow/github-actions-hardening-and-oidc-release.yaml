@@ -104,3 +104,7 @@ i18n:
                 REF_NAME: ${{ github.ref_name }}
               run: echo "Deploying $REF_NAME"
       ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

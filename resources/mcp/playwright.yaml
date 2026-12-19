@@ -23,6 +23,7 @@ license:
   name: Apache License 2.0
   url: https://github.com/microsoft/playwright-mcp/blob/main/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-15
 editorialUpdatedAt: 2026-11-15
 related:
@@ -91,3 +92,8 @@ tools:
   - name: browser_close
     access: write
     note: Close the browser and open tabs.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry

@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -53,3 +54,8 @@ i18n:
   es:
     title: Web3 Research MCP (CoinGecko y DeFiLlama)
     summary: Servidor MCP local para investigación profunda de criptomonedas y protocolos DeFi combinando datos de mercado de CoinGecko, TVL/rendimientos de DeFiLlama y fundamentales.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

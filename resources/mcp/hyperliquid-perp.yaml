@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: Hyperliquid Perpetual DEX MCP
     summary: Servidor MCP para el DEX de futuros perpetuos Hyperliquid con libros de órdenes en vivo, tasas de financiación, interés abierto y métricas de posiciones.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

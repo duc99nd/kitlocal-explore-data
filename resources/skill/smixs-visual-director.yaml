@@ -34,3 +34,7 @@ i18n:
     title: Đạo diễn video AI
     summary: Chuyển yêu cầu cảnh quay thành danh sách góc máy, hướng chuyển động,
       quy tắc nhất quán và chỉ dẫn âm thanh hoặc thoại.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

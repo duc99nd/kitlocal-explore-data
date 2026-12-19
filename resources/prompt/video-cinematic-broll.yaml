@@ -151,3 +151,11 @@ i18n:
   vi:
     title: Cảnh B-roll điện ảnh và bố trí góc máy
     summary: Xác định khung hình, chuyển động máy, ánh sáng và âm thanh cho một cảnh B-roll liền mạch.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

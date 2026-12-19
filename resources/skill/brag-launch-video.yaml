@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/latent-spaces/brag#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Video giới thiệu sản phẩm với Brag
     summary: Lên video giới thiệu ngắn xoay quanh tương tác nổi bật nhất của sản
       phẩm và dựng bản Hyperframes có thể chỉnh sửa.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

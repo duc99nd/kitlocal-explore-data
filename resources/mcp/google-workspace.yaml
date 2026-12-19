@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,9 @@ i18n:
   es:
     title: Google Workspace All-in-One MCP
     summary: Servidor MCP completo de Google Workspace para operar Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat, Forms y Tasks mediante OAuth.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

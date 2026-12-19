@@ -88,3 +88,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Running as root inside containers:** Always set a non-root `USER` in the Dockerfile and `runAsNonRoot: true` in the Pod securityContext.
   - **Missing readiness probes:** Separate `readinessProbe` from `livenessProbe` so slow cold starts do not trigger crash loops.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

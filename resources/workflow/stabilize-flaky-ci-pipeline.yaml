@@ -83,3 +83,7 @@ body: |-
   ### Common pitfalls & guardrails
   - **Masking flakes with blind retries:** Reproduce the failure locally under repeated runs or constrained CPU workers to fix the root race.
   - **Shared mutable ports/temp files:** Isolate per-worker ports, storage directories, and deterministic PRNG seeds across parallel tests.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

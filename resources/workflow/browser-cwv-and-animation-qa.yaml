@@ -56,3 +56,7 @@ i18n:
       ### Lỗi thường gặp & rào chắn
       - **Đo hiệu năng trên bản dev:** Không lấy số liệu LCP hay bundle từ `next dev`; luôn chạy `next build && next start` trước khi đo.
       - **Tràn ngang do `100vw`:** Dùng `w-screen` hoặc `100vw` dễ gây thanh cuộn ngang khi có scrollbar dọc; hãy dùng `w-full` và `scrollbar-gutter: stable`.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

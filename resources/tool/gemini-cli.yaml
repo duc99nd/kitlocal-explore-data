@@ -22,3 +22,13 @@ i18n:
   vi:
     title: "Gemini CLI"
     summary: "Agent AI mã nguồn mở của Google cho terminal: làm việc với code và tự động hóa tác vụ bằng các mô hình Gemini."
+pricing:
+  model: freemium
+  evidenceUrl: "https://github.com/google-gemini/gemini-cli"
+  checkedAt: "2026-12-04"
+  note: "Apache-2.0 open-source CLI supporting Google AI Studio free-tier quotas (rate-limited) as well as paid Gemini API, Vertex AI, and Gemini Code Assist licenses."
+  evidence: editorial
+runtime: unknown
+requiresAuth: unknown
+fieldEvidence:
+  pricing: editorial

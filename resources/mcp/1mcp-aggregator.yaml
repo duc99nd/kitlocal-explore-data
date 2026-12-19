@@ -26,6 +26,7 @@ license:
   spdxId: Apache-2.0
   name: Apache License 2.0
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -41,3 +42,8 @@ i18n:
   es:
     title: 1MCP Unified Server Aggregator
     summary: Agregador MCP unificado que multiplexa decenas de servidores MCP detrás de un solo endpoint limpio con filtrado y configuración centralizados.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

@@ -21,6 +21,7 @@ license:
   name: MIT
   url: https://github.com/JimLiu/baoyu-skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Thiết kế sơ đồ với Baoyu
     summary: Chọn sơ đồ phù hợp với ý tưởng kỹ thuật và chỉnh giao diện để cấu trúc
       dễ đọc ở cả nền sáng lẫn tối.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

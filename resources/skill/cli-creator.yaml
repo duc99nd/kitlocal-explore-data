@@ -10,7 +10,7 @@ repoUrl: "https://github.com/openai/skills"
 path: skills/.curated/cli-creator
 ref: main
 docsUrl: "https://github.com/openai/skills/tree/main/skills/.curated/cli-creator"
-license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/cli-creator/LICENSE.txt", source: editorial }
+license: { spdxId: Apache-2.0, name: "Apache License 2.0", url: "https://github.com/openai/skills/blob/main/skills/.curated/cli-creator/LICENSE.txt", source: editorial , openSource: true }
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 conditions:
@@ -29,3 +29,7 @@ i18n:
   vi:
     title: "Composable CLI Creator"
     summary: "Hướng dẫn thiết kế công cụ dòng lệnh (CLI) gọn gàng từ đặc tả OpenAPI, SDK hoặc cURL với đầu ra JSON ổn định và quản lý xác thực sạch."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -95,3 +95,11 @@ i18n:
   vi:
     title: Khung tiện ích Chrome Manifest V3
     summary: Lên tiện ích Chrome nhỏ với API được hỗ trợ, quyền tối thiểu và ranh giới dữ liệu cục bộ.
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

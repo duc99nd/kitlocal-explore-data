@@ -21,6 +21,7 @@ license:
   name: Apache-2.0
   url: https://github.com/google-labs-code/stitch-skills#license
   source: editorial
+  openSource: true
 publishedAt: 2026-11-22
 editorialUpdatedAt: 2026-11-22
 conditions:
@@ -32,3 +33,7 @@ i18n:
     title: Trích xuất design token từ Stitch
     summary: Chuyển các màn hình sản phẩm thành DESIGN.md ghi quyết định thiết kế,
       vai trò của thành phần và ràng buộc trình bày.
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

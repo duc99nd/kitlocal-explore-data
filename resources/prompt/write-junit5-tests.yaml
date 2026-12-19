@@ -106,3 +106,11 @@ i18n:
   vi:
     title: "Viết test JUnit 5 cho một lớp Java"
     summary: "Sinh một lớp test JUnit 5 (kèm Mockito khi cần) cho một lớp, bao phủ luồng chính, trường hợp biên và lỗi, đồng thời nêu rõ phần chưa kiểm thử."
+pricing:
+  model: free
+  evidence: editorial
+runtime: unknown
+requiresAuth: no
+fieldEvidence:
+  pricing: editorial
+  requiresAuth: editorial

@@ -28,6 +28,7 @@ license:
   name: GNU Lesser General Public License v2.1
   url: https://github.com/semgrep/semgrep/blob/develop/LICENSE
   source: editorial
+  openSource: true
 publishedAt: 2026-11-20
 editorialUpdatedAt: 2026-11-20
 related:
@@ -53,3 +54,9 @@ i18n:
   es:
     title: Semgrep MCP Server
     summary: Servidor MCP oficial de Semgrep para ejecutar análisis estático de seguridad sobre fragmentos de código y repositorios y detectar vulnerabilidades temprano.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config
+  requiresAuth: editorial

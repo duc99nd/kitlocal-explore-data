@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -35,3 +36,8 @@ i18n:
   es:
     title: Ask-Search Self-Hosted MCP
     summary: CLI y servidor MCP autoalojado de búsqueda web para agentes de IA, con extracción limpia de páginas y motores de búsqueda configurables.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

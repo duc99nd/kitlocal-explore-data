@@ -26,6 +26,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -52,3 +53,8 @@ i18n:
   es:
     title: Mermaid Diagram Generator MCP
     summary: Servidor MCP para validar y renderizar dinámicamente diagramas de flujo, secuencia, Gantt y entidad-relación de Mermaid en formato SVG o PNG.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: client-config

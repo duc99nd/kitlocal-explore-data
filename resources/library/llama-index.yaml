@@ -17,3 +17,7 @@ i18n:
   vi:
     title: "LlamaIndex"
     summary: "Nền tảng xử lý tài liệu và framework để xây ứng dụng LLM trên dữ liệu của bạn."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

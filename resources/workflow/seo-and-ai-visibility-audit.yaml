@@ -71,3 +71,7 @@ body: |-
   ```bash
   curl -sSI https://example.com/sitemap.xml
   ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

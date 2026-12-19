@@ -45,3 +45,8 @@ i18n:
   es:
     title: New Relic Observability MCP
     summary: Servidor MCP oficial de New Relic que conecta agentes con consultas NRQL, rendimiento APM, trazas distribuidas y políticas de alertas.
+pricing:
+  model: unknown
+runtime: unknown
+fieldEvidence:
+  requiresAuth: editorial

@@ -40,3 +40,7 @@ i18n:
   vi:
     title: "Quy tắc TypeScript nghiêm ngặt & kiểm dữ liệu biên"
     summary: "Tệp quy tắc gắn vào IDE hoặc coding agent nhằm bắt buộc kiểu nghiêm ngặt, thu hẹp unknown ở ranh giới I/O và dùng discriminated union."
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

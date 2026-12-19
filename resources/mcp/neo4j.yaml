@@ -4,7 +4,7 @@ type: mcp
 title: Neo4j Graph Database MCP
 summary: Official Neo4j Labs suite of MCP servers for running Cypher queries, inspecting graph schemas, managing Neo4j Aura, and storing agent graph memory.
 serverName: io.github.neo4j-contrib/mcp-neo4j-memory
-requiresAuth: unknown
+requiresAuth: yes
 tags:
   - neo4j
   - graph-db
@@ -25,6 +25,7 @@ license:
   spdxId: MIT
   name: MIT License
   source: editorial
+  openSource: true
 publishedAt: 2026-12-04
 editorialUpdatedAt: 2026-12-04
 related: []
@@ -51,3 +52,9 @@ i18n:
   es:
     title: Neo4j Graph Database MCP
     summary: Suite oficial de servidores MCP de Neo4j Labs para ejecutar consultas Cypher, inspeccionar esquemas de grafos, gestionar Neo4j Aura y almacenar memoria de agentes.
+pricing:
+  model: unknown
+runtime: local
+fieldEvidence:
+  runtime: registry
+  requiresAuth: registry
