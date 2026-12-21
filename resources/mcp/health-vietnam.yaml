@@ -2,7 +2,7 @@ id: mcp-health-vietnam
 slug: health-vietnam
 type: mcp
 title: Health Vietnam Medical Knowledge & Calculators MCP
-summary: Zero-auth Remote Streamable HTTP MCP server providing 8-language evidence-based medical search, a 2-level medical knowledge graph, and 37 stateless clinical calculators.
+summary: Hosted closed-source zero-auth Remote Streamable HTTP MCP server exposing 12 read-only tools for 8-language health guides, 2-level medical knowledge graph, 60 clinical calculators, and 52 health quiz methodologies (informational only, not medical advice; public docs & skills CC BY 4.0).
 serverName: com.healthvietnam/mcp
 requiresAuth: no
 tags:
@@ -15,20 +15,14 @@ topics:
   - search-web
   - agent-building
 useCases:
-  - Search evidence-based health articles across 8 live languages with canonical HTML citations.
-  - Run 37 stateless clinical and nutrition calculators (WHO-APAC BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure) over zero-auth Streamable HTTP.
+  - Search educational health articles across 8 live languages with canonical HTML citations (informational reference only, not medical advice).
+  - Run 60 deterministic clinical calculators (e.g., WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, AHA PREVENT 2024, FIB-4, HbA1c ADAG) and inspect 52 health quiz methodologies with synthetic, non-identifying inputs over zero-auth Streamable HTTP.
 publisher:
   name: Health Vietnam
-  url: https://github.com/healthvietnam
-sourceUrl: https://github.com/healthvietnam/healthvietnam.com
-docsUrl: https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp
-license:
-  spdxId: CC-BY-4.0
-  name: Creative Commons Attribution 4.0 International
-  url: https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE
-  source: editorial
+  url: https://healthvietnam.com
+docsUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
 publishedAt: 2026-12-15
-editorialUpdatedAt: 2026-12-15
+editorialUpdatedAt: 2026-12-21
 related: []
 clientConfigs:
   - client: MCP Client (Remote HTTP)
@@ -38,15 +32,18 @@ clientConfigs:
       {
         "mcpServers": {
           "health-vietnam": {
-            "url": "https://healthvietnam.com/mcp"
+            "url": "https://healthvietnam.com/mcp",
+            "headers": {
+              "User-Agent": "mcp-client/1.0"
+            }
           }
         }
       }
-    note: Hosted zero-auth Streamable HTTP endpoint (read-only, informational reference only).
+    note: Hosted closed-source zero-auth Streamable HTTP service operated by Health Vietnam (public docs and 5 SKILL.md skills under CC BY 4.0). Read-only, informational reference only — not medical advice; do not send identifiable personal health information.
 i18n:
   vi:
     title: Health Vietnam Medical Knowledge & Calculators MCP
-    summary: Remote MCP server Streamable HTTP không cần xác thực cung cấp tìm kiếm y khoa 8 ngôn ngữ, đồ thị tri thức 2 cấp và 37 công cụ tính chỉ số lâm sàng phi trạng thái.
+    summary: Remote MCP server Streamable HTTP miễn khóa (dịch vụ máy chủ đóng nguồn do Health Vietnam vận hành; tài liệu và 5 skill CC BY 4.0) cung cấp 12 công cụ chỉ đọc cho thư viện y khoa 8 ngôn ngữ, 60 công cụ lâm sàng và phương pháp luận 52 bài trắc nghiệm sức khỏe (chỉ mang tính thông tin giáo dục, không thay thế tư vấn y khoa).
   es:
     title: Health Vietnam Medical Knowledge & Calculators MCP
-    summary: Servidor MCP remoto Streamable HTTP sin autenticación para búsqueda médica en 8 idiomas, grafo de conocimiento clínico y 37 calculadoras clínicas sin estado.
+    summary: Servidor MCP remoto Streamable HTTP alojado de código cerrado y sin autenticación (documentación y skills públicos bajo CC BY 4.0) con 12 herramientas de solo lectura para guías de salud en 8 idiomas, 60 calculadoras clínicas y 52 cuestionarios de salud (solo fines informativos, no asesoramiento médico).
