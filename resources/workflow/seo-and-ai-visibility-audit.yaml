@@ -2,7 +2,7 @@ id: wf-seo-and-ai-visibility-audit
 slug: seo-and-ai-visibility-audit
 type: workflow
 title: Run a technical SEO & AI Search Visibility (GEO) audit
-summary: Crawl live pages, validate canonical/hreflang/JSON-LD parity, check Core Web Vitals, and optimize high-intent pages for both search engines and AI citations.
+summary: Inspect 3 controlled URLs with curl and browser DevTools, validate JSON-LD locally in KitLocal, check lab LCP/CLS, and treat MCPs or Search Console as optional.
 tags:
   - seo
   - geo
@@ -14,63 +14,109 @@ topics:
 author: KitLocal
 originalContent: true
 publishedAt: 2026-11-26
-editorialUpdatedAt: 2026-12-04
-goal: Uncover the few highest-leverage technical SEO and AI citation fixes that grow qualified organic traffic without vanity busywork.
+editorialUpdatedAt: 2026-12-11
+goal: Run a 100% free, zero-account, zero-API-key technical SEO and AI citation baseline audit across 3 URLs you control, producing an observed URL table, concrete issues, and 1 top priority fix.
 prerequisites:
-  - Production site URL plus access to sitemap, robots.txt, and analytics/Search Console data if available.
-  - List of 5–10 priority commercial or documentation landing pages.
+  - 3 URLs you control plus local access to curl, browser DevTools, and KitLocal JSON Formatter.
+  - Zero accounts, paid subscriptions, or API keys required for the baseline audit.
+  - "Optional alternatives if configured: Firecrawl MCP (`mcp-firecrawl`), OpenSEO audit skill (`skill-open-seo-audit`), Chrome DevTools MCP (`mcp-chrome-devtools`), or Google Search Console."
 steps:
-  - title: Crawl priority pages and verify indexation fundamentals
-    description: Inspect `robots.txt`, XML sitemap coverage, HTTP status codes, canonical tags, and multilingual `hreflang` symmetry across priority pages.
+  - title: Inspect 3 controlled URLs for crawl and canonical fundamentals
+    description: "Default free path: Pick 3 URLs you control and inspect `robots.txt`, XML `sitemap.xml`, HTTP status codes, `<link rel=\"canonical\">` tags, and `hreflang` symmetry in browser DevTools or `curl`. Optional alternatives (not required for baseline): use Firecrawl MCP (`mcp-firecrawl`), OpenSEO audit skill (`skill-open-seo-audit`), or Google Search Console if you already have access."
     resources:
       - mcp-firecrawl
       - skill-open-seo-audit
     checks:
-      - Every indexable page has a self-referencing canonical URL and valid `hreflang` alternates.
-      - Query-parameter filter URLs are cleanly excluded or marked `nofollow`/`noindex`.
-  - title: Audit structured data, clarity, and AI citation readiness (GEO)
-    description: Review JSON-LD schemas (`BreadcrumbList`, `SoftwareApplication`, `FAQPage`), direct answer structure, and concrete evidence that AI answer engines can cite.
+      - Each audited URL returns the expected HTTP status, has a self-referencing canonical URL, and maintains symmetric `hreflang` alternates.
+      - "`robots.txt` and XML `sitemap.xml` align with intended indexability without accidental `noindex` headers or meta tags."
+      - "Evidence boundary: HTML and HTTP header checks do not prove live search-engine indexation or traffic without Google Search Console."
+  - title: Validate JSON-LD locally and review AI citation readiness (GEO)
+    description: "Default free path: Extract each page's JSON-LD block, validate syntax locally in KitLocal JSON Formatter/validator, and review schema semantics (`BreadcrumbList`, `SoftwareApplication`, `FAQPage`) and direct-answer clarity against a checklist. Optional alternative: pair with `skill-ai-seo` for copy and entity refinement."
     resources:
       - skill-ai-seo
     checks:
-      - JSON-LD blocks validate with zero syntax issues or mismatched URLs.
-      - Key pages lead with verifiable facts, comparison tables, and clear entity definitions.
-  - title: Verify rendering speed and prioritize top 5 fixes
-    description: Measure mobile LCP/CLS on key landing templates in Chrome DevTools and rank remediation actions by expected traffic impact versus engineering effort.
+      - JSON-LD blocks validate cleanly in KitLocal JSON Formatter with matching `@context`, `@type`, and visible page URLs.
+      - Key pages present verifiable facts, clear entity definitions, and direct takeaways visible in rendered HTML.
+  - title: Measure mobile lab LCP/CLS and select 1 top priority fix
+    description: "Default free path: Measure mobile lab LCP and CLS across the 3 URLs in Chrome DevTools, then compile an observed URL table, concrete issues found, and 1 top priority fix. Optional alternative: automate trace capture with Chrome DevTools MCP (`mcp-chrome-devtools`)."
     resources:
       - mcp-chrome-devtools
       - skill-web-performance-audit
     checks:
-      - Findings cite live observed URLs and concrete metrics rather than generic advice.
-      - Action plan is narrowed to the top 3–5 highest-ROI engineering changes.
-outcome: A prioritized, evidence-backed SEO & GEO remediation plan verified against live crawled pages and structured data.
+      - Deliverable contains an observed 3-URL table, concrete HTML/JSON-LD/lab issues found, and 1 top priority fix.
+      - "Evidence boundary: Lab LCP/CLS and HTML findings are separated from metrics requiring Google Search Console, CrUX field data, or live search results."
+outcome: An observed 3-URL audit table, concrete HTML/JSON-LD/lab issues, and 1 top priority fix completed with zero accounts or API keys—with explicit lab-vs-field evidence boundaries.
 related:
   - skill-open-seo-audit
   - skill-ai-seo
   - mcp-firecrawl
+useCases:
+  - Auditing technical SEO, indexability, and AI answer-engine citations for 3 controlled URLs without paid tools.
+  - Checking robots.txt, sitemap parity, canonicals, and JSON-LD syntax locally before launch.
+body: |-
+  ### Default free path (zero accounts, zero API keys)
+  1. Pick **3 URLs you control** and check HTTP headers, `robots.txt`, `sitemap.xml`, `<link rel="canonical">`, and `hreflang` symmetry with `curl` and browser DevTools.
+  2. Paste extracted JSON-LD blocks into **KitLocal JSON Formatter** to validate syntax locally, then check schema fields against visible page facts.
+  3. Run mobile lab LCP/CLS checks in Chrome DevTools and deliver an **observed URL table**, **concrete issues found**, and **1 top priority fix**.
+
+  ### Optional alternatives
+  - `mcp-firecrawl`, `skill-open-seo-audit`, `mcp-chrome-devtools`, and **Google Search Console** are optional upgrades—never required to complete the baseline audit.
+
+  ### Evidence & data boundaries
+  - **HTML & lab observations** (`curl`, DevTools DOM/headers, DevTools LCP/CLS) only show what the server and local browser render.
+  - **Field & search-engine metrics** (real indexation status, impressions, clicks, live SERP citations, CrUX field percentiles) require **Google Search Console**, **CrUX**, or live search-engine observation—never claim indexation or traffic from HTML inspection alone.
+
+  ### Common pitfalls & guardrails
+  - **Accidental `noindex` leaks:** Inspect actual rendered HTML headers and `<meta name="robots">` rather than trusting framework config alone.
+  - **Blocked crawlers:** Verify `robots.txt` intentionally allows target search and answer-engine bots on public docs and tool pages.
+
+  ```bash
+  curl -sSI https://example.com/sitemap.xml
+  curl -sSL https://example.com/robots.txt | head -n 30
+  ```
+
+  ```json
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Example Audit Target",
+    "url": "https://example.com/docs/getting-started"
+  }
+  ```
 i18n:
   vi:
-    title: Kiểm tra Technical SEO & khả năng hiển thị AI Search (GEO)
-    summary: Crawl trang thực tế, kiểm tra canonical/hreflang/JSON-LD, đo Core Web Vitals và tối ưu các trang trọng yếu cho cả Google lẫn câu trả lời AI.
+    title: Kiểm tra Technical SEO & hiển thị AI Search (GEO) miễn phí
+    summary: Kiểm tra 3 URL tự quản lý bằng curl và Chrome DevTools, xác thực JSON-LD tại chỗ bằng KitLocal, đo LCP/CLS phòng lab; MCP và Search Console là tùy chọn.
     body: |-
+      ### Lộ trình mặc định miễn phí (0 tài khoản, 0 API key)
+      1. Chọn **3 URL bạn kiểm soát**, kiểm tra HTTP header, `robots.txt`, `sitemap.xml`, thẻ `<link rel="canonical">` và tính đối xứng `hreflang` bằng `curl` hoặc Chrome DevTools.
+      2. Dán khối JSON-LD vào **KitLocal JSON Formatter** để kiểm tra cú pháp tại chỗ, sau đó đối chiếu ngữ nghĩa schema với nội dung hiển thị trên trang.
+      3. Đo LCP/CLS phòng lab trên thiết bị di động bằng Chrome DevTools và xuất **bảng URL đã quan sát**, **các lỗi cụ thể**, cùng **1 hạng mục ưu tiên số 1**.
+
+      ### Tích hợp tùy chọn (không bắt buộc)
+      - `mcp-firecrawl`, `skill-open-seo-audit`, `mcp-chrome-devtools` và **Google Search Console** chỉ là lựa chọn mở rộng nếu bạn đã cấu hình sẵn, không bắt buộc cho bài kiểm tra nền tảng.
+
+      ### Ranh giới bằng chứng & dữ liệu
+      - **Quan sát HTML & phòng lab** (`curl`, DOM/header, LCP/CLS trong DevTools) chỉ phản ánh kết quả render trực tiếp của server và trình duyệt cục bộ.
+      - **Dữ liệu thực tế & công cụ tìm kiếm** (trạng thái lập chỉ mục thật, lượt hiển thị, traffic, CrUX field data hoặc trích dẫn tìm kiếm trực tiếp) cần **Google Search Console**, **CrUX** hoặc quan sát trực tiếp trên công cụ tìm kiếm—không suy diễn trạng thái index chỉ từ HTML.
+
       ### Lỗi thường gặp & rào chắn
-      - **Sót thẻ `noindex` ngoài ý muốn:** Kiểm tra trực tiếp HTML và HTTP header thực tế sau khi build thay vì chỉ xem cấu hình.
+      - **Sót thẻ `noindex` ngoài ý muốn:** Kiểm tra trực tiếp HTML và HTTP header thực tế thay vì chỉ xem cấu hình.
       - **Chặn nhầm bot tìm kiếm:** Rà soát `robots.txt` để chắc chắn các trang tài liệu công khai được phép thu thập dữ liệu.
 
       ```bash
       curl -sSI https://example.com/sitemap.xml
+      curl -sSL https://example.com/robots.txt | head -n 30
       ```
-useCases:
-  - Auditing technical SEO, indexability, and AI answer-engine citations for a product site.
-  - Checking robots.txt, sitemap parity, canonicals, and structured schema before launch.
-body: |-
-  ### Common pitfalls & guardrails
-  - **Accidental `noindex` leaks:** Inspect actual rendered HTML headers and `<meta name="robots">` rather than trusting framework config alone.
-  - **Blocked AI/search crawlers:** Verify `robots.txt` intentionally allows target search and answer-engine bots on public docs and tool pages.
 
-  ```bash
-  curl -sSI https://example.com/sitemap.xml
-  ```
+      ```json
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Example Audit Target",
+        "url": "https://example.com/docs/getting-started"
+      }
+      ```
 pricing:
   model: unknown
 runtime: unknown

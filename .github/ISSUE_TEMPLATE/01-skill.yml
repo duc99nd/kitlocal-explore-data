@@ -1,0 +1,153 @@
+name: Submit a Skill
+description: Propose a SKILL.md agent skill for the public KitLocal Explore catalog.
+title: "[Skill]: "
+labels:
+  - resource-submission
+  - type:skill
+  - kind:new
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public on GitHub. Never paste API keys, private tokens, credentials, or private email addresses.
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      placeholder: e.g. React Best Practices
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official repository URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: input
+    id: skill_md_path
+    attributes:
+      label: SKILL.md path in repository
+      placeholder: skills/my-skill/SKILL.md
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation URL (optional)
+      placeholder: https://docs.example.com/skills/my-skill
+  - type: input
+    id: maintainer
+    attributes:
+      label: Maintainer (GitHub handle or organization)
+      placeholder: "@org or maintainer name"
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      placeholder: MIT, Apache-2.0, CC-BY-4.0, or unknown
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Plain description of what the skill helps an agent do (1-2 sentences).
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases (optional)
+      description: List 2-4 concrete tasks this skill handles.
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should be listed
+      description: Share evidence of usefulness, real usage, or what gap it fills.
+  - type: input
+    id: existing_url
+    attributes:
+      label: Existing KitLocal Explore URL (if updating or related)
+      placeholder: https://kitlocal.dev/explore/skills/...
+  - type: input
+    id: supported_agents
+    attributes:
+      label: Supported agents
+      placeholder: claude-code, codex, cursor, gemini-cli
+  - type: input
+    id: required_model
+    attributes:
+      label: Required or recommended model (optional)
+      placeholder: Any coding model, or specific model requirements
+  - type: textarea
+    id: scripts
+    attributes:
+      label: Scripts included
+      description: List any scripts under scripts/ or write "none".
+  - type: textarea
+    id: hooks
+    attributes:
+      label: Hooks included
+      description: List any agent hooks or write "none".
+  - type: dropdown
+    id: network_access
+    attributes:
+      label: Network access required
+      options:
+        - "no"
+        - "yes"
+        - unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: file_permissions
+    attributes:
+      label: File permissions required
+      options:
+        - read-only
+        - read-write-workspace
+        - system-wide
+        - none
+        - unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: shell_permissions
+    attributes:
+      label: Shell execution required
+      options:
+        - "no"
+        - "yes"
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: example_io
+    attributes:
+      label: Example invocation and output
+      description: Short synthetic example showing how a user invokes the skill and what it outputs.
+  - type: input
+    id: tested_commit
+    attributes:
+      label: Tested commit SHA (optional)
+      placeholder: 7 to 40 character git commit hash
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review and safety confirmation
+      options:
+        - label: I understand this submission and review history are public on GitHub.
+          required: true
+        - label: I confirmed this submission contains no secrets, private keys, or personal contact data I do not want public.
+          required: true

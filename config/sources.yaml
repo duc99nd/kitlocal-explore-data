@@ -403,6 +403,11 @@
 - { id: gh-mcp-yahoo-finance, adapter: github-repo, resource: mcp-yahoo-finance, schedule: daily, params: { repo: Alex2Yang97/yahoo-finance-mcp } }
 - { id: gh-mcp-yepcode-sandbox, adapter: github-repo, resource: mcp-yepcode-sandbox, schedule: daily, params: { repo: yepcode/mcp-server-js } }
 - { id: gh-mcp-youtube-transcript, adapter: github-repo, resource: mcp-youtube-transcript, schedule: daily, params: { repo: kimtaeyoon83/mcp-server-youtube-transcript } }
+- { id: src-mcp-openvfx, adapter: mcp-registry, resource: mcp-openvfx, schedule: hourly, params: { name: io.github.open-era/openvfx } }
+- { id: gh-mcp-openvfx, adapter: github-repo, resource: mcp-openvfx, schedule: daily, params: { repo: open-era/OpenVFX } }
+- { id: gh-mcp-shadcn-ui, adapter: github-repo, resource: mcp-shadcn-ui, schedule: daily, params: { repo: shadcn-ui/ui } }
+- { id: gh-mcp-kinocut-ffmpeg, adapter: github-repo, resource: mcp-kinocut-ffmpeg, schedule: daily, params: { repo: KyaniteLabs/kinocut } }
+- { id: gh-mcp-astro-docs, adapter: github-repo, resource: mcp-astro-docs, schedule: daily, params: { repo: withastro/docs } }
 
 # Promoted official vendor skills (curated & indexable; legacy <owner>--<skill> redirects 308)
 - { id: src-skill-cloudflare-durable-objects, adapter: github-skill, resource: skill-cloudflare-durable-objects, schedule: daily, params: { repo: cloudflare/skills, path: skills/durable-objects, ref: main } }

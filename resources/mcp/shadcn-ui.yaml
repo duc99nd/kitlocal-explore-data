@@ -1,0 +1,108 @@
+id: mcp-shadcn-ui
+slug: shadcn-ui
+type: mcp
+title: shadcn/ui Official MCP Server
+summary: "Official local stdio MCP server built into the shadcn CLI for browsing configured component registries, inspecting source files and demos, and generating install commands."
+serverName: shadcn
+requiresAuth: no
+tags:
+  - shadcn
+  - react
+  - tailwind
+  - ui-components
+  - design-system
+  - local
+  - stdio
+topics:
+  - vibe-coding-ui
+  - web-frontend
+  - agent-building
+useCases:
+  - Search and inspect components, blocks, and full usage examples across public and private registries configured in components.json.
+  - Generate exact shadcn CLI add commands and run post-generation component audit checklists inside your IDE.
+publisher:
+  name: shadcn
+  url: https://github.com/shadcn-ui
+sourceUrl: https://github.com/shadcn-ui/ui
+docsUrl: https://ui.shadcn.com/docs/mcp
+license:
+  spdxId: MIT
+  name: MIT License
+  url: https://github.com/shadcn-ui/ui/blob/main/LICENSE.md
+  source: verified-file
+  openSource: true
+publishedAt: 2026-12-21
+editorialUpdatedAt: 2026-12-21
+compatibility:
+  - agent: claude-code
+    evidenceUrl: https://ui.shadcn.com/docs/mcp
+    note: Supports claude mcp add or npx shadcn@latest mcp init --client claude.
+related:
+  - mcp-next-devtools
+  - mcp-figma
+install:
+  - method: npx
+    client: Claude Code
+    command: claude mcp add --transport stdio shadcn -- npx shadcn@latest mcp
+    evidenceUrl: https://ui.shadcn.com/docs/mcp
+clientConfigs:
+  - client: Claude Code
+    evidenceUrl: https://ui.shadcn.com/docs/mcp
+    language: bash
+    content: |
+      claude mcp add --transport stdio shadcn -- npx shadcn@latest mcp
+    note: Reads components.json from the current workspace; private registries use env tokens only if configured.
+  - client: Cursor / VS Code
+    evidenceUrl: https://ui.shadcn.com/docs/mcp
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "shadcn": {
+            "command": "npx",
+            "args": ["shadcn@latest", "mcp"]
+          }
+        }
+      }
+    note: Official stdio configuration from the shadcn CLI package.
+toolsEvidenceUrl: https://github.com/shadcn-ui/ui/blob/main/packages/shadcn/src/mcp/index.ts
+tools:
+  - name: get_project_registries
+    access: read
+    note: Read configured component registry names from the project components.json file.
+  - name: list_items_in_registries
+    access: read
+    note: List available components and blocks from configured registries.
+  - name: search_items_in_registries
+    access: read
+    note: Fuzzy-search components and registry items by name or description.
+  - name: view_items_in_registries
+    access: read
+    note: Inspect detailed metadata and source file contents of specific registry items.
+  - name: get_item_examples_from_registries
+    access: read
+    note: Fetch complete usage examples and demo implementations with dependencies.
+  - name: get_add_command_for_items
+    access: read
+    note: Build the exact shadcn CLI add command for selected registry items.
+  - name: get_audit_checklist
+    access: read
+    note: Return a verification checklist after adding or generating UI components.
+i18n:
+  vi:
+    title: shadcn/ui Official MCP Server
+    summary: "MCP server cục bộ tích hợp sẵn trong shadcn CLI giúp duyệt registry component, đọc mã nguồn ví dụ và tạo lệnh cài đặt chính xác cho dự án React/Tailwind."
+  es:
+    title: Servidor MCP oficial de shadcn/ui
+    summary: "Servidor MCP local integrado en la CLI de shadcn para explorar registros de componentes, inspeccionar código y ejemplos y generar comandos de instalación."
+pricing:
+  model: free
+  evidenceUrl: https://github.com/shadcn-ui/ui/blob/main/LICENSE.md
+  checkedAt: 2026-12-21
+  evidence: editorial
+  note: Open-source MIT CLI and public shadcn component registry require no account or fee.
+runtime: local
+fieldEvidence:
+  pricing: editorial
+  runtime: client-config
+  requiresAuth: editorial

@@ -2,49 +2,81 @@ id: wf-accessibility-wcag-and-keyboard-audit
 slug: accessibility-wcag-and-keyboard-audit
 type: workflow
 title: Audit WCAG 2.1 AA accessibility, contrast, and keyboard flows
-summary: Combine automated DOM checks, dark/light contrast verification, keyboard-only traversal, and screen reader labels to catch UI accessibility regressions before merge.
-tags: [accessibility, wcag, keyboard-nav, ui-review]
-topics: [web-frontend, vibe-coding-ui, code-review]
+summary: Run ESLint jsx-a11y, keyboard-only browser navigation, Chrome DevTools contrast/a11y tree checks in light/dark themes, and local Playwright + axe-core; MCPs are optional.
+tags:
+  - accessibility
+  - wcag
+  - keyboard-nav
+  - ui-review
+topics:
+  - web-frontend
+  - vibe-coding-ui
+  - code-review
 useCases:
-  - Auditing a new form, dialog, data table, or navigation menu before release.
+  - Auditing a new form, dialog, data table, or navigation menu locally before release.
   - Fixing dark-mode contrast failures or trapped keyboard focus inside modals and drawers.
-  - Establishing repeatable axe-core and keyboard QA gates in Playwright.
+  - Running zero-account axe-core and keyboard QA gates with local Playwright.
 author: KitLocal
 originalContent: true
 publishedAt: 2026-12-04
-editorialUpdatedAt: 2026-12-04
-goal: Verify every interactive route meets WCAG 2.1 AA contrast, semantic landmark, keyboard focus, and reduced-motion standards across light and dark themes.
+editorialUpdatedAt: 2026-12-11
+goal: Verify one interactive flow meets WCAG 2.1 AA contrast, semantic landmark, keyboard focus, and axe-core rules across light and dark themes with zero accounts or API keys.
 prerequisites:
-  - Local web app running in a browser-testable environment.
-  - Chrome DevTools MCP or Playwright MCP available for live DOM inspection.
+  - Local web app running in a browser with ESLint (`jsx-a11y`), Chrome DevTools, and local Playwright + `@axe-core/playwright`.
+  - Zero accounts, paid services, or API keys required for the baseline audit.
+  - "Optional alternatives if configured: Playwright MCP (`mcp-playwright`) and Chrome DevTools MCP (`mcp-chrome-devtools`)."
 steps:
-  - title: Run static accessibility rules and design critique
-    description: Inspect component JSX against UI accessibility rules for clickable `<div>` elements, missing `<button type>`, unlabeled inputs, and heading hierarchy.
-    resources: [skill-web-accessibility-audit, tpl-ui-accessibility-rules, prompt-ui-design-critique-a11y]
+  - title: Run static ESLint jsx-a11y checks and semantic review
+    description: "Default free path: Run local ESLint (`jsx-a11y`) and inspect component JSX for clickable `<div>` elements, missing `<button type>`, unlabeled inputs, and heading hierarchy."
+    resources:
+      - skill-web-accessibility-audit
+      - tpl-ui-accessibility-rules
+      - prompt-ui-design-critique-a11y
     checks:
-      - Every interactive element is a native `<button>`, `<a>`, or form control with an accessible name.
+      - Static ESLint `jsx-a11y` passes and every interactive element is a native `<button>`, `<a>`, or labeled form control.
       - Exactly one `<h1>` exists per route and heading levels do not skip tiers.
-  - title: Verify contrast across both light and dark themes
-    description: Inspect surface, muted text, selected pill, and primary CTA contrast ratios (at least 4.5:1 for normal text, 3:1 for UI borders/icons).
-    resources: [prompt-taste-accessible-dark-ui-craft, mcp-chrome-devtools]
+  - title: Inspect light/dark contrast and accessibility tree in Chrome DevTools
+    description: "Default free path: Open Chrome DevTools contrast inspector and Accessibility tree across both light and dark themes (at least 4.5:1 for normal text, 3:1 for UI borders/icons). Optional alternative: inspect snapshots via Chrome DevTools MCP (`mcp-chrome-devtools`)."
+    resources:
+      - prompt-taste-accessible-dark-ui-craft
+      - mcp-chrome-devtools
     checks:
-      - Selected tabs and active chips remain visually distinct from primary action buttons in both themes.
-      - "Focus rings (`focus-visible`) remain clearly visible against every card and toolbar background."
-  - title: Exercise full keyboard-only navigation
-    description: Walk the entire flow using only `Tab`, `Shift+Tab`, `Enter`, `Space`, `Arrow` keys, and `Escape` without touching the mouse.
-    resources: [mcp-playwright]
+      - Selected tabs and active chips remain visually distinct from primary action buttons in both light and dark themes.
+      - Focus rings (`focus-visible`) and accessible names resolve cleanly in the Chrome DevTools Accessibility tree.
+  - title: Record a keyboard-only Tab/Shift+Tab/Escape focus log
+    description: "Default free path: Traverse one complete flow using only `Tab`, `Shift+Tab`, `Enter`, `Space`, `Arrow` keys, and `Escape` without the mouse, recording a focus log of stops and dialog return focus. Optional alternative: automate steps with Playwright MCP (`mcp-playwright`)."
+    resources:
+      - mcp-playwright
     checks:
-      - "Opening a dialog or drawer moves focus inside, and Escape restores focus to the trigger."
-      - Zero keyboard traps or invisible off-screen focus stops occur on mobile or desktop viewports.
-  - title: Validate reduced motion and screen reader announcements
-    description: "Toggle prefers-reduced-motion: reduce and confirm live regions (role=status / aria-live) announce async results cleanly."
-    resources: [skill-web-accessibility-audit, mcp-chrome-devtools]
+      - Opening a dialog or drawer moves focus inside, and `Escape` restores focus to the trigger control.
+      - Recorded `Tab`/`Shift+Tab`/`Escape` focus log shows zero keyboard traps or invisible off-screen focus stops.
+  - title: Run local Playwright + axe-core and manual judgment checks
+    description: "Default free path: Run local Playwright with `@axe-core/playwright` (including `prefers-reduced-motion: reduce`), then complete manual human checks for screen-reader announcement clarity, meaningful alt text, and logical reading order. Optional alternative: combine with Chrome DevTools MCP (`mcp-chrome-devtools`)."
+    resources:
+      - skill-web-accessibility-audit
+      - mcp-chrome-devtools
     checks:
-      - "Decorative SVGs carry `aria-hidden=\"true\"` and status updates do not steal focus."
-      - Automated accessibility checks report zero critical or serious violations.
-outcome: An accessible, keyboard-navigable UI verified across light/dark themes, reduced motion, and live DOM snapshots.
-related: [skill-web-accessibility-audit, tpl-ui-accessibility-rules, prompt-ui-design-critique-a11y]
-body: |
+      - Local Playwright + `@axe-core/playwright` reports zero critical or serious violations for the audited flow.
+      - Manual human review explicitly covers screen-reader announcement clarity, meaningful alt text, and logical reading order.
+outcome: A recorded Tab/Shift+Tab/Escape focus log, light/dark Chrome DevTools contrast and accessibility tree check, local @axe-core/playwright result, and explicit manual human-judgment notes.
+related:
+  - skill-web-accessibility-audit
+  - tpl-ui-accessibility-rules
+  - prompt-ui-design-critique-a11y
+body: |-
+  ### Default free path (zero accounts, zero API keys)
+  1. Run **ESLint / `jsx-a11y`** statically to catch missing `<button type>`, unlabeled inputs, and non-semantic click handlers.
+  2. Walk one full flow using **keyboard-only navigation** (`Tab`, `Shift+Tab`, `Enter`, `Space`, `Arrow`, `Escape`) and record a **focus log**.
+  3. Inspect **color contrast** and the **Accessibility tree** in **Chrome DevTools** across both **light and dark themes**.
+  4. Run **local Playwright + `@axe-core/playwright`** on the flow and save the violation report.
+
+  ### Optional alternatives
+  - `mcp-playwright` and `mcp-chrome-devtools` are optional alternatives if already configured—never required for the baseline audit.
+
+  ### Evidence & manual human judgment boundaries
+  - Automated tools (`jsx-a11y`, `@axe-core/playwright`, DevTools contrast) **cannot** confirm semantic quality on their own.
+  - **Requires human judgment:** screen-reader announcement clarity (`aria-live` / `role="status"` wording), meaningful `alt` text for context, and logical visual-to-DOM reading order.
+
   ### Common pitfalls & guardrails
   - **Dark-mode active state washout:** Neutral surface overrides (`bg-surface` on `bg-surface-2`) often drop below `1.2:1` contrast in dark mode; use dedicated selected border and tint tokens.
   - **Clickable non-semantic elements:** Replace `<div onClick>` cards with native `<button>` or `<a>` links rather than bolting on incomplete keyboard handlers.
@@ -58,9 +90,22 @@ body: |
   ```
 i18n:
   vi:
-    title: "Kiểm tra trợ năng WCAG 2.1 AA, độ tương phản và điều hướng bàn phím"
-    summary: "Kết hợp rà soát DOM tự động, kiểm tra tương phản sáng/tối, duyệt toàn bộ luồng bằng bàn phím và nhãn screen reader trước khi merge giao diện."
-    body: |
+    title: Kiểm tra trợ năng WCAG 2.1 AA, tương phản & bàn phím miễn phí
+    summary: Kết hợp ESLint jsx-a11y, điều hướng bàn phím, kiểm tra tương phản và cây trợ năng trong Chrome DevTools sáng/tối, cùng Playwright + axe-core cục bộ; MCP là tùy chọn.
+    body: |-
+      ### Lộ trình mặc định miễn phí (0 tài khoản, 0 API key)
+      1. Chạy tĩnh **ESLint / `jsx-a11y`** để bắt lỗi thiếu `<button type>`, input thiếu nhãn hoặc thẻ không ngữ nghĩa gắn `onClick`.
+      2. Duyệt trọn một luồng bằng **bàn phím thuần** (`Tab`, `Shift+Tab`, `Enter`, `Space`, `Arrow`, `Escape`) và ghi lại **nhật ký focus**.
+      3. Kiểm tra **độ tương phản** và **Accessibility tree** trong **Chrome DevTools** ở cả hai giao diện **sáng và tối**.
+      4. Chạy **Playwright + `@axe-core/playwright` cục bộ** trên luồng đó và lưu kết quả kiểm tra.
+
+      ### Tích hợp tùy chọn (không bắt buộc)
+      - `mcp-playwright` và `mcp-chrome-devtools` chỉ là tùy chọn bổ sung nếu đã cài sẵn, không bắt buộc cho bài kiểm tra nền tảng.
+
+      ### Ranh giới bằng chứng & đánh giá thủ công của con người
+      - Công cụ tự động (`jsx-a11y`, `@axe-core/playwright`, đo tương phản DevTools) **không thể** tự xác nhận chất lượng ngữ nghĩa.
+      - **Bắt buộc con người kiểm tra trực tiếp:** độ rõ ràng của thông báo screen reader (`aria-live` / `role="status"`), ý nghĩa của `alt` text theo ngữ cảnh và thứ tự đọc logic.
+
       ### Lỗi thường gặp & rào chắn
       - **Mất tương phản trạng thái chọn ở chế độ tối:** Nền trung tính chồng lên track tối thường chỉ đạt dưới `1.2:1`; hãy dùng token viền và nền riêng cho trạng thái active.
       - **Thẻ `<div>` gắn `onClick`:** Ưu tiên dùng `<button>` hoặc `<a>` chuẩn thay vì tự giả lập bàn phím.

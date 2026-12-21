@@ -1,0 +1,62 @@
+name: Claim Maintainer Ownership
+description: Verify maintainer ownership for a resource listed on KitLocal Explore.
+title: "[Claim]: "
+labels:
+  - resource-submission
+  - kind:claim
+  - maintainer
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Maintainers can claim a listing to verify ownership, keep metadata current, and show a verified maintainer link on KitLocal Explore. Never paste tokens or private emails.
+  - type: input
+    id: existing_url
+    attributes:
+      label: KitLocal Explore resource URL or slug
+      placeholder: https://kitlocal.dev/explore/mcp/my-server
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source repository URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: input
+    id: github_handle
+    attributes:
+      label: Your GitHub handle
+      placeholder: "@maintainer"
+    validations:
+      required: true
+  - type: dropdown
+    id: verification_method
+    attributes:
+      label: Ownership verification method
+      options:
+        - GitHub repo owner, public org member, or repo admin/maintainer
+        - Listed on KitLocal badge added to repository README
+        - .github/kitlocal.yml file containing the resource slug at a specific commit
+    validations:
+      required: true
+  - type: input
+    id: proof_url
+    attributes:
+      label: Proof URL (commit link, README link, or public org membership)
+      placeholder: https://github.com/org/repo/commit/<sha>
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Metadata updates to apply with this claim (optional)
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public confirmation
+      options:
+        - label: I confirm I maintain the upstream resource and consent to displaying my GitHub handle publicly on the listing.
+          required: true

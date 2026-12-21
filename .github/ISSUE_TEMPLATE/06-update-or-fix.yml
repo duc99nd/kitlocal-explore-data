@@ -1,0 +1,52 @@
+name: Update or Fix an Existing Resource
+description: Correct metadata, broken links, license info, compatibility evidence, or request removal of a listed resource.
+title: "[Update]: "
+labels:
+  - resource-submission
+  - kind:update
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for changes to a resource already listed on KitLocal Explore. For security vulnerabilities, report privately via Security Advisories instead of opening a public issue.
+  - type: input
+    id: existing_url
+    attributes:
+      label: KitLocal Explore resource URL or slug
+      placeholder: https://kitlocal.dev/explore/mcp/postgresql
+    validations:
+      required: true
+  - type: dropdown
+    id: change_kind
+    attributes:
+      label: Kind of change
+      options:
+        - Metadata or install command update
+        - License or pricing correction
+        - Broken link or archived upstream
+        - Stale verification refresh
+        - Removal request
+    validations:
+      required: true
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Evidence URL (official docs, release notes, or commit)
+      placeholder: https://github.com/org/repo/blob/main/README.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change
+      description: Describe the current text and the verified replacement.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review confirmation
+      options:
+        - label: I understand this issue is public on GitHub and contains no secrets or private contact data.
+          required: true

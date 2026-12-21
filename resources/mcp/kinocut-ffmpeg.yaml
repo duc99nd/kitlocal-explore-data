@@ -1,0 +1,121 @@
+id: mcp-kinocut-ffmpeg
+slug: kinocut-ffmpeg
+type: mcp
+title: Kinocut Guardrailed FFmpeg Video MCP
+summary: "Apache-2.0 local video-editing MCP server built on FFmpeg with non-destructive file checks, loudness and black-frame quality gates, and typed editing operations."
+serverName: tech.kyanitelabs/kinocut
+requiresAuth: no
+tags:
+  - ffmpeg
+  - video
+  - video-editing
+  - audio
+  - captions
+  - local
+  - stdio
+  - uvx
+topics:
+  - video-motion
+  - audio-music
+  - agent-building
+useCases:
+  - Trim, concatenate, reframe to 9:16 vertical shorts, normalize loudness, and burn captions locally using validated FFmpeg operations.
+  - Inspect media streams, extract keyframes, and run automated quality gates for silence or black frames without uploading footage.
+publisher:
+  name: KyaniteLabs
+  url: https://github.com/KyaniteLabs
+sourceUrl: https://github.com/KyaniteLabs/kinocut
+docsUrl: https://github.com/KyaniteLabs/kinocut#readme
+license:
+  spdxId: Apache-2.0
+  name: Apache License 2.0
+  url: https://github.com/KyaniteLabs/kinocut/blob/master/LICENSE
+  source: verified-file
+  openSource: true
+publishedAt: 2026-12-21
+editorialUpdatedAt: 2026-12-21
+compatibility:
+  - agent: claude-code
+    evidenceUrl: https://github.com/KyaniteLabs/kinocut#install
+    note: Requires local FFmpeg on PATH and Python 3.11+ or uv.
+  - agent: codex
+    evidenceUrl: https://github.com/KyaniteLabs/kinocut/blob/master/docs/INSTALL_PLATFORMS.md
+    note: Documented ~/.codex/config.toml configuration using uvx --from kinocut==2.4.0.
+related:
+  - mcp-pixelle-comfyui
+  - mcp-kokoro-tts
+install:
+  - method: uvx
+    client: Claude Code
+    command: claude mcp add kinocut -- uvx --from kinocut==2.4.0 kino --mcp
+    evidenceUrl: https://github.com/KyaniteLabs/kinocut#install
+clientConfigs:
+  - client: Claude Code
+    evidenceUrl: https://github.com/KyaniteLabs/kinocut#install
+    language: bash
+    content: |
+      claude mcp add kinocut -- uvx --from kinocut==2.4.0 kino --mcp
+    note: Requires FFmpeg installed locally on PATH and uv (uvx).
+  - client: Cursor / VS Code
+    evidenceUrl: https://github.com/KyaniteLabs/kinocut#install
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "kinocut": {
+            "command": "uvx",
+            "args": ["--from", "kinocut==2.4.0", "kino", "--mcp"]
+          }
+        }
+      }
+    note: Version-pinned local stdio configuration from the upstream README.
+toolsEvidenceUrl: https://github.com/KyaniteLabs/kinocut#what-your-agent-sees
+tools:
+  - name: video_info
+    access: read
+    note: Probe container metadata, codecs, resolution, frame rate, duration, and audio tracks.
+  - name: video_doctor
+    access: read
+    note: Check local FFmpeg availability and optional transcription or filter capabilities.
+  - name: list_operations
+    access: read
+    note: List available operations within an editing, audio, effects, or QC tool family.
+  - name: describe_operation
+    access: read
+    note: Inspect the full parameter schema for a specific video or audio operation.
+  - name: video_extract_frame
+    access: write
+    note: Export still frames or thumbnails at specified timestamps to a new file.
+  - name: video_trim
+    access: write
+    note: Cut a time range into a new output video file without overwriting the source by default.
+  - name: video_merge
+    access: write
+    note: Concatenate multiple video clips with validated stream compatibility checks.
+  - name: video_add_text
+    access: write
+    note: Render text overlays or burned-in subtitles onto a new output clip.
+  - name: video_add_audio
+    access: write
+    note: Mix or replace audio tracks with loudness normalization.
+  - name: video_shorts
+    access: write
+    note: Reframe landscape footage into vertical short-form clips with optional captions.
+i18n:
+  vi:
+    title: Kinocut Guardrailed FFmpeg Video MCP
+    summary: "MCP server biên tập video cục bộ (Apache-2.0) chạy trên FFmpeg với cơ chế chống ghi đè file gốc, kiểm tra khung hình đen/âm lượng và bộ tool có kiểu dữ liệu chặt chẽ."
+  es:
+    title: Kinocut Guardrailed FFmpeg Video MCP
+    summary: "Servidor MCP local de edición de vídeo con licencia Apache-2.0 basado en FFmpeg, con protección contra sobrescritura, control de calidad de audio/vídeo y herramientas tipadas."
+pricing:
+  model: free
+  evidenceUrl: https://github.com/KyaniteLabs/kinocut#readme
+  checkedAt: 2026-12-21
+  evidence: editorial
+  note: Runs locally on your machine with FFmpeg and Python; no account, upload, or credits required.
+runtime: local
+fieldEvidence:
+  pricing: editorial
+  runtime: client-config
+  requiresAuth: editorial

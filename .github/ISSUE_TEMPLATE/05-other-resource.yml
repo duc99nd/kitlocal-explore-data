@@ -1,0 +1,114 @@
+name: Submit Other Resource (Plugin, Tool, Library, Template)
+description: Propose a plugin, AI tool, library, or starter template for the public KitLocal Explore catalog.
+title: "[Resource]: "
+labels:
+  - resource-submission
+  - kind:new
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for plugins, tools, libraries, or templates. For skills, MCP servers, prompts, or workflows, pick the dedicated form instead. Never paste secrets or private email addresses.
+  - type: dropdown
+    id: resource_type
+    attributes:
+      label: Resource type
+      options:
+        - plugin
+        - tool
+        - library
+        - template
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: e.g. OpenCode
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source repository or homepage URL
+      placeholder: https://github.com/org/repo
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation URL (optional)
+  - type: input
+    id: maintainer
+    attributes:
+      label: Maintainer (GitHub handle or organization)
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      placeholder: MIT, Apache-2.0, or unknown
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+        - unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime (local, remote, or hybrid)
+      options:
+        - local
+        - remote
+        - hybrid
+        - unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: auth
+    attributes:
+      label: API key or account required
+      options:
+        - "no"
+        - "yes"
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases (optional)
+  - type: textarea
+    id: install_command
+    attributes:
+      label: Install command or package name (optional)
+      placeholder: npm install ... or pip install ...
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should be listed
+  - type: input
+    id: existing_url
+    attributes:
+      label: Existing KitLocal Explore URL (optional)
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review and safety confirmation
+      options:
+        - label: I understand this submission and review history are public on GitHub.
+          required: true
+        - label: I confirmed no secrets, tokens, or private contact details are included.
+          required: true

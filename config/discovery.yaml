@@ -1,0 +1,17 @@
+# UTC. The CLI enforces hard daily ceilings as well as these settings.
+registryPages: 30
+npmPages: 10
+repoRequests: 60
+shortlist: 30
+weeklyDownloads: 500
+repoStars: 20
+topicStars: 50
+maxAgeDays: 90
+maxIssuesPerRun: 5
+maxOpenIssues: 20
+issueDay: 1
+staleDays: 30
+revisitDays: 90
+rejectionDays: 180
+keywords: [mcp-server, modelcontextprotocol, claude-code-plugin]
+topics: [mcp-server, agent-skills, claude-skills, claude-code-plugin, codex-skills, prompt-library]

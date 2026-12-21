@@ -1,0 +1,123 @@
+name: Submit a Workflow
+description: Propose a multi-step developer or AI workflow for the public KitLocal Explore catalog.
+title: "[Workflow]: "
+labels:
+  - resource-submission
+  - type:workflow
+  - kind:new
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public on GitHub. Never include API keys, private URLs, or personal contact data.
+  - type: input
+    id: name
+    attributes:
+      label: Workflow title
+      placeholder: e.g. Local-First Document Summarization Pipeline
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source or reference URL
+      placeholder: https://github.com/org/repo or original
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation URL (optional)
+  - type: input
+    id: maintainer
+    attributes:
+      label: Author or maintainer
+      placeholder: "@handle"
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      placeholder: MIT, CC-BY-4.0, CC0-1.0, or unknown
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing / cost tier
+      options:
+        - free
+        - freemium
+        - paid
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases (optional)
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should be listed
+  - type: input
+    id: existing_url
+    attributes:
+      label: Existing KitLocal Explore URL (optional)
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: Concrete outcome when the workflow finishes.
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: Tools, runtimes, accounts, or local files needed before starting.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Ordered steps
+      description: Numbered steps with verification checks for each step.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs_outputs
+    attributes:
+      label: Inputs and outputs
+      description: Starting files/data and expected resulting artifacts.
+  - type: textarea
+    id: resources_used
+    attributes:
+      label: Resources used
+      description: Slugs or URLs of MCP servers, skills, prompts, or tools combined in this workflow.
+  - type: textarea
+    id: cost
+    attributes:
+      label: Cost breakdown
+      description: Free/local steps vs paid API or hosted service requirements.
+  - type: textarea
+    id: free_alternatives
+    attributes:
+      label: Free alternatives (optional)
+      description: Free or local substitutes for any paid step.
+  - type: textarea
+    id: failure_modes
+    attributes:
+      label: Common failure modes
+      description: What can go wrong and how to verify or recover.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review and safety confirmation
+      options:
+        - label: I understand this submission and review history are public on GitHub.
+          required: true
+        - label: I confirmed no secrets, tokens, or private contact details are included.
+          required: true

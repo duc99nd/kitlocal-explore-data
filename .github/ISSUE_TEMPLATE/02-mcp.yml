@@ -1,0 +1,156 @@
+name: Submit an MCP Server
+description: Propose a Model Context Protocol (MCP) server for the public KitLocal Explore catalog.
+title: "[MCP]: "
+labels:
+  - resource-submission
+  - type:mcp
+  - kind:new
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public on GitHub. Never paste real API keys, bearer tokens, passwords, or private email addresses. Use placeholder names like `<YOUR_API_KEY>`.
+  - type: input
+    id: name
+    attributes:
+      label: MCP server name
+      placeholder: e.g. PostgreSQL MCP Server
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official repository or registry URL
+      placeholder: https://github.com/org/mcp-server
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation URL
+      placeholder: https://docs.example.com/mcp
+  - type: input
+    id: maintainer
+    attributes:
+      label: Maintainer (GitHub handle or organization)
+      placeholder: "@org or maintainer name"
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      placeholder: MIT, Apache-2.0, Zlib, or unknown
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Plain description of what this MCP server lets an agent do.
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases (optional)
+      description: List 2-4 tasks developers use this server for.
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should be listed
+  - type: input
+    id: existing_url
+    attributes:
+      label: Existing KitLocal Explore URL (optional)
+      placeholder: https://kitlocal.dev/explore/mcp/...
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime (local, remote, or hybrid)
+      options:
+        - local
+        - remote
+        - hybrid
+        - unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport protocol
+      options:
+        - stdio
+        - streamable-http
+        - sse
+        - stdio + streamable-http
+    validations:
+      required: true
+  - type: textarea
+    id: install_command
+    attributes:
+      label: Install command or client config
+      description: Paste the documented command, remote endpoint URL, or JSON/TOML config using placeholders for secrets.
+  - type: textarea
+    id: tools_list
+    attributes:
+      label: tools/list sample
+      description: List exposed tools and whether each tool is read, write, or exec.
+  - type: dropdown
+    id: auth
+    attributes:
+      label: Authentication / API key required
+      options:
+        - "no"
+        - "yes"
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: env_vars
+    attributes:
+      label: Environment variables
+      description: Variable names only (no values), e.g. DATABASE_URL, GITHUB_TOKEN.
+  - type: input
+    id: network_hosts
+    attributes:
+      label: Network hosts contacted (if any)
+      placeholder: api.example.com, localhost only
+  - type: dropdown
+    id: read_write
+    attributes:
+      label: Read/write behavior
+      options:
+        - read-only
+        - read-write
+        - read-write-exec
+        - unknown
+    validations:
+      required: true
+  - type: input
+    id: health_endpoint
+    attributes:
+      label: Health or remote endpoint URL (for remote servers, optional)
+      placeholder: https://mcp.example.com/mcp
+  - type: textarea
+    id: hosted_disclosure
+    attributes:
+      label: Hosted service disclosure (for remote or hybrid servers)
+      description: State who operates the hosted endpoint and what data leaves the user's machine.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review and safety confirmation
+      options:
+        - label: I understand this submission and review history are public on GitHub.
+          required: true
+        - label: I confirmed no real secrets, tokens, or private contact info are included.
+          required: true

@@ -20,7 +20,7 @@ compatibility:
   - agent: claude-code
     evidenceUrl: "https://github.com/Coding-Solo/godot-mcp#readme"
     note: "Requires local Godot Engine binary + Node.js; communicates with Godot via CLI/GDScript."
-related: [ mcp-unity, mcp-blender ]
+related: [ mcp-unity, mcp-blender, mcp-openvfx ]
 clientConfigs:
   - client: Claude Code
     evidenceUrl: "https://github.com/Coding-Solo/godot-mcp#readme"
@@ -51,6 +51,50 @@ i18n:
   es:
     title: Godot MCP Server (Coding-Solo)
     summary: Servidor MCP con licencia MIT que permite a agentes abrir el editor de Godot, ejecutar proyectos, capturar logs de depuración y crear o editar escenas .tscn y nodos.
+toolsEvidenceUrl: "https://github.com/Coding-Solo/godot-mcp/blob/main/src/index.ts"
+tools:
+  - name: get_godot_version
+    access: read
+    note: Query the installed Godot Engine version string.
+  - name: list_projects
+    access: read
+    note: Discover Godot projects inside a target directory.
+  - name: get_project_info
+    access: read
+    note: Read project.godot metadata, scenes, and configuration settings.
+  - name: get_debug_output
+    access: read
+    note: Read buffered stdout and stderr logs from a running Godot project.
+  - name: get_uid
+    access: read
+    note: Resolve the Godot 4 resource UID for a project file path.
+  - name: create_scene
+    access: write
+    note: Create a new .tscn scene file with a specified root node type.
+  - name: add_node
+    access: write
+    note: Insert and configure a child node inside an existing Godot scene.
+  - name: load_sprite
+    access: write
+    note: Assign a texture asset to a Sprite2D or Sprite3D node in a scene.
+  - name: save_scene
+    access: write
+    note: Save modified scene state or pack a branch as a new .tscn file.
+  - name: export_mesh_library
+    access: write
+    note: Export 3D scene meshes into a Godot MeshLibrary resource for GridMap.
+  - name: update_project_uids
+    access: write
+    note: Resave project resources to refresh Godot 4 UID references.
+  - name: launch_editor
+    access: exec
+    note: Launch the local Godot Editor GUI for a specified project path.
+  - name: run_project
+    access: exec
+    note: Spawn and run a Godot project process with debug output capture.
+  - name: stop_project
+    access: exec
+    note: Terminate the currently running Godot project subprocess.
 pricing:
   model: unknown
 runtime: local

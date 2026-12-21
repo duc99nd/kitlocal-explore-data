@@ -1,7 +1,10 @@
 # Collections are ordered, hand-picked groups of resources. Order here is the display order.
 - id: spring-boot-api-review
   order: 1
-  title: { en: Review a Spring Boot API, vi: Review một API Spring Boot, es: Revisar una API Spring Boot }
+  title:
+    en: Review a Spring Boot API
+    vi: Review một API Spring Boot
+    es: Revisar una API Spring Boot
   description:
     en: Prompts, a workflow and library docs for reviewing and testing Spring Boot services.
     vi: Prompt, quy trình và thư viện để review và kiểm thử dịch vụ Spring Boot.
@@ -10,7 +13,13 @@
     en: Reviewing a Spring Boot REST API means checking far more than controller syntax. Transaction boundaries, Bean Validation annotations, exception-handler leaks, N+1 JPA queries, and missing integration tests are the issues that quietly reach production when reviews rush past the service layer. This collection brings together an end-to-end review workflow, targeted prompts for endpoint audits, JUnit 5 test generation, and concise pull-request summaries, alongside a starter AGENTS.md template tailored for Spring Boot repositories and Spring AI documentation. Use these resources together before merging backend changes so every pull request gets consistent security, performance, and contract checks without repeating boilerplate instructions.
     vi: Review một REST API viết bằng Spring Boot đòi hỏi kiểm tra nhiều hơn là cú pháp controller. Ranh giới transaction, Bean Validation, rò rỉ thông tin qua exception handler, truy vấn JPA N+1 và thiếu test tích hợp là những lỗi dễ lọt lên production khi review vội ở tầng service. Bộ sưu tập này gom một quy trình review đầy đủ, các prompt chuyên biệt để rà soát endpoint, sinh test JUnit 5 và viết mô tả pull request súc tích, kèm mẫu AGENTS.md cho dự án Spring Boot và tài liệu Spring AI. Dùng kết hợp trước khi merge thay đổi backend giúp mọi PR được kiểm tra nhất quán về bảo mật, hiệu năng và contract API mà không phải nhắc lại quy tắc nền mỗi lần.
     es: Revisar una API REST de Spring Boot implica comprobar mucho más que la sintaxis de los controladores. Límites transaccionales, anotaciones de Bean Validation, fugas en manejadores de excepciones, consultas N+1 de JPA y falta de pruebas de integración suelen llegar en silencio a producción cuando se revisa con prisa. Esta colección reúne un flujo completo de revisión, prompts específicos para auditar endpoints, generar pruebas con JUnit 5 y redactar resúmenes claros de pull requests, junto con una plantilla inicial AGENTS.md para repositorios Spring Boot y documentación de Spring AI. Úsalos juntos antes de fusionar cambios de backend para garantizar controles constantes de seguridad, rendimiento y contratos.
-  resourceIds: [wf-review-spring-boot-api, prompt-review-spring-boot-api, prompt-write-junit5-tests, prompt-pr-description, tpl-agents-md-spring-boot, lib-spring-ai]
+  resourceIds:
+    - wf-review-spring-boot-api
+    - prompt-review-spring-boot-api
+    - prompt-write-junit5-tests
+    - prompt-pr-description
+    - tpl-agents-md-spring-boot
+    - lib-spring-ai
   goal:
     en: Catch Spring Boot transaction, validation, and JPA performance regressions before merge with repeatable AI checks and tests.
     vi: Phát hiện sớm lỗi transaction, Bean Validation và hiệu năng JPA trên Spring Boot trước khi merge bằng quy trình kiểm tra và viết test nhất quán.
@@ -34,9 +43,31 @@
   outcome:
     en: Reviewed Spring Boot diff, passing JUnit 5 tests, and a concise PR summary grounded in verified changes.
     vi: Bản diff Spring Boot đã qua rà soát, kèm test JUnit 5 chạy xanh và mô tả PR bám sát thực tế.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Java and Spring Boot backend engineers reviewing REST API pull requests
+    vi: Kỹ sư backend Java và Spring Boot rà soát pull request REST API
+  setupMinutes: 10
+  items:
+    - id: wf-review-spring-boot-api
+      role: required
+    - id: prompt-review-spring-boot-api
+      role: required
+    - id: prompt-write-junit5-tests
+      role: optional
+    - id: prompt-pr-description
+      role: optional
+    - id: tpl-agents-md-spring-boot
+      role: required
+    - id: lib-spring-ai
+      role: optional
 - id: nextjs-with-agents
   order: 2
-  title: { en: Next.js with coding agents, vi: Next.js cùng coding agent, es: Next.js con agentes de código }
+  title:
+    en: Next.js with coding agents
+    vi: Next.js cùng coding agent
+    es: Next.js con agentes de código
   description:
     en: Instructions, MCP servers and review prompts for building Next.js features with an agent.
     vi: Hướng dẫn, MCP server và prompt review để xây tính năng Next.js cùng agent.
@@ -45,7 +76,13 @@
     en: Building Next.js App Router features with a coding agent works best when the agent can see real runtime errors and knows where Server and Client boundaries belong. Without clear guardrails, agents tend to mark entire pages as client components, import server modules into browser bundles, or guess at framework APIs that changed between releases. This collection pairs a step-by-step Next.js feature workflow and an AGENTS.md instruction file with the Next.js DevTools and Playwright MCP servers, a focused Server/Client boundary review prompt, and the Vercel AI SDK. Combine them so your agent inspects live compilation diagnostics, verifies routes in a real browser, and keeps bundles lean.
     vi: Xây tính năng Next.js App Router cùng coding agent hiệu quả nhất khi agent đọc được lỗi runtime thật và nắm rõ ranh giới giữa Server Component với Client Component. Nếu thiếu rào chắn rõ ràng, agent rất dễ gắn 'use client' cho cả trang, import nhầm module server vào bundle trình duyệt, hoặc đoán API đã đổi ở phiên bản mới. Bộ sưu tập này kết hợp quy trình xây tính năng Next.js từng bước và tệp hướng dẫn AGENTS.md với hai MCP server Next.js DevTools và Playwright, prompt rà soát ranh giới Server/Client cùng thư viện AI SDK. Dùng chung để agent tự đọc lỗi biên dịch, kiểm chứng giao diện trên trình duyệt thật và giữ bundle gọn nhẹ.
     es: Desarrollar funciones con Next.js App Router junto a un agente de código funciona mejor cuando el agente ve errores reales en ejecución y distingue claramente los límites entre servidor y cliente. Sin reglas claras, los agentes tienden a marcar páginas enteras como cliente, importar módulos de servidor en el bundle del navegador o adivinar APIs que cambiaron entre versiones. Esta colección combina un flujo paso a paso para Next.js y un archivo AGENTS.md con los servidores MCP Next.js DevTools y Playwright, un prompt enfocado en revisar límites Server/Client y Vercel AI SDK para mantener los bundles ligeros y verificar rutas reales.
-  resourceIds: [wf-nextjs-feature-with-agent, tpl-agents-md-nextjs, mcp-next-devtools, mcp-playwright, prompt-nextjs-boundary-review, lib-ai-sdk]
+  resourceIds:
+    - wf-nextjs-feature-with-agent
+    - tpl-agents-md-nextjs
+    - mcp-next-devtools
+    - mcp-playwright
+    - prompt-nextjs-boundary-review
+    - lib-ai-sdk
   goal:
     en: Ship App Router features cleanly with Server/Client boundaries, live Next.js compilation diagnostics, and real browser checks.
     vi: Xây dựng tính năng Next.js App Router đúng ranh giới Server/Client, có chẩn đoán biên dịch trực tiếp và kiểm chứng trên trình duyệt thật.
@@ -69,9 +106,31 @@
   outcome:
     en: App Router feature built with verified RSC boundaries, minimal client JS bundle, and browser-tested UI flows.
     vi: Tính năng App Router hoàn chỉnh, giữ bundle client gọn và đã được kiểm chứng trực tiếp trên trình duyệt.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Next.js App Router engineers pairing with a coding agent
+    vi: Lập trình viên Next.js App Router làm việc cùng coding agent
+  setupMinutes: 15
+  items:
+    - id: wf-nextjs-feature-with-agent
+      role: required
+    - id: tpl-agents-md-nextjs
+      role: required
+    - id: mcp-next-devtools
+      role: required
+    - id: mcp-playwright
+      role: required
+    - id: prompt-nextjs-boundary-review
+      role: optional
+    - id: lib-ai-sdk
+      role: optional
 - id: agent-project-setup
   order: 3
-  title: { en: Set up a project for agents, vi: Chuẩn bị dự án cho agent, es: Preparar un proyecto para agentes }
+  title:
+    en: Set up a project for agents
+    vi: Chuẩn bị dự án cho agent
+    es: Preparar un proyecto para agentes
   description:
     en: Project instruction files, skills and context tools that make coding agents more predictable.
     vi: Tệp hướng dẫn dự án, skill và công cụ ngữ cảnh giúp coding agent dự đoán được hơn.
@@ -80,7 +139,13 @@
     en: Most frustrations with coding agents come from missing repository context rather than weak models. When an agent does not know your package manager, test command, folder conventions, or security rules, it spends turns guessing and leaves inconsistent diffs behind. This collection gathers reusable starter templates for CLAUDE.md and AGENTS.md across Next.js and Spring Boot repositories, a skill-creator guide for packaging recurring team workflows, the Context7 MCP server for pulling up-to-date library documentation, and Claude Code itself. Start here whenever you onboard a new repository or standardize how your engineering team shares conventions across different AI coding assistants.
     vi: Phần lớn trải nghiệm kém với coding agent xuất phát từ việc thiếu ngữ cảnh kho mã hơn là do mô hình yếu. Khi agent không biết bạn dùng trình quản lý gói nào, lệnh chạy test ra sao, quy ước thư mục hay rào chắn bảo mật thế nào, nó sẽ tốn lượt để đoán và tạo ra các diff thiếu nhất quán. Bộ sưu tập này tập hợp các mẫu khởi đầu CLAUDE.md và AGENTS.md cho dự án Next.js và Spring Boot, hướng dẫn tạo skill để đóng gói quy trình lặp lại của nhóm, MCP server Context7 giúp tra tài liệu thư viện cập nhật, cùng công cụ Claude Code. Hãy bắt đầu từ đây mỗi khi chuẩn hóa một kho mã mới cho trợ lý lập trình AI.
     es: La mayoría de los tropiezos con agentes de código vienen por falta de contexto del repositorio más que por limitaciones del modelo. Cuando un agente desconoce tu gestor de paquetes, comando de pruebas, convenciones o reglas de seguridad, gasta turnos adivinando y deja diffs inconsistentes. Esta colección reúne plantillas iniciales para CLAUDE.md y AGENTS.md en proyectos Next.js y Spring Boot, una guía para crear skills con flujos repetibles del equipo, el servidor MCP Context7 para consultar documentación actualizada de librerías y Claude Code. Empieza aquí al estandarizar un repositorio para asistentes de código.
-  resourceIds: [tpl-claude-md-starter, tpl-agents-md-nextjs, tpl-agents-md-spring-boot, skill-skill-creator, mcp-context7, tool-claude-code]
+  resourceIds:
+    - tpl-claude-md-starter
+    - tpl-agents-md-nextjs
+    - tpl-agents-md-spring-boot
+    - skill-skill-creator
+    - mcp-context7
+    - tool-claude-code
   goal:
     en: Give coding agents deterministic repository rules, up-to-date framework docs, and repeatable team workflows from commit one.
     vi: Trang bị sẵn quy tắc kho mã, tài liệu thư viện cập nhật và quy trình lặp lại để coding agent hoạt động ổn định ngay từ đầu.
@@ -104,9 +169,34 @@
   outcome:
     en: Standardised repository instructions and version-accurate context shared cleanly across teammates and agents.
     vi: Kho mã có bộ quy tắc chuẩn hóa và ngữ cảnh thư viện chính xác dùng chung cho cả đội và các coding agent.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Engineering teams onboarding a repository for coding agents
+    vi: Đội ngũ kỹ thuật chuẩn hóa repository cho coding agent
+  setupMinutes: 15
+  items:
+    - id: tpl-claude-md-starter
+      role: required
+    - id: tpl-agents-md-nextjs
+      role: optional
+    - id: tpl-agents-md-spring-boot
+      role: optional
+    - id: skill-skill-creator
+      role: required
+    - id: mcp-context7
+      role: required
+    - id: tool-claude-code
+      role: optional
+  freeAlternatives:
+    - en: Use the free CLAUDE.md or AGENTS.md starter templates with any free-tier or local coding CLI instead of a paid subscription.
+      vi: Dùng các mẫu CLAUDE.md hoặc AGENTS.md miễn phí cùng CLI miễn phí hoặc mô hình chạy local thay cho gói trả phí.
 - id: devops-and-incidents
   order: 4
-  title: { en: DevOps and incidents, vi: DevOps và sự cố, es: DevOps e incidentes }
+  title:
+    en: DevOps and incidents
+    vi: DevOps và sự cố
+    es: DevOps e incidentes
   description:
     en: Infrastructure tooling and a workflow for handling and documenting incidents.
     vi: Công cụ hạ tầng và quy trình xử lý, ghi nhận sự cố.
@@ -115,7 +205,14 @@
     en: During a production outage or a risky schema change, engineers rarely have time to invent checklists from scratch. Clear triage order, safe rollback steps, and structured timelines are what keep a stressful incident from turning into a secondary outage. This collection combines an incident-debugging workflow and a safe database-migration runbook with prompts for diagnosing stack traces, drafting migration plans, and writing blameless postmortems, plus a reusable incident-report template and the Terraform MCP server for inspecting infrastructure documentation. Keep these resources bookmarked for on-call rotations, pre-deploy readiness reviews, and post-incident follow-ups that produce concrete action items.
     vi: Khi production gặp sự cố hoặc cần chạy một đợt migration cơ sở dữ liệu rủi ro, kỹ sư hiếm khi có thời gian tự dựng checklist từ đầu. Thứ tự khoanh vùng rõ ràng, bước rollback an toàn và dòng thời gian đầy đủ là yếu tố giúp sự cố không lan thành lỗi dây chuyền. Bộ sưu tập này kết hợp quy trình gỡ lỗi sự cố và sổ tay migration an toàn với các prompt chẩn đoán stack trace, lập kế hoạch migration và viết postmortem không đổ lỗi, kèm mẫu báo cáo sự cố và Terraform MCP server để tra cứu hạ tầng. Lưu sẵn bộ này cho ca trực on-call, bước rà soát trước khi phát hành và tổng kết sau sự cố.
     es: Durante una caída en producción o una migración de esquema arriesgada, rara vez hay tiempo para improvisar listas de control. Un orden claro de triaje, pasos seguros de reversión y cronologías estructuradas evitan que un incidente derive en otro fallo. Esta colección combina un flujo de depuración de incidentes y un manual de migración segura con prompts para diagnosticar stack traces, planificar migraciones y redactar postmortems sin culpas, además de una plantilla de informe de incidente y el servidor MCP de Terraform. Tenlos a mano para guardias, revisiones previas a despliegue y seguimiento posterior.
-  resourceIds: [wf-debug-production-incident, prompt-debug-stack-trace, prompt-blameless-postmortem, mcp-terraform, wf-safe-database-migration, prompt-generate-migration-plan, tpl-incident-report]
+  resourceIds:
+    - wf-debug-production-incident
+    - prompt-debug-stack-trace
+    - prompt-blameless-postmortem
+    - mcp-terraform
+    - wf-safe-database-migration
+    - prompt-generate-migration-plan
+    - tpl-incident-report
   goal:
     en: Triage live incidents, execute reversible schema/infra changes, and publish blameless postmortems backed by observed facts.
     vi: Khoanh vùng sự cố production nhanh, triển khai thay đổi schema/hạ tầng có đường lùi và viết postmortem trung thực.
@@ -139,9 +236,33 @@
   outcome:
     en: Disciplined incident mitigation, verified rollback plan, and review-ready blameless postmortem.
     vi: Quy trình xử lý sự cố bài bản, kế hoạch thay đổi có điểm dừng an toàn và báo cáo postmortem hoàn chỉnh.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: SRE, DevOps, and backend engineers handling on-call incidents and migrations
+    vi: Kỹ sư SRE, DevOps và backend xử lý sự cố on-call và migration
+  setupMinutes: 10
+  items:
+    - id: wf-debug-production-incident
+      role: required
+    - id: prompt-debug-stack-trace
+      role: required
+    - id: prompt-blameless-postmortem
+      role: optional
+    - id: mcp-terraform
+      role: optional
+    - id: wf-safe-database-migration
+      role: optional
+    - id: prompt-generate-migration-plan
+      role: optional
+    - id: tpl-incident-report
+      role: required
 - id: team-docs-and-onboarding
   order: 5
-  title: { en: Team docs and onboarding, vi: Tài liệu nhóm và onboarding, es: Documentación de equipo e incorporación }
+  title:
+    en: Team docs and onboarding
+    vi: Tài liệu nhóm và onboarding
+    es: Documentación de equipo e incorporación
   description:
     en: Templates and prompts for onboarding to a codebase, writing decisions down and keeping reviews consistent.
     vi: Mẫu và prompt để làm quen codebase, ghi lại quyết định và giữ review nhất quán.
@@ -150,7 +271,16 @@
     en: Good engineering documentation lowers the cost of every future change, yet teams often postpone writing ADRs, contributing guides, and pull-request templates until tribal knowledge starts slowing everyone down. This collection pairs a structured codebase-onboarding workflow with ready-to-use templates for Architecture Decision Records, contributing guides, and pull requests, alongside practical prompts for explaining legacy code, writing clear commit messages, summarizing long technical threads, reviewing API designs, and refactoring for readability. Use it when welcoming new teammates, capturing architectural trade-offs before context fades, or tightening review habits across a growing codebase.
     vi: Tài liệu kỹ thuật tốt giúp giảm chi phí cho mọi thay đổi về sau, nhưng nhiều nhóm thường trì hoãn viết ADR, hướng dẫn đóng góp hay mẫu pull request cho tới khi kiến thức truyền miệng làm chậm cả đội. Bộ sưu tập này kết hợp quy trình làm quen codebase bài bản với các mẫu dùng ngay cho Architecture Decision Record, hướng dẫn đóng góp và mô tả PR, cùng bộ prompt giải thích mã cũ, viết commit rõ ý, tóm tắt thảo luận kỹ thuật, rà soát thiết kế API và tái cấu trúc dễ đọc. Rất hữu ích khi đón thành viên mới, lưu lại lý do kiến trúc trước khi ngữ cảnh trôi mất, hoặc chuẩn hóa thói quen review.
     es: La buena documentación técnica reduce el coste de cada cambio futuro, aunque muchos equipos posponen redactar ADRs, guías de contribución y plantillas de PR hasta que el conocimiento tácito frena a todos. Esta colección combina un flujo estructurado para explorar un repositorio con plantillas listas para Registros de Decisiones de Arquitectura, guías de contribución y pull requests, junto a prompts para explicar código legado, redactar commits claros, resumir hilos técnicos, revisar diseños de API y refactorizar pensando en la legibilidad. Ideal al incorporar personas o documentar decisiones clave.
-  resourceIds: [wf-onboard-to-a-codebase, prompt-explain-legacy-code, tpl-adr, tpl-contributing-guide, tpl-pull-request-template, prompt-write-commit-message, prompt-summarize-technical-discussion, prompt-api-design-review, prompt-refactor-for-readability]
+  resourceIds:
+    - wf-onboard-to-a-codebase
+    - prompt-explain-legacy-code
+    - tpl-adr
+    - tpl-contributing-guide
+    - tpl-pull-request-template
+    - prompt-write-commit-message
+    - prompt-summarize-technical-discussion
+    - prompt-api-design-review
+    - prompt-refactor-for-readability
   goal:
     en: Onboard engineers faster and standardize ADRs, PRs, API reviews, and architecture decisions across the team.
     vi: Rút ngắn thời gian làm quen codebase cho thành viên mới và chuẩn hóa ADR, PR, review API trong toàn đội.
@@ -174,9 +304,37 @@
   outcome:
     en: Self-serve onboarding docs, durable architectural records, and cleaner day-to-day code reviews.
     vi: Kho tài liệu nội bộ tự phục vụ được, lưu vết quyết định kiến trúc rõ ràng và review code nhất quán.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Tech leads and engineers writing ADRs, contributing guides, and onboarding docs
+    vi: Tech lead và kỹ sư viết ADR, hướng dẫn đóng góp và tài liệu onboarding
+  setupMinutes: 10
+  items:
+    - id: wf-onboard-to-a-codebase
+      role: required
+    - id: prompt-explain-legacy-code
+      role: optional
+    - id: tpl-adr
+      role: required
+    - id: tpl-contributing-guide
+      role: required
+    - id: tpl-pull-request-template
+      role: required
+    - id: prompt-write-commit-message
+      role: optional
+    - id: prompt-summarize-technical-discussion
+      role: optional
+    - id: prompt-api-design-review
+      role: optional
+    - id: prompt-refactor-for-readability
+      role: optional
 - id: ready-made-roles
   order: 6
-  title: { en: Ready-made role prompts, vi: Prompt vai trò làm sẵn, es: Prompts de rol listos para usar }
+  title:
+    en: Ready-made role prompts
+    vi: Prompt vai trò làm sẵn
+    es: Prompts de rol listos para usar
   description:
     en: Public-domain (CC0) "act as" prompts from prompts.chat for terminals, code review, testing, git and more.
     vi: Prompt "đóng vai" thuộc phạm vi công cộng (CC0) từ prompts.chat cho terminal, review code, kiểm thử, git và hơn nữa.
@@ -185,7 +343,25 @@
     en: Sometimes you want a fast, single-turn persona rather than a multi-step engineering workflow—for example, simulating a Linux or SQL terminal, getting a quick second look at accessibility issues, drafting a Graphviz diagram, or rehearsing an architecture question. This collection gathers 18 public-domain (CC0 1.0) role prompts adapted from the prompts.chat community repository, each converted into an interactive KitLocal prompt builder with editable variables instead of hard-coded final sentences. Every entry retains its original author attribution and CC0 license so you can inspect, customize, and copy the prompt into any LLM chat without licensing friction.
     vi: Đôi khi bạn chỉ cần một vai trò phản hồi nhanh trong một lượt thay vì một quy trình kỹ thuật nhiều bước—chẳng hạn giả lập terminal Linux hoặc SQL, kiểm tra nhanh vấn đề trợ năng, phác thảo sơ đồ Graphviz, hay thử hỏi đáp kiến trúc hệ thống. Bộ sưu tập này tập hợp 18 prompt đóng vai thuộc phạm vi công cộng (CC0 1.0) chọn lọc từ kho cộng đồng prompts.chat, được chuyển sang trình điền biến tương tác của KitLocal thay vì câu kết cứng nhắc. Mọi mục đều giữ nguyên ghi nhận tác giả gốc và giấy phép CC0 để bạn xem, tùy chỉnh biến và sao chép sang bất kỳ công cụ LLM nào mà không vướng bản quyền.
     es: "A veces solo necesitas una persona rápida de un turno en lugar de un flujo largo de ingeniería: simular una terminal Linux o SQL, revisar problemas de accesibilidad, bocetar un diagrama Graphviz o ensayar una pregunta de arquitectura. Esta colección reúne 18 prompts de rol de dominio público (CC0 1.0) adaptados de prompts.chat, convertidos en constructores interactivos de KitLocal con variables editables. Cada entrada conserva su atribución original y licencia CC0 para personalizarla y copiarla en cualquier LLM sin fricciones."
-  resourceIds: [prompt-pc-linux-terminal, prompt-pc-javascript-console, prompt-pc-sql-terminal, prompt-pc-python-interpreter, prompt-pc-code-reviewer, prompt-pc-unit-test-writer, prompt-pc-qa-tester, prompt-pc-accessibility-auditor, prompt-pc-conventional-commit-generator, prompt-pc-tech-writer, prompt-pc-it-architect, prompt-pc-stackoverflow-answer, prompt-pc-git-github-expert, prompt-pc-cyber-security-specialist, prompt-pc-machine-learning-engineer, prompt-pc-graphviz-diagram-generator, prompt-pc-software-mentor, prompt-pc-prompt-enhancer]
+  resourceIds:
+    - prompt-pc-linux-terminal
+    - prompt-pc-javascript-console
+    - prompt-pc-sql-terminal
+    - prompt-pc-python-interpreter
+    - prompt-pc-code-reviewer
+    - prompt-pc-unit-test-writer
+    - prompt-pc-qa-tester
+    - prompt-pc-accessibility-auditor
+    - prompt-pc-conventional-commit-generator
+    - prompt-pc-tech-writer
+    - prompt-pc-it-architect
+    - prompt-pc-stackoverflow-answer
+    - prompt-pc-git-github-expert
+    - prompt-pc-cyber-security-specialist
+    - prompt-pc-machine-learning-engineer
+    - prompt-pc-graphviz-diagram-generator
+    - prompt-pc-software-mentor
+    - prompt-pc-prompt-enhancer
   goal:
     en: Run fast single-turn specialist personas (terminals, QA, security, commit drafts, and code review) using editable variable builders.
     vi: Chạy nhanh các vai trò chuyên môn một lượt (terminal, QA, bảo mật, commit và review code) qua form biến tương tác.
@@ -209,9 +385,55 @@
   outcome:
     en: Fast, structured single-turn answers formatted cleanly for immediate debugging, testing, or documentation.
     vi: Câu trả lời chuyên biệt trong một lượt, đúng định dạng để gỡ lỗi, viết test hoặc tài liệu hóa ngay.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Developers wanting quick single-turn role prompts for debugging, QA, and docs
+    vi: Lập trình viên cần prompt vai trò một lượt nhanh cho gỡ lỗi, QA và tài liệu
+  setupMinutes: 5
+  items:
+    - id: prompt-pc-linux-terminal
+      role: optional
+    - id: prompt-pc-javascript-console
+      role: optional
+    - id: prompt-pc-sql-terminal
+      role: required
+    - id: prompt-pc-python-interpreter
+      role: optional
+    - id: prompt-pc-code-reviewer
+      role: required
+    - id: prompt-pc-unit-test-writer
+      role: required
+    - id: prompt-pc-qa-tester
+      role: optional
+    - id: prompt-pc-accessibility-auditor
+      role: optional
+    - id: prompt-pc-conventional-commit-generator
+      role: optional
+    - id: prompt-pc-tech-writer
+      role: optional
+    - id: prompt-pc-it-architect
+      role: optional
+    - id: prompt-pc-stackoverflow-answer
+      role: optional
+    - id: prompt-pc-git-github-expert
+      role: optional
+    - id: prompt-pc-cyber-security-specialist
+      role: optional
+    - id: prompt-pc-machine-learning-engineer
+      role: optional
+    - id: prompt-pc-graphviz-diagram-generator
+      role: optional
+    - id: prompt-pc-software-mentor
+      role: optional
+    - id: prompt-pc-prompt-enhancer
+      role: optional
 - id: programmatic-video-with-agents
   order: 7
-  title: { en: Programmatic video with agents, vi: Làm video bằng code cùng agent, es: Video programático con agentes }
+  title:
+    en: Programmatic video with agents
+    vi: Làm video bằng code cùng agent
+    es: Video programático con agentes
   description:
     en: Build editable motion graphics and product walkthroughs with code.
     vi: Dựng đồ họa chuyển động và video giới thiệu sản phẩm có thể chỉnh sửa bằng mã.
@@ -220,7 +442,11 @@
     en: Start with the interaction viewers need to understand and draft a short sequence of shots before assembling the video. Use the Remotion skill when your starting point is a set of interface designs. Brag helps turn a working site into a short product launch video, while Huashu Motion gives you a way to revise individual frames in an explainer. Review the timing of your captions and the placement of important content at the intended output size. Then inspect a low-resolution export and correct any animation that draws attention away from the action on screen.
     vi: Bắt đầu từ thao tác người xem cần hiểu, rồi lập danh sách cảnh trước khi dựng video. Dùng skill Remotion khi đầu vào là một bộ thiết kế giao diện. Brag phù hợp khi muốn giới thiệu nhanh một trang web đang hoạt động, còn Huashu Motion hỗ trợ góp ý và chỉnh sửa video giải thích theo từng khung hình. Kiểm tra thời điểm hiện phụ đề và vị trí nội dung quan trọng ở kích thước xuất dự kiến. Sau đó xem bản xuất độ phân giải thấp để sửa những chuyển động làm người xem mất tập trung vào thao tác chính.
     es: Empieza por la interacción que el espectador debe comprender y redacta una secuencia corta de tomas antes de montar el video. Usa la skill de Remotion cuando partas de diseños de interfaz. Brag ayuda a convertir un sitio en funcionamiento en un video breve de lanzamiento, mientras que Huashu Motion permite revisar fotogramas individuales en un video explicativo. Comprueba los tiempos de los subtítulos y el encuadre en la resolución final, exporta una prueba ligera y corrige animaciones que distraigan de la acción principal.
-  resourceIds: [skill-stitch-remotion, skill-brag-launch-video, skill-huashu-motion, skill-animation-performance]
+  resourceIds:
+    - skill-stitch-remotion
+    - skill-brag-launch-video
+    - skill-huashu-motion
+    - skill-animation-performance
   goal:
     en: Produce editable, smooth product launch and explainer videos in code instead of brittle manual timeline cuts.
     vi: Tạo video ra mắt sản phẩm và video giải thích dựng bằng mã nguồn có thể chỉnh sửa linh hoạt và mượt mà.
@@ -244,9 +470,27 @@
   outcome:
     en: Version-controlled Remotion video project ready for crisp final MP4/WebM encoding and future edits.
     vi: Mã nguồn video kiểm soát bằng Git, sẵn sàng xuất bản sắc nét và dễ cập nhật về sau.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Frontend developers and founders building product launch videos in code
+    vi: Lập trình viên frontend và founder dựng video giới thiệu sản phẩm bằng code
+  setupMinutes: 15
+  items:
+    - id: skill-stitch-remotion
+      role: required
+    - id: skill-brag-launch-video
+      role: optional
+    - id: skill-huashu-motion
+      role: optional
+    - id: skill-animation-performance
+      role: required
 - id: ai-visual-director-studio
   order: 8
-  title: { en: AI visual director studio, vi: Studio đạo diễn hình ảnh AI, es: Estudio de dirección visual IA }
+  title:
+    en: AI visual director studio
+    vi: Studio đạo diễn hình ảnh AI
+    es: Estudio de dirección visual IA
   description:
     en: Plan AI video shots, image briefs and diagrams with a shared visual direction.
     vi: Lên cảnh quay AI, yêu cầu tạo ảnh và sơ đồ theo cùng định hướng thị giác.
@@ -255,7 +499,11 @@
     en: Write down who or what appears in the scene, where the light comes from, and what should stay consistent between shots. The video direction skill helps you turn that brief into a sequence with camera and audio cues. Use the image direction skill to work through framing, lighting and materials one choice at a time. When an idea depends on spatial relationships, sketch the scene or process with the diagram skills before requesting an image. Keep a record of the brief and reviewed references so later revisions start from the same decisions.
     vi: Ghi lại chủ thể trong cảnh, hướng ánh sáng và các chi tiết cần giữ nhất quán giữa các góc quay. Skill đạo diễn video giúp chuyển yêu cầu đó thành chuỗi cảnh có chỉ dẫn về góc máy và âm thanh. Dùng skill định hướng hình ảnh để thử từng lựa chọn về khung hình, ánh sáng và chất liệu. Nếu ý tưởng phụ thuộc vào quan hệ không gian, hãy dùng các skill sơ đồ để phác cảnh hoặc quy trình trước khi yêu cầu tạo ảnh. Lưu yêu cầu gốc và tư liệu đã duyệt để các lần chỉnh sửa tiếp theo bám sát lựa chọn ban đầu.
     es: Define quién o qué aparece en la escena, de dónde proviene la luz y qué elementos deben mantenerse coherentes entre tomas. La skill de dirección de video convierte ese brief en una secuencia con indicaciones de cámara y audio. Usa la skill de dirección de imagen para ajustar encuadre, iluminación y materiales paso a paso. Cuando una idea dependa de relaciones espaciales, boceta primero la escena o el proceso con las skills de diagramas antes de generar imágenes y conserva el brief aprobado para futuras iteraciones.
-  resourceIds: [skill-smixs-visual-director, skill-smixs-image-direction, skill-baoyu-diagram, skill-diagram-design]
+  resourceIds:
+    - skill-smixs-visual-director
+    - skill-smixs-image-direction
+    - skill-baoyu-diagram
+    - skill-diagram-design
   goal:
     en: Keep framing, lighting, materials, and explanatory diagrams visually consistent across multi-shot AI media briefs.
     vi: Giữ thống nhất khung hình, ánh sáng, chất liệu và sơ đồ minh họa xuyên suốt chuỗi ảnh và video AI.
@@ -279,9 +527,27 @@
   outcome:
     en: Cohesive visual brief, shot cues, and matching explanatory diagrams ready for image/video generation.
     vi: Bộ brief thị giác đồng nhất kèm phân cảnh và sơ đồ sẵn sàng cho khâu tạo ảnh hoặc dựng video.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Designers, developers, and creators planning consistent AI images, shots, and diagrams
+    vi: Nhà thiết kế, lập trình viên và người sáng tạo lên brief ảnh, cảnh quay và sơ đồ AI
+  setupMinutes: 10
+  items:
+    - id: skill-smixs-visual-director
+      role: required
+    - id: skill-smixs-image-direction
+      role: required
+    - id: skill-baoyu-diagram
+      role: optional
+    - id: skill-diagram-design
+      role: optional
 - id: vibe-coding-production-ui
   order: 9
-  title: { en: Production UI with coding agents, vi: Dựng UI production cùng coding agent, es: UI de producción con agentes de código }
+  title:
+    en: Production UI with coding agents
+    vi: Dựng UI production cùng coding agent
+    es: UI de producción con agentes de código
   description:
     en: Build web interfaces with reusable components, keyboard access and measured performance.
     vi: Dựng giao diện web với thành phần dùng lại, hỗ trợ bàn phím và hiệu năng đo được.
@@ -290,7 +556,12 @@
     en: Extract shared rules and tokens before implementing the first screen. Give the agent a primary user flow and enough examples to handle loading, empty, error and populated states. Use the Stitch dashboard skill for the screen structure and the shadcn/ui skill when the repository uses that component system. Check each major interaction with the keyboard and review accessible names and focus behavior. Finish by measuring loading and interaction performance on representative hardware. Record the findings with the affected URL and reproduction steps so they can be fixed and verified.
     vi: Trích xuất quy tắc chung và token trước khi triển khai màn hình đầu tiên. Cung cấp luồng người dùng chính và ví dụ cho các trạng thái đang tải, trống, có lỗi và có dữ liệu. Dùng skill dashboard Stitch để dựng cấu trúc màn hình và skill shadcn/ui nếu repo dùng hệ thành phần này. Kiểm tra mỗi tương tác chính bằng bàn phím, rà lại nhãn trợ năng và cách chuyển tiêu điểm. Cuối cùng, đo tốc độ tải và phản hồi trên thiết bị đại diện, rồi ghi URL bị ảnh hưởng và các bước tái hiện để kiểm chứng sau khi sửa.
     es: Extrae reglas compartidas y tokens antes de implementar la primera pantalla. Proporciona al agente el flujo principal y ejemplos claros para estados de carga, vacío, error y contenido. Usa la skill Stitch dashboard para la estructura y la de shadcn/ui cuando el proyecto emplee ese sistema. Verifica cada interacción clave con teclado, revisa nombres accesibles y comportamiento del foco, y mide la carga e interactividad en hardware representativo anotando cada URL y pasos de reproducción.
-  resourceIds: [skill-stitch-dashboard, skill-stitch-design-md, skill-shadcn-component-workflow, skill-web-accessibility-audit, skill-web-performance-audit]
+  resourceIds:
+    - skill-stitch-dashboard
+    - skill-stitch-design-md
+    - skill-shadcn-component-workflow
+    - skill-web-accessibility-audit
+    - skill-web-performance-audit
   goal:
     en: Turn design tokens and reusable components into accessible, responsive web UIs backed by real browser checks.
     vi: Chuyển design token và hệ thành phần dùng lại thành giao diện web responsive, đạt chuẩn trợ năng và hiệu năng đo thực tế.
@@ -317,6 +588,23 @@
   outcome:
     en: Production-ready UI tokens, clean accessible components, and verified desktop/mobile rendering.
     vi: Bộ design token hoàn chỉnh, component sạch chuẩn trợ năng và đã kiểm chứng hiển thị đa kích thước màn hình.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Frontend engineers shipping accessible React, Next.js, and Tailwind interfaces
+    vi: Kỹ sư frontend xây dựng giao diện React, Next.js và Tailwind đạt chuẩn trợ năng
+  setupMinutes: 15
+  items:
+    - id: skill-stitch-dashboard
+      role: optional
+    - id: skill-stitch-design-md
+      role: required
+    - id: skill-shadcn-component-workflow
+      role: required
+    - id: skill-web-accessibility-audit
+      role: required
+    - id: skill-web-performance-audit
+      role: optional
 - id: make-browser-game-with-agent
   order: 10
   title:
@@ -324,42 +612,13 @@
     vi: Làm game trình duyệt cùng coding agent
     es: Crear un juego de navegador con un agente
   description:
-    en: Fixed-timestep loops, Three.js budgets, pixel sprite specs, level pacing,
-      and Web Audio SFX for HTML5 games.
-    vi: Vòng lặp bước thời gian cố định, ngân sách Three.js, đặc tả sprite pixel,
-      cân bằng màn chơi và âm thanh Web Audio.
-    es: Bucles de paso fijo, presupuestos Three.js, hojas de sprites pixel, balanceo
-      de niveles y efectos Web Audio.
+    en: Fixed-timestep loops, Three.js budgets, pixel sprite specs, level pacing, and Web Audio SFX for HTML5 games.
+    vi: Vòng lặp bước thời gian cố định, ngân sách Three.js, đặc tả sprite pixel, cân bằng màn chơi và âm thanh Web Audio.
+    es: Bucles de paso fijo, presupuestos Three.js, hojas de sprites pixel, balanceo de niveles y efectos Web Audio.
   intro:
-    en: Shipping a smooth browser game with a coding agent fails most often on frame
-      timing, unbounded Three.js draw calls, and jittery sprite pivots rather
-      than game ideas. Without explicit engineering constraints, agents mix
-      simulation state inside React effects, scale physics by raw frame delta,
-      or spawn dozens of unmerged geometries per frame. This collection pairs
-      fixed-timestep Canvas and Phaser loop architecture with strict WebGL
-      instancing budgets, seeded level-progression playtest rubrics, consistent
-      pixel-art sprite grid specs, and a zero-dependency Web Audio synthesizer
-      module. Use these prompts together so your game simulates
-      deterministically, stays responsive across tab switches and mobile
-      viewports, and maintains locked frame pacing without external sound files
-      or third-party engines.
-    vi: Làm một tựa game trình duyệt mượt mà cùng coding agent thường gặp trục trặc
-      ở nhịp khung hình, số lượng draw call Three.js tăng mất kiểm soát và điểm
-      neo sprite bị lệch khi cắt lưới, hơn là thiếu ý tưởng gameplay. Nếu không
-      đặt rào chắn kỹ thuật rõ ràng, agent dễ gộp logic mô phỏng vào render,
-      tính vật lý theo delta thô hoặc tạo hàng trăm mesh rời rạc mỗi giây. Bộ
-      sưu tập này kết hợp kiến trúc vòng lặp bước thời gian cố định cho Canvas
-      và Phaser với ngân sách tối ưu Three.js/WebGL, tiêu chí cân bằng độ khó
-      qua giả lập có seed, đặc tả sprite pixel-art chuẩn lưới và module âm thanh
-      Web Audio không cần tệp ngoài. Dùng kết hợp để game chạy ổn định 60fps
-      trên máy tính lẫn điện thoại.
-    es: Crear un juego de navegador fluido junto a un agente falla con mayor
-      frecuencia por el control del tiempo por cuadro, exceso de draw calls en
-      Three.js y pivotes inconsistentes en los sprites. Esta colección reúne una
-      arquitectura de bucle de paso fijo en Canvas o Phaser, presupuesto
-      estricto para escenas Three.js, rúbricas de balanceo y pruebas
-      automatizadas, especificaciones de grillas pixel-art y síntesis de audio
-      sin dependencias con Web Audio API.
+    en: Shipping a smooth browser game with a coding agent fails most often on frame timing, unbounded Three.js draw calls, and jittery sprite pivots rather than game ideas. Without explicit engineering constraints, agents mix simulation state inside React effects, scale physics by raw frame delta, or spawn dozens of unmerged geometries per frame. This collection pairs fixed-timestep Canvas and Phaser loop architecture with strict WebGL instancing budgets, seeded level-progression playtest rubrics, consistent pixel-art sprite grid specs, and a zero-dependency Web Audio synthesizer module. Use these prompts together so your game simulates deterministically, stays responsive across tab switches and mobile viewports, and maintains locked frame pacing without external sound files or third-party engines.
+    vi: Làm một tựa game trình duyệt mượt mà cùng coding agent thường gặp trục trặc ở nhịp khung hình, số lượng draw call Three.js tăng mất kiểm soát và điểm neo sprite bị lệch khi cắt lưới, hơn là thiếu ý tưởng gameplay. Nếu không đặt rào chắn kỹ thuật rõ ràng, agent dễ gộp logic mô phỏng vào render, tính vật lý theo delta thô hoặc tạo hàng trăm mesh rời rạc mỗi giây. Bộ sưu tập này kết hợp kiến trúc vòng lặp bước thời gian cố định cho Canvas và Phaser với ngân sách tối ưu Three.js/WebGL, tiêu chí cân bằng độ khó qua giả lập có seed, đặc tả sprite pixel-art chuẩn lưới và module âm thanh Web Audio không cần tệp ngoài. Dùng kết hợp để game chạy ổn định 60fps trên máy tính lẫn điện thoại.
+    es: Crear un juego de navegador fluido junto a un agente falla con mayor frecuencia por el control del tiempo por cuadro, exceso de draw calls en Three.js y pivotes inconsistentes en los sprites. Esta colección reúne una arquitectura de bucle de paso fijo en Canvas o Phaser, presupuesto estricto para escenas Three.js, rúbricas de balanceo y pruebas automatizadas, especificaciones de grillas pixel-art y síntesis de audio sin dependencias con Web Audio API.
   resourceIds:
     - prompt-game-browser-loop-architecture
     - prompt-game-threejs-scene-budget
@@ -389,6 +648,23 @@
   outcome:
     en: Playable, deterministic browser game blueprint with crisp pixel/WebGL budgets and zero external sound dependencies.
     vi: Bộ khung game trình duyệt chạy mượt, có kiểm soát đồ họa, cân bằng màn chơi và âm thanh thuần Web Audio.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Indie game and web developers prototyping Canvas, Three.js, and Web Audio games
+    vi: Lập trình viên game web làm nguyên mẫu với Canvas, Three.js và Web Audio
+  setupMinutes: 5
+  items:
+    - id: prompt-game-browser-loop-architecture
+      role: required
+    - id: prompt-game-threejs-scene-budget
+      role: required
+    - id: prompt-game-level-balance-playtest
+      role: optional
+    - id: prompt-game-sprite-pixel-spec
+      role: optional
+    - id: prompt-audio-web-audio-synth-fx
+      role: optional
 - id: control-3d-and-game-editors-mcp
   order: 11
   title:
@@ -396,40 +672,13 @@
     vi: Điều khiển game engine & công cụ 3D qua MCP
     es: Controlar editores 3D y motores de juego con MCP
   description:
-    en: Connect coding agents directly to Unity Editor, Godot, Blender (GPL-3.0
-      link-only), and Three.js render specs.
-    vi: Kết nối coding agent với Unity Editor, Godot, Blender (tham chiếu GPL-3.0)
-      và đặc tả cảnh Three.js.
-    es: Conecta agentes de código con Unity Editor, Godot, Blender (enlace GPL-3.0)
-      y presupuestos Three.js.
+    en: Connect coding agents directly to Unity Editor, Godot, Blender (GPL-3.0 link-only), and Three.js render specs.
+    vi: Kết nối coding agent với Unity Editor, Godot, Blender (tham chiếu GPL-3.0) và đặc tả cảnh Three.js.
+    es: Conecta agentes de código con Unity Editor, Godot, Blender (enlace GPL-3.0) y presupuestos Three.js.
   intro:
-    en: Editing scenes inside a game engine traditionally forces constant context
-      switching between your code assistant and inspector panels. MCP editor
-      bridges give an assistant structured tools to create scenes, wire nodes or
-      GameObjects, adjust camera transforms, read editor logs, and run PlayMode
-      or Godot scene checks directly from your prompt loop. This collection
-      brings together CoplayDev's MIT-licensed Unity MCP bridge, Coding-Solo's
-      MIT Godot MCP server, a clearly labeled GPL-3.0 link-only reference to
-      Blender MCP (highlighting local Python bpy execution risks before you
-      install), and a companion Three.js WebGL performance spec so you can
-      verify license boundaries and local tool safety before connecting any
-      editor.
-    vi: Chỉnh sửa màn chơi trong game engine thường buộc lập trình viên phải chuyển
-      qua lại liên tục giữa trợ lý AI và bảng điều khiển của editor. Các cầu nối
-      MCP cho phép agent tạo scene, gắn node hoặc GameObject, kiểm tra log lỗi
-      và chạy thử màn chơi trực tiếp trong một luồng làm việc thống nhất. Bộ sưu
-      tập này gom máy chủ MCP cho Unity của CoplayDev (giấy phép MIT), Godot MCP
-      của Coding-Solo (MIT), mục tham chiếu Blender MCP ghi rõ giấy phép GPL-3.0
-      và rủi ro chạy mã Python bpy cục bộ (chỉ dẫn link, không trích mã), cùng
-      tài liệu ngân sách cảnh Three.js giúp bạn đối chiếu license và mức độ an
-      toàn trước khi kết nối vào dự án.
-    es: Editar escenas dentro de un motor de juego suele exigir cambios constantes
-      entre tu asistente y el editor visual. Este conjunto reúne el puente MCP
-      de CoplayDev para Unity (MIT), el servidor Godot MCP de Coding-Solo (MIT),
-      una referencia enlazada de Blender MCP con aviso claro de licencia GPL-3.0
-      y riesgos de ejecución Python local, además de una especificación práctica
-      de presupuesto Three.js para validar licencias y seguridad antes de
-      conectar editores.
+    en: Editing scenes inside a game engine traditionally forces constant context switching between your code assistant and inspector panels. MCP editor bridges give an assistant structured tools to create scenes, wire nodes or GameObjects, adjust camera transforms, read editor logs, and run PlayMode or Godot scene checks directly from your prompt loop. This collection brings together CoplayDev's MIT-licensed Unity MCP bridge, Coding-Solo's MIT Godot MCP server, a clearly labeled GPL-3.0 link-only reference to Blender MCP (highlighting local Python bpy execution risks before you install), and a companion Three.js WebGL performance spec so you can verify license boundaries and local tool safety before connecting any editor.
+    vi: Chỉnh sửa màn chơi trong game engine thường buộc lập trình viên phải chuyển qua lại liên tục giữa trợ lý AI và bảng điều khiển của editor. Các cầu nối MCP cho phép agent tạo scene, gắn node hoặc GameObject, kiểm tra log lỗi và chạy thử màn chơi trực tiếp trong một luồng làm việc thống nhất. Bộ sưu tập này gom máy chủ MCP cho Unity của CoplayDev (giấy phép MIT), Godot MCP của Coding-Solo (MIT), mục tham chiếu Blender MCP ghi rõ giấy phép GPL-3.0 và rủi ro chạy mã Python bpy cục bộ (chỉ dẫn link, không trích mã), cùng tài liệu ngân sách cảnh Three.js giúp bạn đối chiếu license và mức độ an toàn trước khi kết nối vào dự án.
+    es: Editar escenas dentro de un motor de juego suele exigir cambios constantes entre tu asistente y el editor visual. Este conjunto reúne el puente MCP de CoplayDev para Unity (MIT), el servidor Godot MCP de Coding-Solo (MIT), una referencia enlazada de Blender MCP con aviso claro de licencia GPL-3.0 y riesgos de ejecución Python local, además de una especificación práctica de presupuesto Three.js para validar licencias y seguridad antes de conectar editores.
   resourceIds:
     - mcp-unity
     - mcp-godot
@@ -458,6 +707,21 @@
   outcome:
     en: Safe, license-verified MCP integration automating repetitive 3D scene edits with bounded render budgets.
     vi: Cầu nối MCP điều khiển editor 3D có rào chắn an toàn, minh bạch bản quyền và kiểm soát hiệu năng dựng hình.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: 3D artists and game developers connecting agents to Unity, Godot, or Blender
+    vi: Lập trình viên game và nghệ sĩ 3D kết nối agent với Unity, Godot hoặc Blender
+  setupMinutes: 15
+  items:
+    - id: mcp-unity
+      role: optional
+    - id: mcp-godot
+      role: required
+    - id: mcp-blender
+      role: required
+    - id: prompt-game-threejs-scene-budget
+      role: optional
 - id: video-pipeline-beyond-remotion
   order: 12
   title:
@@ -465,39 +729,13 @@
     vi: Quy trình làm video ngoài Remotion
     es: Flujo de video más allá de Remotion
   description:
-    en: Pair timed storyboards, direct AI video shot prompts, and local FFmpeg
-      caption/loudnorm automation.
-    vi: Kết hợp storyboard chia nhịp giây, prompt quay cảnh AI dùng thẳng và
-      pipeline FFmpeg ghép phụ đề, chuẩn hóa âm thanh.
-    es: Combina guiones gráficos por tiempo, prompts directos para video IA y
-      automatización local con FFmpeg.
+    en: Pair timed storyboards, direct AI video shot prompts, and local FFmpeg caption/loudnorm automation.
+    vi: Kết hợp storyboard chia nhịp giây, prompt quay cảnh AI dùng thẳng và pipeline FFmpeg ghép phụ đề, chuẩn hóa âm thanh.
+    es: Combina guiones gráficos por tiempo, prompts directos para video IA y automatización local con FFmpeg.
   intro:
-    en: Not every product launch clip or tutorial belongs inside a React
-      code-rendering loop. Real teams mix timed storyboards, targeted B-roll
-      generated directly by modern video models, screen recordings, and fast
-      local FFmpeg processing for burned captions and broadcast loudness
-      normalization. This collection pairs a structured beat-by-beat shot
-      planner and reproducible FFmpeg post-production pipeline with two
-      paste-ready direct video model prompts for tabletop product orbits and
-      naturalistic workshop B-roll (each explicitly marked with paid-API notices
-      and illustrative previews rather than synthetic video claims). Combine
-      them with HyperFrames or Remotion when you need reliable audio levels,
-      readable subtitles, and predictable export formats across web and vertical
-      channels.
-    vi: Không phải video giới thiệu sản phẩm hay hướng dẫn nào cũng phù hợp để dựng
-      hoàn toàn bằng mã React. Thực tế sản xuất thường kết hợp bảng phân cảnh
-      theo nhịp giây, các đoạn B-roll ngắn tạo trực tiếp từ model video, bản
-      quay màn hình thao tác thật và bước hậu kỳ FFmpeg cục bộ để ghép phụ đề
-      sắc nét kèm cân bằng âm lượng chuẩn. Bộ sưu tập này ghép công cụ lập
-      storyboard và script FFmpeg dễ tái lập với hai prompt chạy thẳng cho model
-      video (quay orbit sản phẩm và B-roll bàn làm việc, gắn nhãn rõ khi cần API
-      trả phí và minh họa mẫu). Dùng chung để hoàn thiện pipeline video từ ý
-      tưởng đến tệp xuất bản đa khung hình.
-    es: No todos los videos de lanzamiento requieren renderizado programático en
-      React. Este flujo combina planificación cronometrada de tomas, comandos
-      reproducibles en FFmpeg para subtítulos y normalización de volumen, junto
-      con dos prompts listos para pegar en modelos de video IA con avisos
-      explícitos sobre claves API de pago y vistas previas ilustrativas.
+    en: Not every product launch clip or tutorial belongs inside a React code-rendering loop. Real teams mix timed storyboards, targeted B-roll generated directly by modern video models, screen recordings, and fast local FFmpeg processing for burned captions and broadcast loudness normalization. This collection pairs a structured beat-by-beat shot planner and reproducible FFmpeg post-production pipeline with two paste-ready direct video model prompts for tabletop product orbits and naturalistic workshop B-roll (each explicitly marked with paid-API notices and illustrative previews rather than synthetic video claims). Combine them with HyperFrames or Remotion when you need reliable audio levels, readable subtitles, and predictable export formats across web and vertical channels.
+    vi: Không phải video giới thiệu sản phẩm hay hướng dẫn nào cũng phù hợp để dựng hoàn toàn bằng mã React. Thực tế sản xuất thường kết hợp bảng phân cảnh theo nhịp giây, các đoạn B-roll ngắn tạo trực tiếp từ model video, bản quay màn hình thao tác thật và bước hậu kỳ FFmpeg cục bộ để ghép phụ đề sắc nét kèm cân bằng âm lượng chuẩn. Bộ sưu tập này ghép công cụ lập storyboard và script FFmpeg dễ tái lập với hai prompt chạy thẳng cho model video (quay orbit sản phẩm và B-roll bàn làm việc, gắn nhãn rõ khi cần API trả phí và minh họa mẫu). Dùng chung để hoàn thiện pipeline video từ ý tưởng đến tệp xuất bản đa khung hình.
+    es: No todos los videos de lanzamiento requieren renderizado programático en React. Este flujo combina planificación cronometrada de tomas, comandos reproducibles en FFmpeg para subtítulos y normalización de volumen, junto con dos prompts listos para pegar en modelos de video IA con avisos explícitos sobre claves API de pago y vistas previas ilustrativas.
   resourceIds:
     - prompt-video-storyboard-shot-sheet
     - prompt-video-ffmpeg-caption-pipeline
@@ -527,6 +765,23 @@
   outcome:
     en: Complete shot-to-export video workflow combining clear timing, AI B-roll prompts, and deterministic FFmpeg scripts.
     vi: Quy trình sản xuất video hoàn chỉnh từ storyboard, B-roll tới hậu kỳ FFmpeg có phụ đề và âm thanh chuẩn.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Video builders and developer advocates automating storyboards, captions, and FFmpeg exports
+    vi: Người làm video và developer advocate tự động hóa storyboard, phụ đề và xuất FFmpeg
+  setupMinutes: 5
+  items:
+    - id: prompt-video-storyboard-shot-sheet
+      role: required
+    - id: prompt-video-ffmpeg-caption-pipeline
+      role: required
+    - id: prompt-video-direct-product-orbit
+      role: optional
+    - id: prompt-video-direct-documentary-broll
+      role: optional
+    - id: prompt-ffmpeg-social-batch-export
+      role: optional
 - id: voice-sfx-music-for-apps
   order: 13
   title:
@@ -534,37 +789,13 @@
     vi: Giọng đọc, SFX & nhạc nền cho ứng dụng
     es: Voz, efectos SFX y música para aplicaciones
   description:
-    en: Spoken TTS scripts, cohesive game SFX matrices, seamless music briefs, and
-      zero-asset Web Audio synthesis.
-    vi: Kịch bản đọc TTS tự nhiên, bảng SFX game, brief nhạc nền loop mượt và âm
-      thanh Web Audio không cần tệp ngoài.
-    es: Guiones TTS naturales, matrices de SFX para juegos, briefs musicales y
-      síntesis local con Web Audio API.
+    en: Spoken TTS scripts, cohesive game SFX matrices, seamless music briefs, and zero-asset Web Audio synthesis.
+    vi: Kịch bản đọc TTS tự nhiên, bảng SFX game, brief nhạc nền loop mượt và âm thanh Web Audio không cần tệp ngoài.
+    es: Guiones TTS naturales, matrices de SFX para juegos, briefs musicales y síntesis local con Web Audio API.
   intro:
-    en: "Audio transforms how product demos, onboarding tours, and browser games
-      feel, yet most AI-generated sound workflows stall on mispronounced
-      acronyms, clipping loudness, or jarring music loop cuts. This collection
-      separates workflows cleanly by cost and runtime: three prompt templates
-      cover natural TTS narration phrasing, cohesive SFX cue matrices, and
-      loopable music stem briefs marked transparently when third-party paid
-      audio APIs are involved, alongside a zero-dependency Web Audio synthesizer
-      prompt that runs purely inside the browser with no audio asset downloads
-      or external keys required. Pair them with the ElevenLabs skills pack to
-      prototype voices, tactile feedback, and atmospheric underscores
-      consistently."
-    vi: "Âm thanh quyết định lớn tới cảm giác chỉn chu của video demo, luồng hướng
-      dẫn sản phẩm và game trình duyệt, nhưng quy trình tạo âm thanh bằng AI rất
-      dễ vấp ở lỗi đọc sai ký hiệu kỹ thuật, vỡ tiếng hoặc nhạc nền bị khựng khi
-      lặp vòng. Bộ sưu tập này phân tách rạch ròi giữa tác vụ cần API trả phí và
-      giải pháp chạy hoàn toàn cục bộ: ba prompt hỗ trợ viết lời thoại TTS tự
-      nhiên, lập bảng SFX đồng bộ và soạn brief nhạc nền dễ nối loop, đi kèm một
-      prompt tổng hợp hiệu ứng ngay trong trình duyệt bằng Web Audio API mà
-      không cần tải file âm thanh hay API key ngoài."
-    es: El audio define el acabado de demostraciones y juegos web, pero suele fallar
-      por acrónimos mal pronunciados o cortes bruscos en bucles musicales. Esta
-      colección separa claramente las plantillas para locución TTS, diseño de
-      efectos SFX y música que usan APIs externas de pago junto a un módulo Web
-      Audio 100 % local sin archivos externos.
+    en: "Audio transforms how product demos, onboarding tours, and browser games feel, yet most AI-generated sound workflows stall on mispronounced acronyms, clipping loudness, or jarring music loop cuts. This collection separates workflows cleanly by cost and runtime: three prompt templates cover natural TTS narration phrasing, cohesive SFX cue matrices, and loopable music stem briefs marked transparently when third-party paid audio APIs are involved, alongside a zero-dependency Web Audio synthesizer prompt that runs purely inside the browser with no audio asset downloads or external keys required. Pair them with the ElevenLabs skills pack to prototype voices, tactile feedback, and atmospheric underscores consistently."
+    vi: "Âm thanh quyết định lớn tới cảm giác chỉn chu của video demo, luồng hướng dẫn sản phẩm và game trình duyệt, nhưng quy trình tạo âm thanh bằng AI rất dễ vấp ở lỗi đọc sai ký hiệu kỹ thuật, vỡ tiếng hoặc nhạc nền bị khựng khi lặp vòng. Bộ sưu tập này phân tách rạch ròi giữa tác vụ cần API trả phí và giải pháp chạy hoàn toàn cục bộ: ba prompt hỗ trợ viết lời thoại TTS tự nhiên, lập bảng SFX đồng bộ và soạn brief nhạc nền dễ nối loop, đi kèm một prompt tổng hợp hiệu ứng ngay trong trình duyệt bằng Web Audio API mà không cần tải file âm thanh hay API key ngoài."
+    es: El audio define el acabado de demostraciones y juegos web, pero suele fallar por acrónimos mal pronunciados o cortes bruscos en bucles musicales. Esta colección separa claramente las plantillas para locución TTS, diseño de efectos SFX y música que usan APIs externas de pago junto a un módulo Web Audio 100 % local sin archivos externos.
   resourceIds:
     - prompt-audio-tts-narration-script
     - prompt-audio-game-sfx-foley-sheet
@@ -593,6 +824,21 @@
   outcome:
     en: Clean voice scripts, matched SFX specs, loop briefs, and local browser-synthesized audio ready to ship.
     vi: Bộ kịch bản lồng tiếng, bảng SFX, brief nhạc nền và mã Web Audio cục bộ sẵn sàng tích hợp ứng dụng.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: App and game developers scripting narration, foley sound effects, and background audio
+    vi: Lập trình viên ứng dụng và game chuẩn bị lời thoại, hiệu ứng âm thanh và nhạc nền
+  setupMinutes: 5
+  items:
+    - id: prompt-audio-tts-narration-script
+      role: required
+    - id: prompt-audio-game-sfx-foley-sheet
+      role: optional
+    - id: prompt-audio-background-music-brief
+      role: optional
+    - id: prompt-audio-web-audio-synth-fx
+      role: required
 - id: seo-content-ops-with-agents
   order: 14
   title:
@@ -600,39 +846,13 @@
     vi: Vận hành SEO & nội dung cùng agent
     es: Operaciones de SEO y contenido con agentes
   description:
-    en: Search visibility audits, keyword intent clustering, internal linking
-      graphs, validated JSON-LD, and crawl checks.
-    vi: Kiểm tra hiển thị tìm kiếm, gom cụm từ khóa theo intent, kiến trúc liên kết
-      nội bộ, JSON-LD chuẩn và rà lỗi crawl.
-    es: Auditorías de visibilidad orgánica, agrupación por intención, enlazado
-      interno, JSON-LD verificado y control de rastreo.
+    en: Search visibility audits, keyword intent clustering, internal linking graphs, validated JSON-LD, and crawl checks.
+    vi: Kiểm tra hiển thị tìm kiếm, gom cụm từ khóa theo intent, kiến trúc liên kết nội bộ, JSON-LD chuẩn và rà lỗi crawl.
+    es: Auditorías de visibilidad orgánica, agrupación por intención, enlazado interno, JSON-LD verificado y control de rastreo.
   intro:
-    en: Running SEO operations with AI agents quickly backfires when teams generate
-      thin generic articles or invent unverified ratings inside Schema markup.
-      Reliable search and AI-visibility engineering stays grounded in real HTML
-      tags, verifiable product facts, clean canonical symmetry, and purposeful
-      internal links. This collection combines KitLocal's end-to-end SEO & AI
-      visibility workflow with focused prompts for page-level technical audits,
-      intent-based keyword clustering to prevent cannibalization, contextual
-      internal link architecture, honest JSON-LD generation, fact-dense SERP
-      briefs, non-clickbait metadata testing, crawl trap diagnostics, and
-      programmatic quality gates so every shipped landing page earns durable
-      organic clicks.
-    vi: "Ứng dụng AI agent vào vận hành SEO rất dễ phản tác dụng nếu chỉ tạo hàng
-      loạt bài viết chung chung hoặc tự thêm đánh giá giả trong Schema. Làm SEO
-      và tối ưu hiển thị AI bền vững đòi hỏi bám sát thẻ HTML thật, thông số sản
-      phẩm có thật, quy tắc canonical đối xứng giữa các ngôn ngữ và hệ thống
-      liên kết nội bộ có chủ đích. Bộ sưu tập này kết hợp quy trình kiểm tra SEO
-      & GEO toàn diện với các prompt chuyên biệt: kiểm tra kỹ thuật từng trang,
-      phân cụm từ khóa theo intent tránh ăn thịt từ khóa, thiết kế internal
-      link, sinh JSON-LD trung thực, lập đề cương giàu dữ kiện, viết tiêu đề rõ
-      ràng và đặt ngưỡng chống nội dung mỏng trước khi index."
-    es: Automatizar SEO con agentes falla cuando se genera contenido genérico o
-      datos estructurados inventados. Esta colección combina un flujo completo
-      de auditoría SEO y visibilidad en respuestas IA con prompts para auditoría
-      técnica por página, agrupación de palabras clave por intención,
-      arquitectura de enlaces internos, JSON-LD veraz, briefs basados en datos y
-      control de calidad programática.
+    en: Running SEO operations with AI agents quickly backfires when teams generate thin generic articles or invent unverified ratings inside Schema markup. Reliable search and AI-visibility engineering stays grounded in real HTML tags, verifiable product facts, clean canonical symmetry, and purposeful internal links. This collection combines KitLocal's end-to-end SEO & AI visibility workflow with focused prompts for page-level technical audits, intent-based keyword clustering to prevent cannibalization, contextual internal link architecture, honest JSON-LD generation, fact-dense SERP briefs, non-clickbait metadata testing, crawl trap diagnostics, and programmatic quality gates so every shipped landing page earns durable organic clicks.
+    vi: "Ứng dụng AI agent vào vận hành SEO rất dễ phản tác dụng nếu chỉ tạo hàng loạt bài viết chung chung hoặc tự thêm đánh giá giả trong Schema. Làm SEO và tối ưu hiển thị AI bền vững đòi hỏi bám sát thẻ HTML thật, thông số sản phẩm có thật, quy tắc canonical đối xứng giữa các ngôn ngữ và hệ thống liên kết nội bộ có chủ đích. Bộ sưu tập này kết hợp quy trình kiểm tra SEO & GEO toàn diện với các prompt chuyên biệt: kiểm tra kỹ thuật từng trang, phân cụm từ khóa theo intent tránh ăn thịt từ khóa, thiết kế internal link, sinh JSON-LD trung thực, lập đề cương giàu dữ kiện, viết tiêu đề rõ ràng và đặt ngưỡng chống nội dung mỏng trước khi index."
+    es: Automatizar SEO con agentes falla cuando se genera contenido genérico o datos estructurados inventados. Esta colección combina un flujo completo de auditoría SEO y visibilidad en respuestas IA con prompts para auditoría técnica por página, agrupación de palabras clave por intención, arquitectura de enlaces internos, JSON-LD veraz, briefs basados en datos y control de calidad programática.
   resourceIds:
     - wf-seo-and-ai-visibility-audit
     - prompt-technical-seo-geo-page-audit
@@ -666,6 +886,31 @@
   outcome:
     en: Auditable technical SEO plan, intent-mapped content briefs, verified Schema markup, and safer indexation quality gates.
     vi: Kế hoạch SEO kỹ thuật kiểm chứng được, đề cương bám intent, JSON-LD sạch lỗi và hàng rào chất lượng index rõ ràng.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Technical SEO engineers and content leads auditing crawlability, schema, and briefs
+    vi: Kỹ sư SEO kỹ thuật và người phụ trách nội dung kiểm tra crawl, schema và dàn ý
+  setupMinutes: 10
+  items:
+    - id: wf-seo-and-ai-visibility-audit
+      role: required
+    - id: prompt-technical-seo-geo-page-audit
+      role: required
+    - id: prompt-seo-keyword-intent-clusters
+      role: optional
+    - id: prompt-seo-internal-link-architect
+      role: optional
+    - id: prompt-seo-jsonld-schema-generator
+      role: required
+    - id: prompt-seo-serp-content-brief
+      role: optional
+    - id: prompt-seo-meta-title-ab-variants
+      role: optional
+    - id: prompt-seo-crawl-canonical-checker
+      role: optional
+    - id: prompt-seo-programmatic-quality-gate
+      role: optional
 - id: claude-code-starter-kit
   order: 15
   title:
@@ -677,31 +922,9 @@
     vi: Mẫu CLAUDE.md, hook PostToolUse, lệnh slash, plugin bảo mật Anthropic, skill lập kế hoạch cùng MCP Context7 và Playwright.
     es: Plantilla CLAUDE.md, hooks PostToolUse, comandos slash, plugin de seguridad Anthropic y servidores MCP Context7 y Playwright.
   intro:
-    en: Setting up Claude Code cleanly starts with clear project rules, deterministic
-      verification habits, and guarded hooks before any large edit lands. This
-      starter kit brings together official instruction files, slash commands, and
-      security hooks alongside two reusable planning and verification skills
-      plus Context7 and Playwright MCP servers. Copy CLAUDE.md into your
-      repository root to establish build and test expectations, pair it with the
-      PostToolUse formatter hook in settings.json to keep formatting consistent
-      automatically, and install Anthropic's security-guidance plugin to catch
-      unsafe patterns before edits hit disk. Use the bundled skills to draft
-      step-by-step plans and verify test results honestly on every pull
-      request without leaving unverified code behind.
-    vi: Thiết lập Claude Code bài bản bắt đầu từ quy tắc dự án rõ ràng, thói quen
-      kiểm chứng nghiêm ngặt và lớp hook bảo vệ trước khi thay đổi lớn được ghi
-      xuống mã nguồn. Bộ khởi đầu này kết hợp các mẫu hướng dẫn CLAUDE.md, lệnh
-      slash review-pr, hook tự động định dạng PostToolUse cùng plugin bảo mật
-      chính thức từ Anthropic, đi kèm skill lập kế hoạch, xác minh kết thúc và
-      hai MCP server phổ biến là Context7 và Playwright. Bạn chỉ cần chép tệp
-      CLAUDE.md vào gốc kho mã, thêm hook định dạng vào settings.json, rồi chọn
-      skill hoặc MCP server phù hợp để agent luôn bám sát quy ước build, kiểm
-      thử và báo cáo trung thực sau từng tác vụ.
-    es: Configurar bien Claude Code comienza con reglas claras en CLAUDE.md,
-      hábitos de verificación estrictos y hooks de seguridad antes de aplicar
-      cambios grandes. Este kit reúne plantillas de instrucciones, comandos
-      slash, un hook PostToolUse de formateo y el plugin oficial
-      security-guidance junto con skills de planificación y servidores MCP.
+    en: Setting up Claude Code cleanly starts with clear project rules, deterministic verification habits, and guarded hooks before any large edit lands. This starter kit brings together official instruction files, slash commands, and security hooks alongside two reusable planning and verification skills plus Context7 and Playwright MCP servers. Copy CLAUDE.md into your repository root to establish build and test expectations, pair it with the PostToolUse formatter hook in settings.json to keep formatting consistent automatically, and install Anthropic's security-guidance plugin to catch unsafe patterns before edits hit disk. Use the bundled skills to draft step-by-step plans and verify test results honestly on every pull request without leaving unverified code behind.
+    vi: Thiết lập Claude Code bài bản bắt đầu từ quy tắc dự án rõ ràng, thói quen kiểm chứng nghiêm ngặt và lớp hook bảo vệ trước khi thay đổi lớn được ghi xuống mã nguồn. Bộ khởi đầu này kết hợp các mẫu hướng dẫn CLAUDE.md, lệnh slash review-pr, hook tự động định dạng PostToolUse cùng plugin bảo mật chính thức từ Anthropic, đi kèm skill lập kế hoạch, xác minh kết thúc và hai MCP server phổ biến là Context7 và Playwright. Bạn chỉ cần chép tệp CLAUDE.md vào gốc kho mã, thêm hook định dạng vào settings.json, rồi chọn skill hoặc MCP server phù hợp để agent luôn bám sát quy ước build, kiểm thử và báo cáo trung thực sau từng tác vụ.
+    es: Configurar bien Claude Code comienza con reglas claras en CLAUDE.md, hábitos de verificación estrictos y hooks de seguridad antes de aplicar cambios grandes. Este kit reúne plantillas de instrucciones, comandos slash, un hook PostToolUse de formateo y el plugin oficial security-guidance junto con skills de planificación y servidores MCP.
   resourceIds:
     - skill-writing-plans
     - skill-verification-before-completion
@@ -734,6 +957,29 @@
   outcome:
     en: Guardrailed Claude Code workspace ready for multi-file features with automated checks and security warnings.
     vi: Môi trường Claude Code có lớp bảo vệ an toàn, tự định dạng code và kiểm chứng thực tế trước khi bàn giao.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Developers setting up Claude Code with project rules, hooks, skills, and MCP servers
+    vi: Lập trình viên thiết lập Claude Code với quy tắc dự án, hook, skill và MCP server
+  setupMinutes: 15
+  items:
+    - id: skill-writing-plans
+      role: required
+    - id: skill-verification-before-completion
+      role: required
+    - id: tpl-claude-md-starter
+      role: required
+    - id: tpl-claude-code-hooks-formatter
+      role: optional
+    - id: tpl-claude-code-slash-command
+      role: optional
+    - id: plugin-claude-security-guidance
+      role: optional
+    - id: mcp-context7
+      role: required
+    - id: mcp-playwright
+      role: optional
 - id: codex-starter-kit
   order: 16
   title:
@@ -745,30 +991,9 @@
     vi: Quy ước AGENTS.md, cấu hình .codex/config.toml theo profile sandbox, skill TDD/kiểm thử web và MCP Context7, GitHub.
     es: Reglas AGENTS.md, perfiles sandbox en .codex/config.toml, skills de TDD y pruebas web junto con MCP de Context7 y GitHub.
   intro:
-    en: OpenAI Codex works best when repository conventions live in a concise
-      AGENTS.md guide and sandbox defaults are declared explicitly inside
-      .codex/config.toml. This starter kit pairs a ready-to-edit AGENTS.md
-      template and TOML starter config (including a read-only review profile
-      and Context7 docs lookup) with practical TDD and Playwright web
-      verification skills plus the official GitHub MCP integration. Drop
-      AGENTS.md at your repository root so Codex immediately knows your package
-      manager, lint checks, and architectural boundaries, then configure
-      approval policies and read-only review profiles to iterate quickly across
-      backend services and frontend apps without risking accidental workspace
-      mutations.
-    vi: OpenAI Codex phát huy hiệu quả nhất khi quy ước kho mã nằm gọn trong tệp
-      AGENTS.md và chế độ sandbox, phê duyệt lệnh được khai báo rõ trong
-      .codex/config.toml. Bộ khởi đầu này gom mẫu AGENTS.md cho dự án thực tế,
-      cấu hình config.toml kèm profile review chỉ đọc và MCP tra cứu tài liệu
-      Context7, kết hợp với các skill kiểm thử TDD, kiểm tra giao diện web và
-      tích hợp GitHub MCP. Chỉ cần đặt AGENTS.md tại thư mục gốc để Codex nắm
-      ngay trình quản lý gói, lệnh kiểm lỗi và ranh giới kiến trúc, đồng thời
-      giữ chính sách sandbox an toàn khi làm việc trên cả dịch vụ backend lẫn
-      ứng dụng web.
-    es: OpenAI Codex funciona mejor cuando las convenciones viven en AGENTS.md y
-      los perfiles de sandbox se declaran en .codex/config.toml. Este kit
-      combina plantillas listas para editar con skills de TDD y verificación
-      web junto a los servidores MCP de Context7 y GitHub.
+    en: OpenAI Codex works best when repository conventions live in a concise AGENTS.md guide and sandbox defaults are declared explicitly inside .codex/config.toml. This starter kit pairs a ready-to-edit AGENTS.md template and TOML starter config (including a read-only review profile and Context7 docs lookup) with practical TDD and Playwright web verification skills plus the official GitHub MCP integration. Drop AGENTS.md at your repository root so Codex immediately knows your package manager, lint checks, and architectural boundaries, then configure approval policies and read-only review profiles to iterate quickly across backend services and frontend apps without risking accidental workspace mutations.
+    vi: OpenAI Codex phát huy hiệu quả nhất khi quy ước kho mã nằm gọn trong tệp AGENTS.md và chế độ sandbox, phê duyệt lệnh được khai báo rõ trong .codex/config.toml. Bộ khởi đầu này gom mẫu AGENTS.md cho dự án thực tế, cấu hình config.toml kèm profile review chỉ đọc và MCP tra cứu tài liệu Context7, kết hợp với các skill kiểm thử TDD, kiểm tra giao diện web và tích hợp GitHub MCP. Chỉ cần đặt AGENTS.md tại thư mục gốc để Codex nắm ngay trình quản lý gói, lệnh kiểm lỗi và ranh giới kiến trúc, đồng thời giữ chính sách sandbox an toàn khi làm việc trên cả dịch vụ backend lẫn ứng dụng web.
+    es: OpenAI Codex funciona mejor cuando las convenciones viven en AGENTS.md y los perfiles de sandbox se declaran en .codex/config.toml. Este kit combina plantillas listas para editar con skills de TDD y verificación web junto a los servidores MCP de Context7 y GitHub.
   resourceIds:
     - skill-test-driven-development
     - skill-webapp-testing
@@ -799,3 +1024,22 @@
   outcome:
     en: Predictable OpenAI Codex environment pairing strict sandbox boundaries with TDD and live documentation tools.
     vi: Môi trường OpenAI Codex ổn định, kiểm soát chặt quyền sandbox cùng quy trình TDD và tài liệu chuẩn.
+  origin: editorial
+  curatedBy: kitlocal
+  audience:
+    en: Developers configuring OpenAI Codex with AGENTS.md, config.toml, TDD skills, and MCP servers
+    vi: Lập trình viên cấu hình OpenAI Codex với AGENTS.md, config.toml, skill TDD và MCP server
+  setupMinutes: 15
+  items:
+    - id: skill-test-driven-development
+      role: required
+    - id: skill-webapp-testing
+      role: optional
+    - id: tpl-agents-md-nextjs
+      role: required
+    - id: tpl-codex-config-toml
+      role: required
+    - id: mcp-context7
+      role: required
+    - id: mcp-github
+      role: optional

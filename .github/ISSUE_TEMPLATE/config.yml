@@ -1,14 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Browse KitLocal Explore Hub
-    url: https://kitlocal.dev/explore
-    about: Search curated MCP servers, Agent Skills, prompts, tools, libraries, and workflows.
-  - name: Support KitLocal (GitHub Sponsors & VietQR)
-    url: https://kitlocal.dev/sponsor
-    about: Buy a coffee to help keep KitLocal fast, private, and free across 570+ tools.
-  - name: Company & DevTools Sponsorships
-    url: https://kitlocal.dev/advertise
-    about: Book a single static, cookie-free sponsor card on non-sensitive KitLocal developer tools.
-  - name: Read Contributing Guidelines
-    url: https://github.com/duc99nd/kitlocal-explore-data/blob/published/CONTRIBUTING.md
-    about: Full YAML schema examples for opening a Pull Request directly.
+  - name: KitLocal Site Bug, Feature Request, or UX Feedback
+    url: https://github.com/duc99nd/kitlocal-community/issues/new/choose
+    about: Report site bugs, request features, or share UX feedback in kitlocal-community.
+  - name: Security Vulnerability (Private)
+    url: https://github.com/duc99nd/kitlocal-explore-data/security/advisories/new
+    about: Report security issues privately instead of opening a public issue.

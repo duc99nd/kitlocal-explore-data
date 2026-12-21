@@ -1,0 +1,115 @@
+id: mcp-kitlocal
+slug: kitlocal
+type: mcp
+title: KitLocal Developer Tools & AI Catalog MCP
+summary: "Zero-auth Streamable HTTP MCP server for searching 200+ KitLocal developer tools, querying the curated Explore AI catalog, comparing LLM pricing, counting tokens, and auditing MCP or SKILL.md configs."
+serverName: dev.kitlocal/mcp
+requiresAuth: no
+tags:
+  - kitlocal
+  - developer-tools
+  - mcp-catalog
+  - ai-pricing
+  - token-counter
+  - secret-redaction
+  - remote
+topics:
+  - agent-building
+  - security
+  - documentation
+  - testing
+useCases:
+  - Search KitLocal's developer tools and Explore catalog (MCP servers, Agent Skills, Prompts, Plugins, Templates) and fetch multi-IDE install configs.
+  - Compare verified LLM API pricing, count prompt tokens, lint SKILL.md or MCP configs for secrets, and build /i/ and /f/ QA fixture URLs.
+publisher:
+  name: KitLocal
+  url: https://kitlocal.dev
+docsUrl: https://kitlocal.dev/llms.txt
+publishedAt: 2026-12-21
+editorialUpdatedAt: 2026-12-21
+compatibility:
+  - agent: claude-code
+    evidenceUrl: https://kitlocal.dev/llms.txt
+    note: Connects over stateless Streamable HTTP with zero authentication.
+  - agent: codex
+    evidenceUrl: https://kitlocal.dev/llms.txt
+    note: Compatible with codex mcp add kitlocal --url https://kitlocal.dev/api/mcp.
+  - agent: gemini-cli
+    evidenceUrl: https://kitlocal.dev/llms.txt
+    note: Compatible with gemini mcp add --transport http kitlocal https://kitlocal.dev/api/mcp.
+related:
+  - mcp-context7
+  - mcp-gitmcp-docs
+install:
+  - method: remote
+    client: Claude Code
+    command: claude mcp add --transport http kitlocal https://kitlocal.dev/api/mcp
+    evidenceUrl: https://kitlocal.dev/llms.txt
+clientConfigs:
+  - client: Claude Code
+    evidenceUrl: https://kitlocal.dev/llms.txt
+    language: bash
+    content: |
+      claude mcp add --transport http kitlocal https://kitlocal.dev/api/mcp
+    note: Zero-auth stateless Streamable HTTP endpoint backed by KitLocal's public snapshot and local validators.
+  - client: Cursor / VS Code
+    evidenceUrl: https://kitlocal.dev/llms.txt
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "kitlocal": {
+            "url": "https://kitlocal.dev/api/mcp"
+          }
+        }
+      }
+    note: Stateless Streamable HTTP MCP endpoint hosted on kitlocal.dev.
+toolsEvidenceUrl: https://kitlocal.dev/.well-known/mcp/server.json
+tools:
+  - name: search_kitlocal_tools
+    access: read
+    note: Search 200+ KitLocal developer tools by keyword, category, or runtime and return canonical URLs.
+  - name: search_explore_catalog
+    access: read
+    note: Query curated MCP servers, Agent Skills, Prompts, Plugins, Tools, Libraries, Templates, and Workflows.
+  - name: get_explore_resource
+    access: read
+    note: Fetch full details, multi-IDE MCP configs, install commands, exposed tools, and license facts for an Explore entry.
+  - name: compare_ai_models
+    access: read
+    note: Compare verified LLM and multimodal models by token pricing, context window, capabilities, and provider.
+  - name: estimate_token_cost
+    access: read
+    note: Count prompt tokens and estimate input and output API costs across selected models.
+  - name: validate_mcp_config
+    access: read
+    note: Validate JSON, JSONC, or Codex TOML MCP configs, audit security risks without echoing secrets, and convert across clients.
+  - name: lint_agent_doc
+    access: read
+    note: Lint SKILL.md, AGENTS.md, or CLAUDE.md files for frontmatter errors, token budget, and prompt-injection patterns.
+  - name: redact_secrets
+    access: read
+    note: Detect and redact API keys, bearer tokens, JWTs, private keys, and connection strings from text snippets.
+  - name: generate_sample_asset_url
+    access: read
+    note: Build deterministic kitlocal.dev/i/ placeholder image URLs and /f/ QA sample file URLs with optional edge-case variants.
+networkBehavior: Stateless read-only JSON-RPC over HTTPS to kitlocal.dev/api/mcp; executes strictly against in-memory catalogs and local validators with no third-party outbound calls or payload persistence.
+i18n:
+  vi:
+    title: KitLocal Developer Tools & AI Catalog MCP
+    summary: "MCP server Streamable HTTP miễn phí của KitLocal giúp tra cứu hơn 200 công cụ dev, tìm kiếm catalog Explore AI, so sánh giá LLM, đếm token và kiểm tra bảo mật cấu hình MCP/SKILL.md."
+  es:
+    title: KitLocal Developer Tools & AI Catalog MCP
+    summary: "Servidor MCP Streamable HTTP sin autenticación de KitLocal para buscar más de 200 herramientas de desarrollo, consultar el catálogo Explore AI, comparar precios de modelos, contar tokens y auditar MCP o SKILL.md."
+pricing:
+  model: free
+  evidenceUrl: https://kitlocal.dev/llms.txt
+  checkedAt: 2026-12-21
+  evidence: editorial
+  note: Public stateless Streamable HTTP endpoint operated by KitLocal; free with no API key required.
+runtime: remote
+remoteEndpoint: https://kitlocal.dev/api/mcp
+fieldEvidence:
+  pricing: editorial
+  runtime: client-config
+  requiresAuth: editorial

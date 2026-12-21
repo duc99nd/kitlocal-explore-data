@@ -328,5 +328,14 @@
       "creative"
     ],
     "maxSkills": 1
+  },
+  {
+    "repo": "open-era/OpenVFX",
+    "prefix": ".agents/skills/",
+    "topics": [
+      "creative",
+      "development"
+    ],
+    "maxSkills": 4
   }
 ]

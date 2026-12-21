@@ -1,0 +1,89 @@
+id: mcp-astro-docs
+slug: astro-docs
+type: mcp
+title: Astro Docs Official MCP Server
+summary: "Official zero-auth Streamable HTTP MCP server maintained by the Astro team for searching current Astro framework documentation, APIs, and configuration guides."
+serverName: build.astro.docs/mcp
+requiresAuth: no
+tags:
+  - astro
+  - documentation
+  - web-framework
+  - ssr
+  - remote
+  - open-source
+topics:
+  - web-frontend
+  - documentation
+useCases:
+  - Query up-to-date Astro islands, content collections, adapters, and configuration syntax without relying on outdated model training data.
+  - Verify Astro CLI flags, routing rules, and integration guides directly inside coding agents.
+publisher:
+  name: Astro
+  url: https://github.com/withastro
+sourceUrl: https://github.com/withastro/docs
+docsUrl: https://docs.astro.build/en/guides/build-with-ai/
+license:
+  spdxId: MIT
+  name: MIT License
+  url: https://github.com/withastro/docs/blob/main/LICENSE
+  source: verified-file
+  openSource: true
+publishedAt: 2026-12-21
+editorialUpdatedAt: 2026-12-21
+compatibility:
+  - agent: claude-code
+    evidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+    note: Official remote Streamable HTTP endpoint documented by Astro.
+related:
+  - mcp-svelte-official
+  - mcp-context7
+  - mcp-next-devtools
+install:
+  - method: remote
+    client: Claude Code
+    command: claude mcp add --transport http astro-docs https://mcp.docs.astro.build/mcp
+    evidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+clientConfigs:
+  - client: Claude Code
+    evidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+    language: bash
+    content: |
+      claude mcp add --transport http astro-docs https://mcp.docs.astro.build/mcp
+    note: Official zero-auth Streamable HTTP documentation server hosted by Astro.
+  - client: Cursor / VS Code
+    evidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "astro-docs": {
+            "url": "https://mcp.docs.astro.build/mcp"
+          }
+        }
+      }
+    note: Connects to Astro's public documentation index over HTTPS.
+toolsEvidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+tools:
+  - name: search_astro_docs
+    access: read
+    note: Search official Astro framework documentation and return matching excerpts and canonical URLs.
+i18n:
+  vi:
+    title: Astro Docs Official MCP Server
+    summary: "MCP server Streamable HTTP chính thức của đội ngũ Astro giúp tìm kiếm tài liệu, cấu hình, Content Collections và API Astro mới nhất không cần API key."
+  es:
+    title: Servidor MCP oficial de Astro Docs
+    summary: "Servidor MCP Streamable HTTP oficial mantenido por el equipo de Astro para consultar documentación actualizada, APIs y guías de configuración sin clave API."
+pricing:
+  model: free
+  evidenceUrl: https://docs.astro.build/en/guides/build-with-ai/
+  checkedAt: 2026-12-21
+  evidence: editorial
+  note: Free public documentation endpoint operated by the Astro project with no authentication required.
+runtime: remote
+remoteEndpoint: https://mcp.docs.astro.build/mcp
+fieldEvidence:
+  pricing: editorial
+  runtime: client-config
+  requiresAuth: editorial

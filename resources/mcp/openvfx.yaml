@@ -1,0 +1,110 @@
+id: mcp-openvfx
+slug: openvfx
+type: mcp
+title: OpenVFX Game Effects MCP
+summary: "Zero-auth Streamable HTTP MCP server for searching 2,100+ Zlib-licensed 2D and 3D browser game visual effects across WebGL2, Canvas 2D, Three.js, Phaser, and PixiJS."
+serverName: io.github.open-era/openvfx
+requiresAuth: no
+tags:
+  - vfx
+  - game-dev
+  - webgl
+  - threejs
+  - phaser
+  - pixijs
+  - particles
+  - remote
+topics:
+  - game-dev
+  - image-visual
+  - agent-building
+useCases:
+  - Query up to 50 natural-language game visual effect descriptions in one call and get ready fx.play or fx.sequence code snippets.
+  - Inspect parameter ranges, variants, parts, timing, and event bindings for an OpenVFX effect before vendoring source files with vfx.mjs.
+publisher:
+  name: open-era
+  url: https://github.com/open-era
+sourceUrl: https://github.com/open-era/OpenVFX
+docsUrl: https://github.com/open-era/OpenVFX#connect-the-mcp-server
+license:
+  spdxId: Zlib
+  name: zlib License
+  url: https://github.com/open-era/OpenVFX/blob/main/LICENSE
+  source: verified-file
+  openSource: true
+publishedAt: 2026-12-21
+editorialUpdatedAt: 2026-12-21
+submission:
+  issue: 5
+compatibility:
+  - agent: claude-code
+    evidenceUrl: https://github.com/open-era/OpenVFX/blob/main/plugins/README.md
+    note: Connects via claude mcp add --transport http or the OpenVFX Claude Code plugin.
+  - agent: codex
+    evidenceUrl: https://github.com/open-era/OpenVFX/blob/main/plugins/README.md
+    note: Documented Codex plugin and Streamable HTTP configuration in plugins/codex.
+  - agent: gemini-cli
+    evidenceUrl: https://github.com/open-era/OpenVFX/blob/main/plugins/README.md
+    note: Documented Gemini CLI extension in plugins/gemini.
+related:
+  - mcp-godot
+  - mcp-unity
+  - mcp-forma-rust-3d
+install:
+  - method: remote
+    client: Claude Code
+    command: claude mcp add --transport http openvfx https://openvfx.ai/mcp
+    evidenceUrl: https://github.com/open-era/OpenVFX#connect-the-mcp-server
+  - method: npx
+    command: npx openvfx find "blue lightning strike" --code
+    evidenceUrl: https://github.com/open-era/OpenVFX/blob/main/plugins/README.md
+clientConfigs:
+  - client: Claude Code
+    evidenceUrl: https://github.com/open-era/OpenVFX#connect-the-mcp-server
+    language: bash
+    content: |
+      claude mcp add --transport http openvfx https://openvfx.ai/mcp
+    note: Connects directly to the public Streamable HTTP endpoint without an API key.
+  - client: Cursor / VS Code
+    evidenceUrl: https://github.com/open-era/OpenVFX/blob/main/plugins/README.md
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "openvfx": {
+            "url": "https://openvfx.ai/mcp"
+          }
+        }
+      }
+    note: Official remote Streamable HTTP configuration from plugins/README.md.
+toolsEvidenceUrl: https://github.com/open-era/OpenVFX#connect-the-mcp-server
+tools:
+  - name: find_effects
+    access: read
+    note: Search up to 50 plain-language effect descriptions in one call and return fx.play or fx.sequence code plus fit scores.
+  - name: get_effect
+    access: read
+    note: Retrieve parameter ranges, named variants, parts, timing, game events, and code snippet for an effect ID.
+networkBehavior: Sends effect search queries and effect ID lookups over HTTPS to openvfx.ai/mcp. Typed projects can vendor source files locally into ./vfx/ with SHA-256 verification in vfx.lock.json.
+knownLimitations:
+  - The effects library and vfx.mjs CLI are Zlib-licensed open source in open-era/OpenVFX, whereas the hosted /mcp HTTP handler runs remotely on openvfx.ai.
+  - Targets HTML5 and browser game runtimes (Canvas 2D, WebGL2, Three.js, Phaser, PixiJS); other engines consume baked sprite sheets.
+i18n:
+  vi:
+    title: OpenVFX Game Effects MCP
+    summary: "MCP server Streamable HTTP không cần đăng nhập giúp tìm kiếm hơn 2.100 hiệu ứng hình ảnh game 2D/3D (giấy phép Zlib) cho WebGL2, Canvas 2D, Three.js, Phaser và PixiJS."
+  es:
+    title: OpenVFX Game Effects MCP
+    summary: "Servidor MCP Streamable HTTP sin registro para buscar más de 2.100 efectos visuales 2D y 3D con licencia Zlib para juegos web en WebGL2, Canvas 2D, Three.js, Phaser y PixiJS."
+pricing:
+  model: free
+  evidenceUrl: https://github.com/open-era/OpenVFX#connect-the-mcp-server
+  checkedAt: 2026-12-21
+  evidence: editorial
+  note: Public Streamable HTTP endpoint and Zlib-licensed TypeScript effects library; no account or API key required.
+runtime: remote
+remoteEndpoint: https://openvfx.ai/mcp
+fieldEvidence:
+  pricing: editorial
+  runtime: registry
+  requiresAuth: editorial

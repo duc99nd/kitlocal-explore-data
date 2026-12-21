@@ -1,0 +1,113 @@
+# Canonical search synonym groups for KitLocal Explore (EM-4).
+# Every canonical term and alias must be globally unique (no duplicates or cycles).
+groups:
+  - canonical: postgres
+    aliases:
+      - postgresql
+      - pg
+      - psql
+  - canonical: slide
+    aliases:
+      - slides
+      - presentation
+      - deck
+      - pptx
+      - powerpoint
+  - canonical: review
+    aliases:
+      - code-review
+      - code review
+      - pr review
+      - pull request
+      - pull-request
+      - pull-requests
+      - pr
+  - canonical: pdf
+    aliases:
+      - document
+      - documents
+      - docx
+      - forms
+  - canonical: frontend
+    aliases:
+      - ui
+      - react
+      - nextjs
+      - next.js
+      - css
+      - tailwind
+      - web-frontend
+  - canonical: scrape
+    aliases:
+      - scraper
+      - scraping
+      - crawl
+      - crawler
+      - crawling
+      - web-scraping
+  - canonical: playwright
+    aliases:
+      - browser-automation
+      - e2e
+      - headless-browser
+  - canonical: database
+    aliases:
+      - databases
+      - db
+      - sql
+      - sqlite
+      - mysql
+      - mongodb
+      - redis
+  - canonical: api
+    aliases:
+      - rest
+      - graphql
+      - endpoint
+      - webhook
+      - http
+  - canonical: docs
+    aliases:
+      - documentation
+      - readme
+      - reference
+      - manual
+  - canonical: test
+    aliases:
+      - testing
+      - qa
+      - unit-test
+      - vitest
+      - jest
+      - cypress
+  - canonical: marketing
+    aliases:
+      - seo
+      - growth
+      - geo
+      - copywriting
+      - launch
+  - canonical: security
+    aliases:
+      - audit
+      - owasp
+      - vulnerability
+      - pentest
+  - canonical: docker
+    aliases:
+      - container
+      - containers
+      - kubernetes
+      - k8s
+  - canonical: git
+    aliases:
+      - github
+      - gitlab
+      - commit
+      - diff
+  - canonical: search
+    aliases:
+      - rag
+      - vector
+      - semantic-search
+      - embeddings

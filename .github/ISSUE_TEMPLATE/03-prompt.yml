@@ -1,0 +1,112 @@
+name: Submit a Prompt
+description: Propose a reusable prompt template for the public KitLocal Explore catalog.
+title: "[Prompt]: "
+labels:
+  - resource-submission
+  - type:prompt
+  - kind:new
+  - status:submitted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public on GitHub. Never paste private source code, customer data, secrets, or prompt-injection payloads.
+  - type: input
+    id: name
+    attributes:
+      label: Prompt title
+      placeholder: e.g. Pull Request Security Checklist
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL (original repo, gist, or docs; write "original" if authored for KitLocal)
+      placeholder: https://github.com/org/repo or original
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Documentation URL (optional)
+  - type: input
+    id: maintainer
+    attributes:
+      label: Author or maintainer
+      placeholder: "@handle"
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      placeholder: CC0-1.0, MIT, Apache-2.0, or unknown
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+        - unknown
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What result the prompt produces (1-2 sentences).
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Use cases (optional)
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should be listed
+  - type: input
+    id: existing_url
+    attributes:
+      label: Existing KitLocal Explore URL (optional)
+  - type: textarea
+    id: prompt_body
+    attributes:
+      label: Prompt body
+      description: Use {{variable_name}} placeholders for inputs. Keep instructions direct and free of hidden directives.
+    validations:
+      required: true
+  - type: textarea
+    id: variables
+    attributes:
+      label: Variables
+      description: List each {{variable}} name, type, and whether it is required.
+  - type: textarea
+    id: expected_output
+    attributes:
+      label: Expected output format
+      placeholder: Markdown table, unified diff, JSON schema, etc.
+  - type: textarea
+    id: example_io
+    attributes:
+      label: Synthetic input and output example
+      description: Use synthetic English sample data only.
+  - type: input
+    id: model_assumptions
+    attributes:
+      label: Model assumptions
+      placeholder: e.g. Works with Claude, GPT-4o, Gemini; needs 32k context
+  - type: textarea
+    id: sensitive_data_warning
+    attributes:
+      label: Sensitive-data warning (optional)
+      description: Note what users should redact before pasting code, logs, or documents into this prompt.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public review and safety confirmation
+      options:
+        - label: I understand this prompt will be reviewed and published publicly under the stated license.
+          required: true
+        - label: I confirmed this submission contains no secrets, private data, or hidden agent instructions.
+          required: true

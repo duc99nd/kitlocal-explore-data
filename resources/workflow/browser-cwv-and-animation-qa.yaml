@@ -2,60 +2,121 @@ id: wf-browser-cwv-and-animation-qa
 slug: browser-cwv-and-animation-qa
 type: workflow
 title: Measure Core Web Vitals, CLS, and 60fps animation quality
-summary: Profile LCP, CLS, and INP with Chrome DevTools traces, audit compositor-only animations, and lock layout-shift checks into Playwright E2E tests.
-tags: [cwv, lcp, animation, performance]
-topics: [testing, web-frontend, vibe-coding-ui]
+summary: Profile a local production build with Chrome DevTools Performance, Rendering reduced-motion emulation, and local Playwright CLI overflow checks; MCPs are optional.
+tags:
+  - cwv
+  - lcp
+  - animation
+  - performance
+topics:
+  - testing
+  - web-frontend
+  - vibe-coding-ui
 useCases:
-  - Diagnosing slow LCP hero renders, scrollbar layout shifts, or janky card animations.
+  - Diagnosing slow LCP hero renders, scrollbar layout shifts, or janky card animations locally.
   - Verifying UI motion stays GPU-composited (`transform`/`opacity`) with reduced-motion support.
-  - Adding automated CLS and mobile-overflow checks to Playwright QA runs.
+  - Running automated 390px and 1440px horizontal-overflow checks via local Playwright CLI.
 author: KitLocal
 originalContent: true
 publishedAt: 2026-12-04
-editorialUpdatedAt: 2026-12-04
-goal: Confirm key pages hit healthy LCP, zero unexpected CLS, responsive INP, and compositor-only animations across desktop and mobile viewports.
+editorialUpdatedAt: 2026-12-11
+goal: Capture a before/after lab trace of one route, a horizontal-overflow check, and a reduced-motion pass against a local production build with zero accounts or API keys.
 prerequisites:
-  - Production-mode build (`next build && next start`) running locally for realistic timing.
-  - Chrome DevTools MCP and Playwright MCP configured.
+  - "Local production build (`next build && next start`; for KitLocal, build via `bash scripts/heavy-lock.sh next build` or `bun run build`)."
+  - Chrome DevTools (Performance and Rendering panels) plus local Playwright CLI installed.
+  - "Optional alternatives if configured: Chrome DevTools MCP (`mcp-chrome-devtools`) and Playwright MCP (`mcp-playwright`); not required for baseline QA."
 steps:
-  - title: Record a Chrome DevTools performance trace on cold load
-    description: Capture LCP, CLS, long main-thread tasks, and render-blocking assets using Chrome DevTools MCP against production output.
-    resources: [mcp-chrome-devtools, skill-web-performance-audit]
+  - title: Record a cold-load lab trace in Chrome DevTools Performance
+    description: "Default free path: Run a local production build (`next build && next start`; in KitLocal, build via `heavy-lock.sh`) and record a cold-load trace in the Chrome DevTools Performance panel to capture baseline lab LCP, CLS, and long tasks on one route. Optional alternative: automate capture with Chrome DevTools MCP (`mcp-chrome-devtools`)."
+    resources:
+      - mcp-chrome-devtools
+      - skill-web-performance-audit
     checks:
       - Hero text/visual is SSR-rendered without waiting on a client hydration waterfall.
-      - Zero layout shifts occur when fonts, badges, or async counts resolve.
-  - title: Audit animations for compositor-only properties
-    description: Inspect CSS keyframes and transitions so only `transform` and `opacity` animate, never `width`, `height`, `top`, `left`, or `stroke-dashoffset`.
-    resources: [skill-animation-performance, skill-web-design-guidelines]
+      - Zero unexpected layout shifts occur when fonts, badges, or async counts resolve.
+      - "Evidence boundary: Lab LCP/CLS from a local trace is explicitly separated from real-user field metrics (CrUX / RUM)."
+  - title: Audit compositor-only motion and reduced-motion emulation
+    description: "Default free path: Inspect CSS keyframes and transitions so only `transform` and `opacity` animate, then open Chrome DevTools Rendering and toggle `prefers-reduced-motion: reduce` to verify ambient pulses and entrance animations stop."
+    resources:
+      - skill-animation-performance
+      - skill-web-design-guidelines
     checks:
       - Hover and active states never thicken borders or shift neighboring layout boxes.
-      - "`prefers-reduced-motion: reduce` disables ambient pulses and entrance motion."
-  - title: Lock CLS and viewport overflow assertions into Playwright
-    description: Write Playwright checks measuring `document.documentElement.scrollWidth <= clientWidth` across 390px mobile and 1440px desktop viewports.
-    resources: [mcp-playwright, prompt-playwright-e2e-test-writer]
+      - "Chrome DevTools Rendering (`prefers-reduced-motion: reduce`) disables ambient pulses and entrance motion."
+  - title: Run local Playwright CLI horizontal-overflow checks
+    description: "Default free path: Run a local Playwright CLI check asserting `document.documentElement.scrollWidth <= document.documentElement.clientWidth` across 390px mobile and 1440px desktop viewports. Optional alternative: execute via Playwright MCP (`mcp-playwright`)."
+    resources:
+      - mcp-playwright
+      - prompt-playwright-e2e-test-writer
     checks:
-      - Mobile (390×844) and desktop (1440×900) render with zero horizontal overflow.
+      - Mobile (390×844) and desktop (1440×900) pass `scrollWidth <= clientWidth` with zero horizontal overflow.
       - Opening dropdowns or dialogs does not shift page scrollbars or header chrome.
-  - title: Verify before/after metrics on production build
-    description: Re-run the trace after fixes and record exact observed LCP, CLS, and console-clean status.
-    resources: [mcp-chrome-devtools]
+  - title: Capture before/after trace and verify lab-vs-field boundaries
+    description: "Default free path: Rebuild production output (`next build && next start`, using `heavy-lock.sh` in KitLocal), re-run the Chrome DevTools Performance trace, reduced-motion pass, and local Playwright CLI overflow check, and document before/after deltas. Optional alternative: re-run via Chrome DevTools MCP (`mcp-chrome-devtools`)."
+    resources:
+      - mcp-chrome-devtools
     checks:
-      - Zero uncaught runtime errors or hydration mismatches appear in browser console.
-      - Measured CLS stays below 0.05 across tested interactions.
-outcome: Verified Core Web Vitals, compositor-only motion, and automated Playwright viewport stability gates.
-related: [mcp-chrome-devtools, skill-web-performance-audit, skill-animation-performance]
-body: |
+      - Deliverable includes a before/after lab trace of one route, a 390px/1440px overflow check, and a reduced-motion pass.
+      - Zero uncaught runtime errors appear; lab metrics are never reported as CrUX or RUM field data.
+outcome: Documented before/after lab trace for one route, local Playwright CLI horizontal-overflow pass, and Chrome DevTools reduced-motion verification without accounts or external APIs.
+related:
+  - mcp-chrome-devtools
+  - skill-web-performance-audit
+  - skill-animation-performance
+body: |-
+  ### Default free path (zero accounts, zero API keys)
+  1. Build and serve locally in production mode (`next build && next start`; in KitLocal, build with `bash scripts/heavy-lock.sh next build`).
+  2. Record a **before/after trace** of one route in the **Chrome DevTools Performance** panel (lab LCP, CLS, long tasks).
+  3. Toggle **`prefers-reduced-motion: reduce`** in **Chrome DevTools Rendering** and verify compositor-only motion (`transform`/`opacity`).
+  4. Run **local Playwright CLI** to assert `scrollWidth <= clientWidth` at **390px** mobile and **1440px** desktop.
+
+  ### Optional alternatives
+  - `mcp-chrome-devtools` and `mcp-playwright` are optional alternatives for agent-driven runs—never required for the baseline QA pass.
+
+  ### Evidence & data boundaries
+  - **Lab traces** measure one local machine, network profile, and cold/warm cache state; they do **not** equal **CrUX** or **RUM** real-user field metrics across devices and geographies.
+
   ### Common pitfalls & guardrails
   - **Profiling dev mode:** Never benchmark LCP or bundle size against `next dev`; always measure `next build && next start`.
   - **100vw scrollbar shift:** Using `w-screen` or `100vw` triggers horizontal overflow on OSes with visible scrollbars; prefer `w-full` and `scrollbar-gutter: stable`.
+
+  ```bash
+  # Local production build (in KitLocal, wrap heavy builds with heavy-lock.sh)
+  bash scripts/heavy-lock.sh next build
+  bunx next start -p 3000
+
+  # Local Playwright CLI viewport overflow check (390px and 1440px)
+  bunx playwright test tests/e2e --grep "overflow|mobile"
+  ```
 i18n:
   vi:
-    title: "Đo Core Web Vitals, CLS và chất lượng animation 60fps trên trình duyệt"
-    summary: "Đo dấu vết LCP, CLS và INP bằng Chrome DevTools, kiểm tra animation chỉ dùng compositor và khóa bài test chống tràn khung hình vào Playwright."
-    body: |
+    title: Đo Core Web Vitals, CLS và chất lượng animation 60fps tại chỗ
+    summary: Đo bản build production cục bộ bằng Chrome DevTools Performance, giả lập reduced-motion trong Rendering và Playwright CLI kiểm tra tràn ngang; MCP là tùy chọn.
+    body: |-
+      ### Lộ trình mặc định miễn phí (0 tài khoản, 0 API key)
+      1. Build và chạy bản production cục bộ (`next build && next start`; với KitLocal, build qua `bash scripts/heavy-lock.sh next build`).
+      2. Ghi **trace trước/sau** của một route trong bảng **Chrome DevTools Performance** (LCP, CLS, long tasks phòng lab).
+      3. Bật **`prefers-reduced-motion: reduce`** trong **Chrome DevTools Rendering** để xác nhận animation chỉ dùng `transform`/`opacity` và dừng đúng cách.
+      4. Chạy **Playwright CLI cục bộ** kiểm tra `scrollWidth <= clientWidth` trên hai khung **390px** mobile và **1440px** desktop.
+
+      ### Tích hợp tùy chọn (không bắt buộc)
+      - `mcp-chrome-devtools` và `mcp-playwright` là tùy chọn bổ sung cho agent, không bắt buộc để hoàn thành quy trình QA nền tảng.
+
+      ### Ranh giới bằng chứng & dữ liệu
+      - **Số liệu lab trace** phản ánh một máy cục bộ và kịch bản giả lập; **không** tương đương với số liệu thực tế từ người dùng (**CrUX / RUM**).
+
       ### Lỗi thường gặp & rào chắn
       - **Đo hiệu năng trên bản dev:** Không lấy số liệu LCP hay bundle từ `next dev`; luôn chạy `next build && next start` trước khi đo.
       - **Tràn ngang do `100vw`:** Dùng `w-screen` hoặc `100vw` dễ gây thanh cuộn ngang khi có scrollbar dọc; hãy dùng `w-full` và `scrollbar-gutter: stable`.
+
+      ```bash
+      # Local production build (in KitLocal, wrap heavy builds with heavy-lock.sh)
+      bash scripts/heavy-lock.sh next build
+      bunx next start -p 3000
+
+      # Local Playwright CLI viewport overflow check (390px and 1440px)
+      bunx playwright test tests/e2e --grep "overflow|mobile"
+      ```
 pricing:
   model: unknown
 runtime: unknown
