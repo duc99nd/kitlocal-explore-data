@@ -16,7 +16,7 @@ topics:
   - agent-building
 useCases:
   - Search educational health articles across 8 live languages with canonical HTML citations (informational reference only, not medical advice).
-  - Run 60 deterministic clinical calculators (e.g., WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, AHA PREVENT 2024, FIB-4, HbA1c ADAG) and inspect 52 health quiz methodologies with synthetic, non-identifying inputs over zero-auth Streamable HTTP.
+  - Run 60 clinical calculators (BMI, eGFR, FIB-4, HbA1c) with synthetic, non-identifying inputs; informational only, not medical advice.
 publisher:
   name: Health Vietnam
   url: https://healthvietnam.com
@@ -47,3 +47,15 @@ i18n:
   es:
     title: Health Vietnam Medical Knowledge & Calculators MCP
     summary: Servidor MCP remoto Streamable HTTP alojado de código cerrado y sin autenticación (documentación y skills públicos bajo CC BY 4.0) con 12 herramientas de solo lectura para guías de salud en 8 idiomas, 60 calculadoras clínicas y 52 cuestionarios de salud (solo fines informativos, no asesoramiento médico).
+pricing:
+  model: free
+  evidenceUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+  checkedAt: "2026-12-21"
+  evidence: editorial
+  note: Free public Streamable HTTP endpoint; no account or API key required.
+runtime: remote
+remoteEndpoint: https://healthvietnam.com/mcp
+fieldEvidence:
+  pricing: editorial
+  runtime: editorial
+  requiresAuth: editorial
