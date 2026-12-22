@@ -1,0 +1,61 @@
+id: mcp-health-vietnam
+slug: health-vietnam
+type: mcp
+title: Health Vietnam Medical Knowledge & Calculators MCP
+summary: Hosted closed-source zero-auth Remote Streamable HTTP MCP server exposing 12 read-only tools for 8-language health guides, 2-level medical knowledge graph, 60 clinical calculators, and 52 health quiz methodologies (informational only, not medical advice; public docs & skills CC BY 4.0).
+serverName: com.healthvietnam/mcp
+requiresAuth: no
+tags:
+  - health
+  - medical
+  - nutrition
+  - calculators
+  - remote-mcp
+topics:
+  - search-web
+  - agent-building
+useCases:
+  - Search educational health articles across 8 live languages with canonical HTML citations (informational reference only, not medical advice).
+  - Run 60 clinical calculators (BMI, eGFR, FIB-4, HbA1c) with synthetic, non-identifying inputs; informational only, not medical advice.
+publisher:
+  name: Health Vietnam
+  url: https://healthvietnam.com
+docsUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+publishedAt: 2026-12-15
+editorialUpdatedAt: 2026-12-21
+related: []
+clientConfigs:
+  - client: MCP Client (Remote HTTP)
+    evidenceUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+    language: json
+    content: |-
+      {
+        "mcpServers": {
+          "health-vietnam": {
+            "url": "https://healthvietnam.com/mcp",
+            "headers": {
+              "User-Agent": "mcp-client/1.0"
+            }
+          }
+        }
+      }
+    note: Hosted closed-source zero-auth Streamable HTTP service operated by Health Vietnam (public docs and 5 SKILL.md skills under CC BY 4.0). Read-only, informational reference only — not medical advice; do not send identifiable personal health information.
+i18n:
+  vi:
+    title: Health Vietnam Medical Knowledge & Calculators MCP
+    summary: Remote MCP server Streamable HTTP miễn khóa (dịch vụ máy chủ đóng nguồn do Health Vietnam vận hành; tài liệu và 5 skill CC BY 4.0) cung cấp 12 công cụ chỉ đọc cho thư viện y khoa 8 ngôn ngữ, 60 công cụ lâm sàng và phương pháp luận 52 bài trắc nghiệm sức khỏe (chỉ mang tính thông tin giáo dục, không thay thế tư vấn y khoa).
+  es:
+    title: Health Vietnam Medical Knowledge & Calculators MCP
+    summary: Servidor MCP remoto Streamable HTTP alojado de código cerrado y sin autenticación (documentación y skills públicos bajo CC BY 4.0) con 12 herramientas de solo lectura para guías de salud en 8 idiomas, 60 calculadoras clínicas y 52 cuestionarios de salud (solo fines informativos, no asesoramiento médico).
+pricing:
+  model: free
+  evidenceUrl: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+  checkedAt: "2026-12-21"
+  evidence: editorial
+  note: Free public Streamable HTTP endpoint; no account or API key required.
+runtime: remote
+remoteEndpoint: https://healthvietnam.com/mcp
+fieldEvidence:
+  pricing: editorial
+  runtime: editorial
+  requiresAuth: editorial
