@@ -1,7 +1,9 @@
 {
-  "revision": "628c7f6f58a73863ccce",
-  "generatedAt": "2026-12-22T02:33:48.907Z",
-  "added": [],
+  "revision": "8ed1c094c4bda8900791",
+  "generatedAt": "2026-12-23T02:29:03.899Z",
+  "added": [
+    "mcp-health-vietnam"
+  ],
   "updated": [
     "skill-addyosmani-code-review",
     "skill-ai-seo",
