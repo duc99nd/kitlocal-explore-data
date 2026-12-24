@@ -9,6 +9,8 @@ This public repository holds the curated, daily-synced dataset that powers **[Ki
 
 Instead of keeping resource lists buried in private bookmarks or stale blog posts, everything here lives as structured, human-reviewed YAML files, verified with SHA-256 checksums, and synced daily with fresh upstream metadata.
 
+[![KitLocal Explore: search across MCP servers, agent skills, prompts and workflows](.github/assets/explore.png)](https://kitlocal.dev/explore)
+
 ---
 
 ## What's Inside
@@ -41,8 +43,8 @@ Contributions are warmly welcome! Whether you maintain an **MCP server**, author
 
 ### Option 2: Open a Structured Issue
 Prefer not to edit YAML directly? Use our pre-filled GitHub Issue Forms:
-- **[Suggest a Resource](https://github.com/duc99nd/kitlocal-explore-data/issues/new?template=01-suggest-resource.yml)** — propose a new MCP server, skill, prompt, tool, library, template, workflow, or plugin.
-- **[Report Broken Link / Fix Metadata](https://github.com/duc99nd/kitlocal-explore-data/issues/new?template=02-update-or-fix.yml)** — flag dead links, outdated snippets, license fixes, or removal requests.
+- **[Suggest a Resource](https://github.com/duc99nd/kitlocal-explore-data/issues/new/choose)** — propose a new MCP server, skill, prompt, tool, library, template, workflow, or plugin.
+- **[Report Broken Link / Fix Metadata](https://github.com/duc99nd/kitlocal-explore-data/issues/new?template=06-update-or-fix.yml)** — flag dead links, outdated snippets, license fixes, or removal requests.
 
 See **[CONTRIBUTING.md](./CONTRIBUTING.md)** for full schema guidelines and examples.
 
@@ -50,7 +52,7 @@ See **[CONTRIBUTING.md](./CONTRIBUTING.md)** for full schema guidelines and exam
 
 ## Sponsor & Support KitLocal
 
-**[KitLocal](https://kitlocal.dev)** is a free, privacy-first suite of **570+ browser tools** (490+ running 100% locally in your browser with WebAssembly & WebGPU — zero sign-up, zero ad networks, zero tracking pop-ups) plus this open Explore catalog.
+**[KitLocal](https://kitlocal.dev)** is a free, privacy-first suite of **580+ tools** (480+ running 100% locally in your browser with WebAssembly & WebGPU — zero sign-up, zero ad networks, zero tracking pop-ups) plus this open Explore catalog.
 
 If KitLocal saves you time — or your team wants to reach developers ethically — consider supporting the project:
 
