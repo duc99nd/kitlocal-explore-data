@@ -61,3 +61,11 @@ If KitLocal saves you time — or your team wants to reach developers ethically 
 - **Company Sponsorships (1 static, cookie-free HTML card):** [kitlocal.dev/advertise](https://kitlocal.dev/advertise)
 - **Contribute for free:** Open a [Pull Request](./CONTRIBUTING.md) or [Issue](https://github.com/duc99nd/kitlocal-explore-data/issues/new/choose) right here
 - **Contact:** `contact@kitlocal.dev`
+
+---
+
+## License
+
+The catalog is licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may copy, adapt and reuse it, also commercially, if you credit **KitLocal Explore** with a link to [kitlocal.dev/explore](https://kitlocal.dev/explore).
+
+This does not change the license of the listed projects. Each entry's `license` field names the upstream license, and entries marked `originalContent: false` contain third-party text that stays under that license.
