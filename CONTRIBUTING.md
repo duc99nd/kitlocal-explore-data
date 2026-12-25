@@ -17,10 +17,6 @@ Open an issue using the form that matches the resource type (`01-skill.yml` thro
 To update an existing entry, use `06-update-or-fix.yml` or edit `resources/<type>/<slug>.yaml` on branch `published`.
 To claim maintainer ownership, use `07-claim.yml`.
 
-## License of contributions
-
-By opening a pull request or a resource issue you agree that your contribution is published under the [CC BY 4.0 license](LICENSE) of this repository. Submit only text that you wrote or that its license allows you to share, and name that license in the entry.
-
 ## Request lifecycle and labels
 
 Every request issue carries the `resource-submission` label, one `type:*` label, one `kind:*` label, and one `status:*` label:
