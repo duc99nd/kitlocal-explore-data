@@ -53,7 +53,7 @@
     "topics": [
       "marketing"
     ],
-    "maxSkills": 26
+    "maxSkills": 60
   },
   {
     "repo": "latent-spaces/brag",
@@ -110,7 +110,7 @@
       "development",
       "frontend"
     ],
-    "maxSkills": 16
+    "maxSkills": 30
   },
   {
     "repo": "supabase/agent-skills",
@@ -159,7 +159,7 @@
       "creative",
       "plugin"
     ],
-    "maxSkills": 16
+    "maxSkills": 20
   },
   {
     "repo": "google-gemini/gemini-cli",
@@ -179,7 +179,7 @@
       "development",
       "plugin"
     ],
-    "maxSkills": 12
+    "maxSkills": 30
   },
   {
     "repo": "addyosmani/web-quality-skills",
@@ -237,7 +237,7 @@
       "frontend",
       "creative"
     ],
-    "maxSkills": 18
+    "maxSkills": 20
   },
   {
     "repo": "cathrynlavery/diagram-design",
@@ -273,7 +273,7 @@
       "creative",
       "marketing"
     ],
-    "maxSkills": 16
+    "maxSkills": 24
   },
   {
     "repo": "cloudflare/security-audit-skill",
@@ -300,7 +300,7 @@
       "frontend",
       "creative"
     ],
-    "maxSkills": 12
+    "maxSkills": 20
   },
   {
     "repo": "jakubkrehel/skills",
@@ -309,7 +309,7 @@
       "frontend",
       "creative"
     ],
-    "maxSkills": 12
+    "maxSkills": 20
   },
   {
     "repo": "jongos/Longshot",
@@ -337,5 +337,231 @@
       "development"
     ],
     "maxSkills": 4
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "prefix": ".claude/skills/",
+    "topics": [
+      "frontend",
+      "creative"
+    ],
+    "maxSkills": 12
+  },
+  {
+    "repo": "dammyjay93/interface-design",
+    "prefix": ".claude/skills/",
+    "topics": [
+      "frontend",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "raphaelsalaja/userinterface-wiki",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "zstvns/design-skills",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
+      "creative",
+      "image"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "callstackincubator/agent-skills",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
+      "development"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "dimillian/Skills",
+    "prefix": "",
+    "topics": [
+      "frontend",
+      "development"
+    ],
+    "maxSkills": 20
+  },
+  {
+    "repo": "AvdLee/SwiftUI-Agent-Skill",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
+      "development"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "kajisho5/ffmpeg-skill",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 10
+  },
+  {
+    "repo": "browser-use/video-use",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "Vincentwei1021/video-shotcraft",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 2
+  },
+  {
+    "repo": "Emily2040/seedance-2.0",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 30
+  },
+  {
+    "repo": "dexhunter/seedance2-skill",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "Illyism/seo-skills",
+    "prefix": "content/",
+    "topics": [
+      "video",
+      "image",
+      "marketing"
+    ],
+    "maxSkills": 8
+  },
+  {
+    "repo": "adithya-s-k/manim_skill",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 6
+  },
+  {
+    "repo": "dannote/figma-use",
+    "prefix": "",
+    "topics": [
+      "image",
+      "frontend",
+      "creative"
+    ],
+    "maxSkills": 2
+  },
+  {
+    "repo": "michalparkola/tapestry-skills",
+    "prefix": "",
+    "topics": [
+      "video",
+      "marketing",
+      "docs"
+    ],
+    "maxSkills": 10
+  },
+  {
+    "repo": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4,
+    "author": "Atlas Cloud AI"
+  },
+  {
+    "repo": "Comfy-Org/comfy-skills",
+    "prefix": "claude-code/skills/",
+    "topics": [
+      "image",
+      "video",
+      "creative",
+      "audio-music"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "Yusuke710/manim-skill",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 2
+  },
+  {
+    "repo": "sergebulaev/youtube-skills",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "marketing",
+      "creative"
+    ],
+    "maxSkills": 12
+  },
+  {
+    "repo": "social-media-skills/video-editing-skill",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 2
+  },
+  {
+    "repo": "iamaanahmad/agents-video-editing-skills",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "image",
+      "creative",
+      "audio-music"
+    ],
+    "maxSkills": 30
+  },
+  {
+    "repo": "jnMetaCode/ai-shortfilm-prompts",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 12
   }
 ]

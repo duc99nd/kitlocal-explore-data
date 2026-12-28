@@ -1,0 +1,95 @@
+id: wf-ai-image-editing-and-asset-pipeline
+slug: ai-image-editing-and-asset-pipeline
+type: workflow
+title: Edit, retouch, remove backgrounds, and batch-produce brand images
+summary: Define a visual style spec, generate or edit images with ComfyUI, refine typography and diagrams in Figma, and compress responsive WebP/AVIF assets cleanly.
+tags:
+  - image-editing
+  - comfyui
+  - figma
+  - thumbnails
+topics:
+  - image-visual
+  - vibe-coding-ui
+author: KitLocal
+originalContent: true
+publishedAt: 2026-12-27
+editorialUpdatedAt: 2026-12-27
+goal: Build repeatable visual assets (product photos, blog covers, transparent cutouts, and social graphics) with consistent brand framing and fast web file sizes.
+prerequisites:
+  - Brand colors, fonts, target dimensions, and source photos or prompts.
+  - Local ImageMagick or WebP encoder for batch resizing and compression.
+steps:
+  - title: Define moodboard and JSON style-transfer spec
+    description: Lock color palette, lighting contrast, texture rules, and framing constraints into a structured JSON brief before generating or editing assets.
+    resources:
+      - skill-smixs-image-direction
+      - prompt-image-ui-moodboard-concept
+      - prompt-image-json-style-transfer
+    checks:
+      - Aspect ratios and text-safe zones are declared upfront for every placement.
+      - Palette tokens match your existing website or channel brand.
+  - title: Generate, restyle, remove backgrounds, and upscale assets
+    description: Run subject cutouts, product studio swaps, inpainting fixes, and upscaling passes while keeping edges clean around hair, glass, and shadows.
+    resources:
+      - mcp-pixelle-comfyui
+      - prompt-image-ecommerce-product-studio
+    checks:
+      - Transparent cutouts show zero white or green halo fringes on dark backgrounds.
+      - Upscaled exports preserve crisp edges with no smeared micro-text.
+  - title: Refine typography, diagrams, and social frames in Figma
+    description: Add real vector typography, clean SVG diagrams, and layout alignment in Figma instead of trusting raster generators with dense text.
+    resources:
+      - mcp-figwright-figma
+      - skill-baoyu-diagram
+      - prompt-image-editorial-typography-poster
+    checks:
+      - Headlines, prices, and badges use editable vector text with verified contrast.
+      - Cropping works across 16:9 OG cards, 4:5 feeds, and 1:1 avatars.
+  - title: Compress to WebP and verify aspect ratios and metadata
+    description: Convert approved masters into sized WebP assets, strip unnecessary metadata, and verify dimensions and visual fidelity side by side.
+    resources:
+      - skill-verification-before-completion
+    checks:
+      - Web covers stay sharp at 2x DPI while meeting page-weight budgets.
+      - Original high-resolution PNG/PSD/Figma masters remain archived separately.
+outcome: A set of sharp, brand-consistent visual assets with transparent cutouts, editable typography masters, and compressed web exports.
+related:
+  - skill-smixs-image-direction
+  - mcp-pixelle-comfyui
+  - mcp-figwright-figma
+  - skill-baoyu-diagram
+  - prompt-image-editorial-typography-poster
+useCases:
+  - Removing backgrounds and refreshing e-commerce product shots on consistent studio backdrops.
+  - Producing blog hero covers, YouTube thumbnails, and crisp diagram graphics in one batch.
+i18n:
+  vi:
+    title: Chỉnh sửa ảnh, tách nền, nâng nét và xuất hàng loạt ảnh thương hiệu
+    summary: Chốt bảng phong cách bằng JSON, tạo hoặc sửa ảnh qua ComfyUI, ghép chữ và sơ đồ sắc nét trong Figma rồi nén sang WebP tối ưu cho web và mạng xã hội.
+    body: |-
+      ### Lỗi thường gặp & rào chắn
+      - **Để AI vẽ chữ dày đặc trên ảnh:** Chữ nhỏ hoặc số liệu dễ bị sai chính tả; hãy xuất nền sạch rồi đặt chữ vector trong Figma hoặc HTML/SVG.
+      - **Viền trắng sau khi tách nền:** Luôn soi cutout trên cả nền sáng lẫn nền tối để phát hiện halo ở tóc, kính hoặc bóng đổ trước khi xuất.
+
+      ### Skill GitHub nên cài kèm
+      `Comfy-Org/comfy-skills`, `JimLiu/baoyu-skills` (`baoyu-image-gen`, `baoyu-cover-image`, `baoyu-compress-image`), `iamaanahmad/agents-video-editing-skills` (`rembg-background-cutouts`, `thumbnails`), `dannote/figma-use`, `zstvns/design-skills`.
+
+      ```bash
+      magick input-master.png -strip -resize "1600x900>" -quality 82 output-cover.webp
+      ```
+body: |-
+  ### Common pitfalls & guardrails
+  - **Dense text inside raster generations:** Model-rendered small text often hallucinates letters; place final headlines, badges, and data labels as real vector layers in Figma or SVG.
+  - **Cutout halo fringes:** Inspect transparent PNG cutouts over both light and dark backgrounds before shipping.
+
+  ### Companion GitHub skills
+  Pair this runbook with `Comfy-Org/comfy-skills`, `JimLiu/baoyu-skills` (`baoyu-image-gen`, `baoyu-cover-image`, `baoyu-compress-image`), `iamaanahmad/agents-video-editing-skills` (`rembg-background-cutouts`, `thumbnails`), `dannote/figma-use`, and `zstvns/design-skills`.
+
+  ```bash
+  magick input-master.png -strip -resize "1600x900>" -quality 82 output-cover.webp
+  ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

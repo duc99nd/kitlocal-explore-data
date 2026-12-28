@@ -1,0 +1,115 @@
+id: wf-youtube-longform-production-pipeline
+slug: youtube-longform-production-pipeline
+type: workflow
+title: Plan, script, and package a YouTube video from research to upload
+summary: Pull competitor transcripts, write a tight retention hook and storyboard, brief a mobile-readable thumbnail, and ship search-ready titles, chapters, and descriptions.
+tags:
+  - youtube
+  - video
+  - seo
+  - thumbnails
+topics:
+  - video-motion
+  - seo-growth
+author: KitLocal
+originalContent: true
+publishedAt: 2026-12-27
+editorialUpdatedAt: 2026-12-27
+goal: Take a long-form YouTube video idea from audience research through scripting, thumbnail briefing, and upload metadata without losing retention in the opening 30 seconds.
+prerequisites:
+  - Topic angle or working title plus 2 to 3 competing YouTube video URLs.
+  - Access to the final draft recording or outline before writing chapters.
+steps:
+  - title: Pull competitor transcripts and audience questions
+    description: Extract transcripts from top-ranking videos on the same topic to spot unanswered questions, pacing drops, and repeated framing you can beat.
+    resources:
+      - mcp-youtube-transcript
+    checks:
+      - You collected concrete viewer questions and gaps instead of guessing keywords.
+      - Each cited claim or benchmark traces back to a timestamped source.
+  - title: Draft the retention hook, narration script, and shot sheet
+    description: Script the opening 30 seconds to deliver the title promise immediately, format voiceover pacing cues, and map every section to A-roll, screen capture, or B-roll.
+    resources:
+      - prompt-audio-tts-narration-script
+      - prompt-video-storyboard-shot-sheet
+    checks:
+      - The first 15 seconds confirm the viewer clicked the right video without throat-clearing.
+      - Every script segment lists its visual shot and estimated duration.
+  - title: Design a high-contrast thumbnail brief and layout
+    description: Specify one focal subject, clear emotion or product proof, and three words of bold overlay copy that still reads clearly at mobile feed width.
+    resources:
+      - skill-smixs-image-direction
+      - prompt-image-editorial-typography-poster
+    checks:
+      - The thumbnail complements the title instead of repeating the same words verbatim.
+      - Text and subject stay readable when shrunk down to 160 px wide.
+  - title: Package titles, Key Moments chapters, and description
+    description: Draft distinct title candidates under 70 characters, place the main keyword and promise inside the first 150 characters of the description, and add 00:00 Key Moments chapters.
+    resources:
+      - skill-ai-seo
+      - prompt-seo-meta-title-ab-variants
+    checks:
+      - Chapters start at 00:00, run in ascending order, and cover at least three segments.
+      - Description stays under 5,000 characters with clean links and hashtags.
+outcome: A researched YouTube script, shot sheet, thumbnail brief, and validated upload metadata pack ready for recording and publishing.
+related:
+  - mcp-youtube-transcript
+  - prompt-audio-tts-narration-script
+  - prompt-video-storyboard-shot-sheet
+  - skill-smixs-image-direction
+  - skill-ai-seo
+useCases:
+  - Planning tutorials, devlog deep dives, or product walkthroughs for YouTube search and browse feeds.
+  - Packaging an existing demo recording with better titles, chapters, and thumbnail direction.
+i18n:
+  vi:
+    title: Lên kịch bản, tối ưu SEO và đóng gói video YouTube từ đầu đến cuối
+    summary: Lấy transcript đối thủ để tìm khoảng trống nội dung, viết hook giữ chân 30 giây đầu, lên brief thumbnail dễ đọc trên điện thoại và hoàn thiện tiêu đề, chapter, mô tả chuẩn SEO.
+    body: |-
+      ### Lỗi thường gặp & rào chắn
+      - **Lặp nguyên văn tiêu đề lên thumbnail:** Chữ trên thumbnail nên bổ sung ngữ cảnh hoặc kết quả, tối đa 3 đến 4 từ dễ đọc khi thu nhỏ trên feed điện thoại.
+      - **Thiếu mốc `00:00`:** YouTube chỉ kích hoạt Key Moments khi chapter đầu tiên bắt đầu đúng `00:00` và có tối thiểu 3 mốc theo thứ tự tăng dần.
+
+      ### Skill GitHub nên cài kèm
+      `sergebulaev/youtube-skills` (hook, title, description, thumbnail brief), `Illyism/seo-skills` (`youtube-seo`), `michalparkola/tapestry-skills` (`youtube-transcript`), `JimLiu/baoyu-skills` (`baoyu-youtube-transcript`).
+
+      ```json
+      {
+        "titleOptions": [
+          "Build a Local FFmpeg Subtitle Pipeline in 10 Minutes",
+          "Automate YouTube Captions Locally With FFmpeg and Whisper"
+        ],
+        "chapters": [
+          { "time": "00:00", "label": "Final output preview" },
+          { "time": "01:12", "label": "Transcribe word timestamps" },
+          { "time": "04:35", "label": "Burn styled mobile captions" },
+          { "time": "08:20", "label": "Export loudness check" }
+        ]
+      }
+      ```
+body: |-
+  ### Common pitfalls & guardrails
+  - **Repeating the title on the thumbnail:** Use 2 to 4 short words on the image to add contrast or outcome instead of echoing the video title.
+  - **Missing `00:00` chapter:** YouTube Key Moments only activate when chapters start at `00:00` and include at least three ascending timestamps.
+
+  ### Companion GitHub skills
+  Pair this runbook with `sergebulaev/youtube-skills` (hooks, titles, descriptions, thumbnail briefs), `Illyism/seo-skills` (`youtube-seo`), `michalparkola/tapestry-skills` (`youtube-transcript`), and `JimLiu/baoyu-skills` (`baoyu-youtube-transcript`).
+
+  ```json
+  {
+    "titleOptions": [
+      "Build a Local FFmpeg Subtitle Pipeline in 10 Minutes",
+      "Automate YouTube Captions Locally With FFmpeg and Whisper"
+    ],
+    "chapters": [
+      { "time": "00:00", "label": "Final output preview" },
+      { "time": "01:12", "label": "Transcribe word timestamps" },
+      { "time": "04:35", "label": "Burn styled mobile captions" },
+      { "time": "08:20", "label": "Export loudness check" }
+    ]
+  }
+  ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

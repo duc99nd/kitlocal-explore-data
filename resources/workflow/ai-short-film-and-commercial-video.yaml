@@ -1,0 +1,109 @@
+id: wf-ai-short-film-and-commercial-video
+slug: ai-short-film-and-commercial-video
+type: workflow
+title: Direct an AI short film or product commercial from storyboard to render
+summary: Lock a consistent style bible and character sheet, generate reference frames in ComfyUI, direct camera blocking per shot, and assemble clips with clean motion pacing.
+tags:
+  - ai-video
+  - storyboard
+  - comfyui
+  - motion
+topics:
+  - video-motion
+  - image-visual
+author: KitLocal
+originalContent: true
+publishedAt: 2026-12-27
+editorialUpdatedAt: 2026-12-27
+goal: Produce a cohesive AI-generated short film or product commercial where characters, lighting, and camera moves stay consistent from shot to shot.
+prerequisites:
+  - Creative brief naming subject, mood, aspect ratio, and target runtime (15 to 60 seconds).
+  - Access to your preferred image/video generator (ComfyUI, Seedance, Veo, or Remotion/HyperFrames).
+steps:
+  - title: Lock visual style, characters, and four-scene storyboard
+    description: Write one concrete style bible covering lens, lighting, palette, and character identity before generating a single video frame.
+    resources:
+      - skill-smixs-visual-director
+      - prompt-video-shortfilm-storyboard
+      - prompt-image-character-turnaround-sheet
+    checks:
+      - Every scene shares the same lighting logic, wardrobe tags, and focal length language.
+      - Prompts name concrete physical motion instead of vague filler words.
+  - title: Generate consistent reference frames with ComfyUI
+    description: Render keyframe stills or character turnaround sheets first so image-to-video runs lock onto approved composition and identity.
+    resources:
+      - mcp-pixelle-comfyui
+      - skill-smixs-image-direction
+    checks:
+      - Reference keyframes match target aspect ratio and pass hands, face, and logo checks.
+      - Keep approved seeds and workflow JSON files saved alongside shot numbers.
+  - title: Direct camera blocking, B-roll, and hero product shots
+    description: Generate short 4 to 8 second clips specifying exact camera moves (push-in, orbit, whip pan), subject action, and start/end framing.
+    resources:
+      - prompt-video-product-commercial
+      - prompt-video-cinematic-broll
+    checks:
+      - Each shot carries one primary action and one motivated camera move.
+      - Regenerate only failed shots instead of rerolling the whole sequence.
+  - title: Assemble clips, sync audio, and audit motion pacing
+    description: Join approved shots in sequence, trim static tails, align hits or reveals to sound cues, and review frame smoothness before final export.
+    resources:
+      - mcp-kinocut-ffmpeg
+      - skill-emilkowalski-improve-animations
+    checks:
+      - Cuts land cleanly with matched motion direction and zero jarring flash frames.
+      - Final audio mixes voice, ambience, and music without clipping.
+outcome: A cohesive multi-shot AI short film or product spot with saved reference frames, seeds, and editable shot prompts.
+related:
+  - skill-smixs-visual-director
+  - prompt-video-shortfilm-storyboard
+  - mcp-pixelle-comfyui
+  - prompt-video-product-commercial
+  - mcp-kinocut-ffmpeg
+useCases:
+  - Directing a 30-second product commercial with consistent hero product lighting.
+  - Building narrative AI short films or animated explainer openings across 4 to 8 shots.
+i18n:
+  vi:
+    title: Đạo diễn phim ngắn hoặc video quảng cáo AI từ storyboard đến render
+    summary: Khóa bảng phong cách và nhân vật trước khi tạo frame, dựng ảnh tham chiếu đồng nhất với ComfyUI, chỉ đạo chuyển động máy quay từng cảnh và ghép bản hoàn chỉnh bằng FFmpeg.
+    body: |-
+      ### Lỗi thường gặp & rào chắn
+      - **Tạo video trực tiếp từ text thiếu ảnh neo:** Nhân vật và sản phẩm dễ bị đổi mặt hoặc biến dạng qua từng cảnh; luôn duyệt keyframe ảnh tĩnh trước khi chạy I2V.
+      - **Nhồi nhiều chuyển động máy quay trong một shot:** Mỗi clip 4 đến 8 giây chỉ nên có một hành động chính và một kiểu lia máy rõ ràng.
+
+      ### Skill GitHub nên cài kèm
+      `Emily2040/seedance-2.0`, `dexhunter/seedance2-skill`, `AtlasCloudAI/awesome-seedance-2.5-prompts-skills`, `Comfy-Org/comfy-skills`, `heygen-com/hyperframes`, `Vincentwei1021/video-shotcraft`.
+
+      ```json
+      {
+        "shot": "02-hero-orbit",
+        "durationSec": 5,
+        "camera": "slow 35mm tabletop orbit, eye-level",
+        "lighting": "soft warm key from camera left, cool rim right",
+        "motion": "condensation glides down matte aluminum bottle",
+        "referenceFrame": "frames/shot-02-key.png"
+      }
+      ```
+body: |-
+  ### Common pitfalls & guardrails
+  - **Skipping reference keyframes:** Pure text-to-video drifts across shots; approve still keyframes and character sheets first before running image-to-video.
+  - **Stacking competing camera moves:** Keep each 4 to 8 second shot focused on one clear subject action and one deliberate camera move.
+
+  ### Companion GitHub skills
+  Pair this runbook with `Emily2040/seedance-2.0`, `dexhunter/seedance2-skill`, `AtlasCloudAI/awesome-seedance-2.5-prompts-skills`, `Comfy-Org/comfy-skills`, `heygen-com/hyperframes`, and `Vincentwei1021/video-shotcraft`.
+
+  ```json
+  {
+    "shot": "02-hero-orbit",
+    "durationSec": 5,
+    "camera": "slow 35mm tabletop orbit, eye-level",
+    "lighting": "soft warm key from camera left, cool rim right",
+    "motion": "condensation glides down matte aluminum bottle",
+    "referenceFrame": "frames/shot-02-key.png"
+  }
+  ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

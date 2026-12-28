@@ -1,0 +1,96 @@
+id: wf-video-and-thumbnail-qa-before-publish
+slug: video-and-thumbnail-qa-before-publish
+type: workflow
+title: QA rendered videos, subtitles, audio loudness, and thumbnails before upload
+summary: Probe codecs, frame rate, and LUFS loudness with ffprobe, verify burned-in captions and mobile thumbnail readability, and catch export glitches before publishing.
+tags:
+  - video-qa
+  - ffprobe
+  - subtitles
+  - thumbnails
+topics:
+  - video-motion
+  - testing
+author: KitLocal
+originalContent: true
+publishedAt: 2026-12-27
+editorialUpdatedAt: 2026-12-27
+goal: Catch silent drops, clipping audio, out-of-sync captions, and unreadable thumbnails before a video goes live on YouTube, Reels, or TikTok.
+prerequisites:
+  - Rendered MP4 master(s), SRT/VTT caption files, and final thumbnail PNG/JPG/WebP.
+  - Local `ffprobe` and `ffmpeg` CLI tools installed.
+steps:
+  - title: Probe resolution, frame rate, codecs, and audio loudness
+    description: Inspect stream metadata with ffprobe and measure integrated LUFS plus true peak so YouTube and mobile players do not crush or distort your mix.
+    resources:
+      - mcp-kinocut-ffmpeg
+      - prompt-video-ffmpeg-caption-pipeline
+    checks:
+      - Video stream uses H.264, `yuv420p`, constant frame rate, and matching audio/video durations.
+      - Integrated loudness sits near -14 LUFS with true peak at or below -1.0 dBTP.
+  - title: Check burned-in subtitles, safe zones, and motion clarity
+    description: Spot-check start, middle, and end frames plus fast transitions to verify spelling, timing sync, and safe margins on mobile overlays.
+    resources:
+      - skill-emilkowalski-improve-animations
+      - prompt-remotion-audiogram-captions
+    checks:
+      - Zero truncated words, overlapping cards, or caption lines buried behind app controls.
+      - Audio and lip/action cues stay aligned across the full timeline.
+  - title: Preview thumbnail contrast and readability at feed size
+    description: Shrink the thumbnail down to mobile feed width (~160 to 320 px) on both light and dark backgrounds and verify title-to-thumbnail pairing.
+    resources:
+      - skill-smixs-image-direction
+      - prompt-image-editorial-typography-poster
+    checks:
+      - File stays under 2 MB (1280x720 minimum, 16:9 ratio) for YouTube uploads.
+      - Bottom-right timestamp badge does not cover key text or faces.
+  - title: Run final export and platform upload verification
+    description: Confirm faststart moov atom ordering, check first-frame hook clarity, and keep a checksummed master export separate from platform copies.
+    resources:
+      - prompt-ffmpeg-social-batch-export
+      - skill-verification-before-completion
+    checks:
+      - Videos scrub cleanly in Chrome and Safari without buffering stalls.
+      - Upload checklist (title, chapters, captions, thumbnail, visibility) passes before hitting Publish.
+outcome: Verified, broadcast-clean video files and mobile-checked thumbnails ready to publish with zero post-upload re-renders.
+related:
+  - mcp-kinocut-ffmpeg
+  - prompt-video-ffmpeg-caption-pipeline
+  - skill-emilkowalski-improve-animations
+  - prompt-ffmpeg-social-batch-export
+  - skill-verification-before-completion
+useCases:
+  - Running a fast pre-flight QA pass before publishing a YouTube tutorial or launch video.
+  - Auditing batch-rendered Shorts, Reels, or ad variants for loudness and caption clipping.
+i18n:
+  vi:
+    title: Kiểm duyệt video render, phụ đề, âm lượng và thumbnail trước khi đăng
+    summary: Kiểm tra codec, fps, độ phân giải và âm lượng LUFS bằng ffprobe, rà vùng an toàn phụ đề và độ rõ của thumbnail thu nhỏ để tránh phải render lại sau khi đăng.
+    body: |-
+      ### Lỗi thường gặp & rào chắn
+      - **Quên góc dưới bên phải của thumbnail:** Nhãn thời lượng trên YouTube sẽ đè lên chữ hoặc mặt nếu đặt sát góc phải dưới.
+      - **Xuất sai `yuv444p`:** Một số trình duyệt và thiết bị di động không phát được MP4 dùng `yuv444p`; luôn ép `yuv420p` khi xuất bản phân phối.
+
+      ### Skill GitHub nên cài kèm
+      `iamaanahmad/agents-video-editing-skills` (`video-qa`, `thumbnails`, `platform-export`), `kajisho5/ffmpeg-skill`, `sergebulaev/youtube-skills`.
+
+      ```bash
+      ffprobe -v error -show_entries stream=codec_name,pix_fmt,width,height,r_frame_rate,duration -of default=noprint_wrappers=1 master.mp4
+      ffmpeg -i master.mp4 -af ebur128=framelog=verbose -f null - 2>&1 | tail -n 12
+      ```
+body: |-
+  ### Common pitfalls & guardrails
+  - **Timestamp badge overlap:** Leave the bottom-right corner of YouTube thumbnails clear because the duration pill sits on top of it.
+  - **Incompatible `yuv444p` exports:** Safari and mobile players can fail to decode `yuv444p` H.264 files; always encode distribution MP4s as `yuv420p`.
+
+  ### Companion GitHub skills
+  Pair this runbook with `iamaanahmad/agents-video-editing-skills` (`video-qa`, `thumbnails`, `platform-export`), `kajisho5/ffmpeg-skill`, and `sergebulaev/youtube-skills`.
+
+  ```bash
+  ffprobe -v error -show_entries stream=codec_name,pix_fmt,width,height,r_frame_rate,duration -of default=noprint_wrappers=1 master.mp4
+  ffmpeg -i master.mp4 -af ebur128=framelog=verbose -f null - 2>&1 | tail -n 12
+  ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown

@@ -1,0 +1,100 @@
+id: wf-talking-head-video-edit-and-shorts
+slug: talking-head-video-edit-and-shorts
+type: workflow
+title: Edit raw talking-head video into YouTube master and 9:16 Shorts
+summary: Transcribe spoken audio, cut dead air and retakes, level voice over music, add readable kinetic captions, and export 16:9 YouTube and 9:16 vertical Shorts with FFmpeg.
+tags:
+  - ffmpeg
+  - video
+  - shorts
+  - captions
+topics:
+  - video-motion
+  - audio-music
+author: KitLocal
+originalContent: true
+publishedAt: 2026-12-27
+editorialUpdatedAt: 2026-12-27
+goal: Turn raw camera footage into a tight 16:9 YouTube master and clean 9:16 vertical clips with balanced -14 LUFS loudness and phone-readable subtitles.
+prerequisites:
+  - Raw talking-head recording (MP4 or MOV) with clear voice audio.
+  - Local FFmpeg binary (and optional Whisper/faster-whisper for word timestamps).
+steps:
+  - title: Transcribe speech and cut dead air, fillers, and retakes
+    description: Generate word-level timestamps, remove long pauses, stutters, and false starts (keeping the cleanest final take), and review the cut list before rendering.
+    resources:
+      - mcp-kinocut-ffmpeg
+      - prompt-video-ffmpeg-caption-pipeline
+    checks:
+      - Pauses longer than your pacing threshold are trimmed without clipping breaths or word tails.
+      - Source raw video remains untouched; edits output to a separate working path.
+  - title: Clean voice levels and duck background music
+    description: High-pass rumble, compress voice peaks gently, add optional local voiceover patches, and duck background music cleanly under spoken lines.
+    resources:
+      - mcp-kokoro-tts
+      - prompt-audio-background-music-brief
+    checks:
+      - Speech stays crisp over music with no pumping or muffled low-mid buildup.
+      - Integrated loudness targets -14 LUFS with true peak at or below -1.0 dBTP.
+  - title: Add timed kinetic captions and motion callouts
+    description: Style concise subtitle lines from the cleaned transcript, place punch-ins on jump cuts, and keep text inside vertical safe zones away from UI buttons.
+    resources:
+      - skill-stitch-remotion
+      - prompt-remotion-audiogram-captions
+    checks:
+      - Captions respect 9:16 bottom and right UI margins for Shorts, Reels, and TikTok.
+      - Each caption line stays readable at sound-off mobile viewing speed.
+  - title: Batch-export 16:9 YouTube master and 9:16 Shorts
+    description: Encode H.264/AAC MP4 outputs with yuv420p pixel format and faststart metadata so clips play reliably in browsers and upload quickly.
+    resources:
+      - prompt-ffmpeg-social-batch-export
+    checks:
+      - Both 16:9 (1920x1080) and 9:16 (1080x1920) deliverables match target frame rate and audio sync.
+      - First two seconds of each Short open directly on the hook with no silent fade-in.
+outcome: A polished 16:9 YouTube master, SRT/VTT caption files, and mobile-safe 9:16 Shorts ready to upload.
+related:
+  - mcp-kinocut-ffmpeg
+  - prompt-video-ffmpeg-caption-pipeline
+  - skill-stitch-remotion
+  - prompt-ffmpeg-social-batch-export
+useCases:
+  - Doing a fast first-pass edit on vlogs, tutorials, demos, or video podcasts.
+  - Repurposing one long recording into 3 to 5 vertical YouTube Shorts, Reels, or TikTok clips.
+i18n:
+  vi:
+    title: Dựng video talking-head thành bản YouTube chuẩn và chuỗi Shorts 9:16
+    summary: Tạo transcript theo từng từ, cắt khoảng lặng và câu nói vấp, cân bằng giọng với nhạc nền, chèn phụ đề rõ trên điện thoại và xuất đồng thời 16:9 cùng Shorts 9:16 bằng FFmpeg.
+    body: |-
+      ### Lỗi thường gặp & rào chắn
+      - **Cắt sát âm đuôi:** Luôn chừa đệm 80 đến 150 ms trước và sau mỗi câu để tránh cảm giác bị hụt tiếng.
+      - **Phụ đề bị nút che trên 9:16:** Đặt phụ đề cao hơn mép dưới màn hình Shorts/TikTok tối thiểu 250 đến 320 px để không đụng phần mô tả và nút tương tác.
+
+      ### Skill GitHub nên cài kèm
+      `kajisho5/ffmpeg-skill`, `social-media-skills/video-editing-skill`, `browser-use/video-use`, `iamaanahmad/agents-video-editing-skills`.
+
+      ```bash
+      ffmpeg -i input.mp4 \
+        -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,format=yuv420p" \
+        -af "loudnorm=I=-14:TP=-1.0:LRA=11" \
+        -c:v libx264 -crf 20 -preset medium -c:a aac -b:a 192k \
+        -movflags +faststart short-9x16.mp4
+      ```
+body: |-
+  ### Common pitfalls & guardrails
+  - **Clipping word tails:** Leave 80 to 150 ms of padding around speech cuts so transitions feel natural instead of clipped.
+  - **UI-blocked 9:16 captions:** Keep burned-in captions well above the bottom 250 to 320 px and left of the right-side action rail on Shorts, Reels, and TikTok.
+
+  ### Companion GitHub skills
+  Pair this runbook with `kajisho5/ffmpeg-skill`, `social-media-skills/video-editing-skill`, `browser-use/video-use`, and `iamaanahmad/agents-video-editing-skills`.
+
+  ```bash
+  ffmpeg -i input.mp4 \
+    -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,format=yuv420p" \
+    -af "loudnorm=I=-14:TP=-1.0:LRA=11" \
+    -c:v libx264 -crf 20 -preset medium -c:a aac -b:a 192k \
+    -movflags +faststart short-9x16.mp4
+  ```
+pricing:
+  model: unknown
+runtime: unknown
+requiresAuth: unknown
