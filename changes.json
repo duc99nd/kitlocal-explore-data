@@ -1,13 +1,7 @@
 {
-  "revision": "86d810a7ca012f3e4a71",
-  "generatedAt": "2026-12-28T00:44:16.529Z",
-  "added": [
-    "wf-ai-image-editing-and-asset-pipeline",
-    "wf-ai-short-film-and-commercial-video",
-    "wf-talking-head-video-edit-and-shorts",
-    "wf-video-and-thumbnail-qa-before-publish",
-    "wf-youtube-longform-production-pipeline"
-  ],
+  "revision": "ee16b3558dffdfa5b20f",
+  "generatedAt": "2026-12-28T02:30:35.418Z",
+  "added": [],
   "updated": [
     "skill-addyosmani-code-review",
     "skill-ai-seo",
