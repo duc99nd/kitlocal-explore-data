@@ -19,16 +19,6 @@
     "maxSkills": 12
   },
   {
-    "repo": "obra/superpowers",
-    "prefix": "skills/",
-    "topics": [
-      "development",
-      "workflow",
-      "testing"
-    ],
-    "maxSkills": 16
-  },
-  {
     "repo": "openai/skills",
     "prefix": "skills/",
     "topics": [
@@ -48,32 +38,6 @@
     "maxSkills": 28
   },
   {
-    "repo": "coreyhaines31/marketingskills",
-    "prefix": "skills/",
-    "topics": [
-      "marketing"
-    ],
-    "maxSkills": 60
-  },
-  {
-    "repo": "latent-spaces/brag",
-    "prefix": "skills/",
-    "topics": [
-      "video",
-      "creative"
-    ],
-    "maxSkills": 4
-  },
-  {
-    "repo": "alchaincyf/huashu-motion",
-    "prefix": "skills/",
-    "topics": [
-      "video",
-      "creative"
-    ],
-    "maxSkills": 4
-  },
-  {
     "repo": "remotion-dev/skills",
     "prefix": "skills/",
     "topics": [
@@ -81,17 +45,6 @@
       "creative"
     ],
     "maxSkills": 16
-  },
-  {
-    "repo": "smixs/visual-skills",
-    "prefix": "",
-    "topics": [
-      "image",
-      "video",
-      "creative"
-    ],
-    "maxSkills": 4,
-    "author": "Serge Shima"
   },
   {
     "repo": "anthropics/claude-plugins-official",
@@ -182,6 +135,147 @@
     "maxSkills": 30
   },
   {
+    "repo": "googleworkspace/cli",
+    "prefix": "skills/",
+    "topics": [
+      "data",
+      "plugin"
+    ],
+    "maxSkills": 8
+  },
+  {
+    "repo": "obsidianmd/obsidian-skills",
+    "prefix": "plugins/",
+    "topics": [
+      "data",
+      "plugin",
+      "docs"
+    ],
+    "maxSkills": 8
+  },
+  {
+    "repo": "cloudflare/security-audit-skill",
+    "prefix": "skills/",
+    "topics": [
+      "security",
+      "development"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "elevenlabs/skills",
+    "prefix": "",
+    "topics": [
+      "audio-music",
+      "ai"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "anthropics/knowledge-work-plugins",
+    "prefix": "",
+    "topics": [
+      "productivity",
+      "docs",
+      "marketing"
+    ],
+    "maxSkills": 24
+  },
+  {
+    "repo": "gemini-cli-extensions/workspace",
+    "prefix": "skills/",
+    "topics": [
+      "productivity",
+      "docs"
+    ],
+    "maxSkills": 10
+  },
+  {
+    "repo": "gemini-cli-extensions/security",
+    "prefix": "skills/",
+    "topics": [
+      "security",
+      "development"
+    ],
+    "maxSkills": 6
+  },
+  {
+    "repo": "gemini-cli-extensions/code-review",
+    "prefix": "skills/",
+    "topics": [
+      "development",
+      "testing"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "Comfy-Org/comfy-skills",
+    "prefix": "claude-code/skills/",
+    "topics": [
+      "image",
+      "video",
+      "creative",
+      "audio-music"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "prefix": "",
+    "topics": [
+      "development",
+      "testing"
+    ],
+    "maxSkills": 30
+  },
+  {
+    "repo": "obra/superpowers",
+    "prefix": "skills/",
+    "topics": [
+      "development",
+      "workflow",
+      "testing"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "prefix": "skills/",
+    "topics": [
+      "marketing"
+    ],
+    "maxSkills": 60
+  },
+  {
+    "repo": "latent-spaces/brag",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "alchaincyf/huashu-motion",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4
+  },
+  {
+    "repo": "smixs/visual-skills",
+    "prefix": "",
+    "topics": [
+      "image",
+      "video",
+      "creative"
+    ],
+    "maxSkills": 4,
+    "author": "Serge Shima"
+  },
+  {
     "repo": "addyosmani/web-quality-skills",
     "prefix": "skills/",
     "topics": [
@@ -202,15 +296,6 @@
     "maxSkills": 10
   },
   {
-    "repo": "googleworkspace/cli",
-    "prefix": "skills/",
-    "topics": [
-      "data",
-      "plugin"
-    ],
-    "maxSkills": 8
-  },
-  {
     "repo": "pbakaus/impeccable",
     "prefix": ".agents/skills/",
     "topics": [
@@ -218,16 +303,6 @@
       "creative"
     ],
     "maxSkills": 6
-  },
-  {
-    "repo": "obsidianmd/obsidian-skills",
-    "prefix": "plugins/",
-    "topics": [
-      "data",
-      "plugin",
-      "docs"
-    ],
-    "maxSkills": 8
   },
   {
     "repo": "emilkowalski/skills",
@@ -276,15 +351,6 @@
     "maxSkills": 24
   },
   {
-    "repo": "cloudflare/security-audit-skill",
-    "prefix": "skills/",
-    "topics": [
-      "security",
-      "development"
-    ],
-    "maxSkills": 4
-  },
-  {
     "repo": "blader/humanizer",
     "prefix": "",
     "topics": [
@@ -294,13 +360,59 @@
     "maxSkills": 2
   },
   {
-    "repo": "ibelick/skills",
+    "repo": "heygen-com/hyperframes",
     "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "kajisho5/ffmpeg-skill",
+    "prefix": "skills/",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 10
+  },
+  {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "prefix": "",
+    "topics": [
+      "development",
+      "game-dev"
+    ],
+    "maxSkills": 20
+  },
+  {
+    "repo": "CloudAI-X/threejs-skills",
+    "prefix": "",
+    "topics": [
+      "development",
+      "frontend",
+      "game-dev"
+    ],
+    "maxSkills": 16
+  },
+  {
+    "repo": "jnMetaCode/ai-shortfilm-prompts",
+    "prefix": "",
+    "topics": [
+      "video",
+      "creative"
+    ],
+    "maxSkills": 12
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "prefix": ".claude/skills/",
     "topics": [
       "frontend",
       "creative"
     ],
-    "maxSkills": 20
+    "maxSkills": 12
   },
   {
     "repo": "jakubkrehel/skills",
@@ -312,40 +424,13 @@
     "maxSkills": 20
   },
   {
-    "repo": "jongos/Longshot",
-    "prefix": "skills/",
-    "topics": [
-      "development",
-      "testing"
-    ],
-    "maxSkills": 1
-  },
-  {
-    "repo": "jongos/Dazzler",
+    "repo": "ibelick/skills",
     "prefix": "skills/",
     "topics": [
       "frontend",
       "creative"
     ],
-    "maxSkills": 1
-  },
-  {
-    "repo": "open-era/OpenVFX",
-    "prefix": ".agents/skills/",
-    "topics": [
-      "creative",
-      "development"
-    ],
-    "maxSkills": 4
-  },
-  {
-    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "prefix": ".claude/skills/",
-    "topics": [
-      "frontend",
-      "creative"
-    ],
-    "maxSkills": 12
+    "maxSkills": 20
   },
   {
     "repo": "dammyjay93/interface-design",
@@ -401,24 +486,6 @@
       "development"
     ],
     "maxSkills": 4
-  },
-  {
-    "repo": "heygen-com/hyperframes",
-    "prefix": "skills/",
-    "topics": [
-      "video",
-      "creative"
-    ],
-    "maxSkills": 16
-  },
-  {
-    "repo": "kajisho5/ffmpeg-skill",
-    "prefix": "skills/",
-    "topics": [
-      "video",
-      "creative"
-    ],
-    "maxSkills": 10
   },
   {
     "repo": "browser-use/video-use",
@@ -506,17 +573,6 @@
     "author": "Atlas Cloud AI"
   },
   {
-    "repo": "Comfy-Org/comfy-skills",
-    "prefix": "claude-code/skills/",
-    "topics": [
-      "image",
-      "video",
-      "creative",
-      "audio-music"
-    ],
-    "maxSkills": 16
-  },
-  {
     "repo": "Yusuke710/manim-skill",
     "prefix": "skills/",
     "topics": [
@@ -556,12 +612,30 @@
     "maxSkills": 30
   },
   {
-    "repo": "jnMetaCode/ai-shortfilm-prompts",
-    "prefix": "",
+    "repo": "jongos/Longshot",
+    "prefix": "skills/",
     "topics": [
-      "video",
+      "development",
+      "testing"
+    ],
+    "maxSkills": 1
+  },
+  {
+    "repo": "jongos/Dazzler",
+    "prefix": "skills/",
+    "topics": [
+      "frontend",
       "creative"
     ],
-    "maxSkills": 12
+    "maxSkills": 1
+  },
+  {
+    "repo": "open-era/OpenVFX",
+    "prefix": ".agents/skills/",
+    "topics": [
+      "creative",
+      "development"
+    ],
+    "maxSkills": 4
   }
 ]
